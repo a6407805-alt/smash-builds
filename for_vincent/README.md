@@ -2,7 +2,7 @@
 
 Every mod is its own pack in [packs](packs). Take one, a few, or all of them.
 
-The easy way is the mod browser: watch a short video of each pack, tick what you want, and it writes one prompt for your Claude that adds only those.
+**[Download the mod browser](https://github.com/a6407805-alt/smash-builds/raw/wilbur-fighter/for_vincent/SMASH_Mod_Browser.zip)** (57 MB), unzip it and open `Open me.html`. Watch a short video of each pack, tick what you want, and it writes one prompt for your Claude that adds only those.
 
 By hand: open a pack and follow its `INSTALL.md`.
 
