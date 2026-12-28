@@ -1,0 +1,487 @@
+{
+  "id": "CarnivorousQueen",
+  "name": "CARNIVOROUS QUEEN",
+  "role": "ASSASSIN / COMBO",
+  "weight": 0.88,
+  "runSpeed": 1.16,
+  "jumps": 3,
+  "mechanic": "VORACITY & EVOLUTION: Landing scythe strikes and Ensnare (SpecialNeutral) fills Voracity (max 15). Every 5 Voracity evolves the Queen up a stage (max Stage 3 Pinnacle: +8% speed, +10% slash damage, slightly bigger wings!). Taking a KO drops one stage.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "SCYTHE NICK",
+      "desc": "Razor-fast left mantis slash.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Blazing fast combo starter."
+    },
+    {
+      "anim": "Jab2",
+      "name": "SCYTHE CROSS",
+      "desc": "Right scythe whips through cleanly.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Tight combo link."
+    },
+    {
+      "anim": "Jab3",
+      "name": "REND SCISSORS",
+      "desc": "Snaps both mantis scythes shut.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Chest",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean sharp ender."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "PREDATOR SLASH",
+      "desc": "Steps into a wide scythe cut.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp mid-range poke."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "MANTIS WHIRL",
+      "desc": "Spins twin scythes across both sides.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide rapid slash."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "FANG LIFT",
+      "desc": "Slices straight upward with scythe tips.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Strong anti-air juggle starter."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "LOW REAP",
+      "desc": "Sweeps blade low along the grass.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "HandR",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Pop-up tilt for combos."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "HUNTER LUNGE",
+      "desc": "Springs low slashing twin blades.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast ambush dash attack."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "GUILLOTINE SCYTHE",
+      "desc": "Massive twin-scythe downward chop.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "HandL",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Deadly horizontal finisher."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "PINNACLE ASCEND",
+      "desc": "Explosive upward scissor-wing launch.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "HandR",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical KO attack."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "SILK SWEEP",
+      "desc": "Low circular scythe & silk cleave.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Catches rolls on both sides."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "CHITIN SPIN",
+      "desc": "Tucked midair twin-scythe buzzsaw.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Multi-hit combo nair."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "REAPER DIVE",
+      "desc": "Sharp angled downward scythe chop.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong edgeguard slash."
+    },
+    {
+      "anim": "BackAir",
+      "name": "WING SLICE",
+      "desc": "Twists kicking membrane wings back.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast defensive rear slash."
+    },
+    {
+      "anim": "UpAir",
+      "name": "OVERHEAD SNIP",
+      "desc": "Scissors both blades straight above.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Kills off the top."
+    },
+    {
+      "anim": "DownAir",
+      "name": "TALON IMPALE",
+      "desc": "Plunges twin scythes straight downward.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "HandR",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast lethal meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "SILK SNATCH",
+      "desc": "Shoots silk threads to trap close foes.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "PropA",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick wrapping grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "VENOM BITE",
+      "desc": "Snaps mandibles on held target.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Sharp rapid pummel."
+    },
+    {
+      "anim": "Throw",
+      "name": "COCOON FLING",
+      "desc": "Tosses wrapped enemy outward.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "PropA",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sets up Pounce chase."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "BLADE ITEM",
+      "desc": "Fast sweeping item slash.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "SILK ENSNARE",
+      "desc": "Fires a sticky Silk Cocoon wrapping enemies.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Ensnare: briefly slows/wraps targets and grants +2 Voracity."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "STALKER POUNCE",
+      "desc": "Crouches then lunges ferociously forward.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "Chest",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "High-speed predatory leap slashing on impact."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "MEMBRANOUS WINGS",
+      "desc": "Unfurls wings fluttering high into the sky.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "HandL",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery (3 jumps + wing flutter): smooth high aerial climb."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "CHRYSALIS FEAST",
+      "desc": "Plants a Chrysalis pulsing healing & Voracity.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropB",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Law of Nature: brief stance that damages intruders and grants Voracity."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "APEX MUTATION",
+      "desc": "Sheds cocoon entering Pinnacle fury.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: unfurls massive iridescent wings and locks prey."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "PREDATOR FRENZY",
+      "desc": "Rips forward in a whirlwind of scythes.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "HandL",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops slashing rapidly across the arena."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "EVOLUTION EXEC",
+      "desc": "Wraps foe in silk and cleaves with twin scythes.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal twin-blade cross slash bursting silk everywhere."
+    }
+  ]
+}
