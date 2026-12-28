@@ -1,0 +1,686 @@
+{
+ "name": "Wilbur",
+ "role": "Heavy brawler who gets bigger as he eats",
+ "engineAgnostic": true,
+ "fps": 60,
+ "stats": {
+  "weight": 112,
+  "runSpeed": 1.55,
+  "walkSpeed": 0.95,
+  "airSpeed": 1.02,
+  "fallSpeed": 1.7,
+  "fullHop": "low",
+  "doubleJumps": 1,
+  "note": "100 = average weight; speeds are relative to an average fighter at 1.6 run / 1.0 walk / 1.05 air / 1.6 fall"
+ },
+ "passives": {
+  "feast": {
+   "max": 5,
+   "perStack": {
+    "scale": 0.05,
+    "damage": 0.03,
+    "weight": 3,
+    "runSpeed": -0.03
+   },
+   "gain": "1 for each Slopp Devour that lands",
+   "loseAll": "on KO",
+   "note": "Scale the root bone and his hit and hurt boxes together. He gets easier to hit as he grows."
+  },
+  "piggyBank": {
+   "on": "each KO he scores",
+   "roll": [
+    {
+     "chance": 0.55,
+     "prize": "nothing",
+     "sound": "slot_bad.wav"
+    },
+    {
+     "chance": 0.35,
+     "prize": "heal 10%",
+     "sound": "slot_good.wav"
+    },
+    {
+     "chance": 0.1,
+     "prize": "heal 25% and full Feast",
+     "sound": "slot_jackpot.wav"
+    }
+   ],
+   "spinSound": "slot_spin.wav"
+  }
+ },
+ "movementClips": {
+  "idle": "Idle",
+  "walk": "Walk",
+  "run": "Run",
+  "crouch": "Crouch",
+  "jumpSquat": "JumpSquat",
+  "jump": "Jump",
+  "doubleJump": "DoubleJump",
+  "fall": "Fall",
+  "land": "Land",
+  "shield": "Shield",
+  "roll": "Roll",
+  "airDodge": "AirDodge",
+  "hurt": "Hurt",
+  "tumble": "Tumble",
+  "grab": "Grab",
+  "hold": "Hold",
+  "entrance": "Entrance",
+  "taunt": "Taunt",
+  "victory": "Victory",
+  "lose": "Lose"
+ },
+ "grab": {
+  "clip": "Grab",
+  "active": [
+   7,
+   9
+  ],
+  "total": 34
+ },
+ "moves": {
+  "jab": {
+   "input": "A",
+   "name": "Snout Poke",
+   "clip": "Jab",
+   "active": [
+    5,
+    7
+   ],
+   "total": 20,
+   "damage": 3,
+   "angle": 60,
+   "baseKnockback": 20,
+   "knockbackGrowth": 30,
+   "sounds": [
+    "oink_1.wav",
+    "oink_2.wav"
+   ],
+   "description": "Quick poke. Starts nothing fancy, just gets people off him."
+  },
+  "ftilt": {
+   "input": "Side + A",
+   "name": "Big Head Swing",
+   "clip": "ForwardTilt",
+   "active": [
+    8,
+    11
+   ],
+   "total": 30,
+   "damage": 9,
+   "angle": 40,
+   "baseKnockback": 35,
+   "knockbackGrowth": 75,
+   "sounds": [
+    "whoosh_1.wav"
+   ],
+   "description": "Swings his whole head sideways."
+  },
+  "utilt": {
+   "input": "Up + A",
+   "name": "Snout Toss",
+   "clip": "UpTilt",
+   "active": [
+    7,
+    12
+   ],
+   "total": 28,
+   "damage": 7,
+   "angle": 88,
+   "baseKnockback": 40,
+   "knockbackGrowth": 60,
+   "sounds": [
+    "oink_3.wav"
+   ],
+   "description": "Flicks people straight up. His main combo starter."
+  },
+  "dtilt": {
+   "input": "Down + A",
+   "name": "Root Around",
+   "clip": "DownTilt",
+   "active": [
+    6,
+    9
+   ],
+   "total": 22,
+   "damage": 6,
+   "angle": 75,
+   "baseKnockback": 30,
+   "knockbackGrowth": 45,
+   "sounds": [
+    "oink_4.wav"
+   ],
+   "description": "Low sweep along the floor that pops them up."
+  },
+  "dash": {
+   "input": "Run + A",
+   "name": "Belly Slide",
+   "clip": "DashAttack",
+   "active": [
+    8,
+    20
+   ],
+   "total": 38,
+   "damage": 10,
+   "angle": 55,
+   "baseKnockback": 50,
+   "knockbackGrowth": 65,
+   "sounds": [
+    "squeal_1.wav"
+   ],
+   "description": "Slides on his belly. Slow to get up if it misses."
+  },
+  "fsmash": {
+   "input": "Side Smash",
+   "name": "Ham Ram",
+   "clip": "ForwardSmash",
+   "active": [
+    18,
+    22
+   ],
+   "total": 54,
+   "damage": 18,
+   "angle": 38,
+   "baseKnockback": 30,
+   "knockbackGrowth": 98,
+   "sounds": [
+    "squeal_2.wav",
+    "stomp_1.wav"
+   ],
+   "description": "Squashes back, then launches forward like a cannonball. Charge on frame 15."
+  },
+  "usmash": {
+   "input": "Up Smash",
+   "name": "Belly Bump",
+   "clip": "UpSmash",
+   "active": [
+    16,
+    21
+   ],
+   "total": 50,
+   "damage": 16,
+   "angle": 90,
+   "baseKnockback": 32,
+   "knockbackGrowth": 94,
+   "sounds": [
+    "oinkoink_1.wav"
+   ],
+   "description": "Rears up and bumps with his belly. Charge on frame 13."
+  },
+  "dsmash": {
+   "input": "Down Smash",
+   "name": "Belly Flop",
+   "clip": "DownSmash",
+   "active": [
+    14,
+    18
+   ],
+   "total": 48,
+   "damage": 15,
+   "angle": 30,
+   "baseKnockback": 35,
+   "knockbackGrowth": 88,
+   "sounds": [
+    "stomp_1.wav"
+   ],
+   "description": "Hits both sides at once. Charge on frame 11."
+  },
+  "nair": {
+   "input": "Air A",
+   "name": "Pig Spin",
+   "clip": "NeutralAir",
+   "active": [
+    5,
+    23
+   ],
+   "total": 38,
+   "damage": 8,
+   "angle": 50,
+   "baseKnockback": 30,
+   "knockbackGrowth": 60,
+   "sounds": [
+    "whoosh_2.wav"
+   ],
+   "description": "Spins with his legs out. Hits all around him for a long time."
+  },
+  "fair": {
+   "input": "Air Forward",
+   "name": "Headbutt",
+   "clip": "ForwardAir",
+   "active": [
+    12,
+    16
+   ],
+   "total": 36,
+   "damage": 12,
+   "angle": 42,
+   "baseKnockback": 32,
+   "knockbackGrowth": 85,
+   "sounds": [
+    "whoosh_1.wav",
+    "oink_2.wav"
+   ],
+   "description": "Strong forward headbutt."
+  },
+  "bair": {
+   "input": "Air Back",
+   "name": "Mule Kick",
+   "clip": "BackAir",
+   "active": [
+    9,
+    13
+   ],
+   "total": 34,
+   "damage": 13,
+   "angle": 38,
+   "baseKnockback": 34,
+   "knockbackGrowth": 90,
+   "sounds": [
+    "whoosh_2.wav"
+   ],
+   "description": "Both back hooves. His best air move for a KO."
+  },
+  "uair": {
+   "input": "Air Up",
+   "name": "Chomp Up",
+   "clip": "UpAir",
+   "active": [
+    8,
+    11
+   ],
+   "total": 32,
+   "damage": 9,
+   "angle": 85,
+   "baseKnockback": 30,
+   "knockbackGrowth": 78,
+   "sounds": [
+    "chomp_1.wav"
+   ],
+   "description": "Bites upward."
+  },
+  "dair": {
+   "input": "Air Down",
+   "name": "Butt Drop",
+   "clip": "DownAir",
+   "active": [
+    18,
+    33
+   ],
+   "total": 48,
+   "damage": 13,
+   "angle": 270,
+   "baseKnockback": 25,
+   "knockbackGrowth": 80,
+   "sounds": [
+    "whoosh_1.wav",
+    "stomp_1.wav"
+   ],
+   "description": "Drops butt first. Frames 18-21 spike straight down."
+  },
+  "neutral_special": {
+   "input": "B",
+   "name": "Oink Oink Burp",
+   "clip": "BurpCloud",
+   "active": [
+    18,
+    28
+   ],
+   "total": 46,
+   "damage": 8,
+   "angle": 45,
+   "baseKnockback": 40,
+   "knockbackGrowth": 50,
+   "sounds": [
+    "burp_1.wav",
+    "burp_2.wav",
+    "gas_1.wav"
+   ],
+   "description": "Shockwave burp up close (8%), then a gas cloud floats forward and lingers 2 seconds (1% every 20 frames, no knockback). One cloud at a time."
+  },
+  "side_special": {
+   "input": "Side + B",
+   "name": "Slopp Devour",
+   "clip": "DevourPounce",
+   "active": [
+    13,
+    24
+   ],
+   "total": 44,
+   "damage": 9,
+   "angle": 60,
+   "baseKnockback": 35,
+   "knockbackGrowth": 55,
+   "sounds": [
+    "slurp_1.wav",
+    "chomp_2.wav",
+    "gulp_1.wav"
+   ],
+   "description": "Pounces mouth first. On a hit he latches on and bites (DevourBite, 3 bites of 3%), then spits them forward. Gives 1 Feast. Can be blocked."
+  },
+  "up_special": {
+   "input": "Up + B",
+   "name": "Gas Rocket",
+   "clip": "GasRocket",
+   "active": [
+    9,
+    30
+   ],
+   "total": 46,
+   "damage": 7,
+   "angle": 80,
+   "baseKnockback": 45,
+   "knockbackGrowth": 55,
+   "sounds": [
+    "gas_1.wav",
+    "squeal_1.wav"
+   ],
+   "description": "Recovery. Blasts upward on his own gas and can be steered a little. Falls helpless afterwards."
+  },
+  "down_special": {
+   "input": "Down + B",
+   "name": "Truffle Burrow",
+   "clip": "BurrowErupt",
+   "active": [
+    4,
+    12
+   ],
+   "total": 34,
+   "damage": 12,
+   "angle": 85,
+   "baseKnockback": 45,
+   "knockbackGrowth": 72,
+   "sounds": [
+    "dig_1.wav",
+    "erupt_1.wav"
+   ],
+   "description": "Digs in (BurrowIn), moves underground for up to 1.5 seconds while the button is held, then bursts out. Ground only; in the air he just drops. Grabs and hits on the way in still catch him."
+  },
+  "ultimate": {
+   "input": "Ultimate",
+   "name": "Super Piggy",
+   "clip": "SuperStart",
+   "active": [
+    32,
+    40
+   ],
+   "total": 60,
+   "damage": 10,
+   "angle": 50,
+   "baseKnockback": 60,
+   "knockbackGrowth": 70,
+   "sounds": [
+    "rainbow_1.wav",
+    "oinkoink_2.wav"
+   ],
+   "description": "Turns gold and flies for 6 seconds. Attack fires the rainbow beam (SuperBeam, 2% every 6 frames); ends with Ham Slam (HamSlam, active 16-22, 20%, knockback 50 + 95)."
+  },
+  "fthrow": {
+   "input": "Throw Forward",
+   "name": "Spit Out",
+   "clip": "ThrowForward",
+   "active": [
+    12,
+    12
+   ],
+   "total": 32,
+   "damage": 8,
+   "angle": 45,
+   "baseKnockback": 55,
+   "knockbackGrowth": 55,
+   "sounds": [
+    "puke_1.wav"
+   ],
+   "description": "Spits them forward."
+  },
+  "bthrow": {
+   "input": "Throw Back",
+   "name": "Over the Shoulder",
+   "clip": "ThrowBack",
+   "active": [
+    14,
+    14
+   ],
+   "total": 36,
+   "damage": 10,
+   "angle": 135,
+   "baseKnockback": 50,
+   "knockbackGrowth": 65,
+   "sounds": [
+    "oinkoink_3.wav"
+   ],
+   "description": "Tosses them behind him. Can KO near the edge."
+  },
+  "uthrow": {
+   "input": "Throw Up",
+   "name": "Burp Launch",
+   "clip": "ThrowUp",
+   "active": [
+    11,
+    11
+   ],
+   "total": 32,
+   "damage": 7,
+   "angle": 90,
+   "baseKnockback": 60,
+   "knockbackGrowth": 50,
+   "sounds": [
+    "burp_1.wav"
+   ],
+   "description": "Burps them into the air."
+  },
+  "dthrow": {
+   "input": "Throw Down",
+   "name": "Sit On It",
+   "clip": "ThrowDown",
+   "active": [
+    16,
+    16
+   ],
+   "total": 44,
+   "damage": 6,
+   "angle": 75,
+   "baseKnockback": 50,
+   "knockbackGrowth": 35,
+   "sounds": [
+    "deflate_1.wav"
+   ],
+   "description": "Jumps on them. Leads into Snout Toss at low percent."
+  }
+ },
+ "clips": {
+  "Idle": {
+   "frames": 60,
+   "loop": true
+  },
+  "Walk": {
+   "frames": 32,
+   "loop": true
+  },
+  "Run": {
+   "frames": 20,
+   "loop": true
+  },
+  "JumpSquat": {
+   "frames": 4,
+   "loop": false
+  },
+  "Jump": {
+   "frames": 20,
+   "loop": false
+  },
+  "DoubleJump": {
+   "frames": 26,
+   "loop": false
+  },
+  "Fall": {
+   "frames": 24,
+   "loop": true
+  },
+  "Land": {
+   "frames": 10,
+   "loop": false
+  },
+  "Crouch": {
+   "frames": 30,
+   "loop": true
+  },
+  "Shield": {
+   "frames": 30,
+   "loop": true
+  },
+  "Roll": {
+   "frames": 28,
+   "loop": false
+  },
+  "AirDodge": {
+   "frames": 30,
+   "loop": false
+  },
+  "Hurt": {
+   "frames": 20,
+   "loop": false
+  },
+  "Tumble": {
+   "frames": 32,
+   "loop": true
+  },
+  "Jab": {
+   "frames": 20,
+   "loop": false
+  },
+  "ForwardTilt": {
+   "frames": 30,
+   "loop": false
+  },
+  "UpTilt": {
+   "frames": 28,
+   "loop": false
+  },
+  "DownTilt": {
+   "frames": 22,
+   "loop": false
+  },
+  "DashAttack": {
+   "frames": 38,
+   "loop": false
+  },
+  "ForwardSmash": {
+   "frames": 54,
+   "loop": false
+  },
+  "UpSmash": {
+   "frames": 50,
+   "loop": false
+  },
+  "DownSmash": {
+   "frames": 48,
+   "loop": false
+  },
+  "NeutralAir": {
+   "frames": 38,
+   "loop": false
+  },
+  "ForwardAir": {
+   "frames": 36,
+   "loop": false
+  },
+  "BackAir": {
+   "frames": 34,
+   "loop": false
+  },
+  "UpAir": {
+   "frames": 32,
+   "loop": false
+  },
+  "DownAir": {
+   "frames": 48,
+   "loop": false
+  },
+  "Grab": {
+   "frames": 34,
+   "loop": false
+  },
+  "Hold": {
+   "frames": 24,
+   "loop": true
+  },
+  "ThrowForward": {
+   "frames": 32,
+   "loop": false
+  },
+  "ThrowBack": {
+   "frames": 36,
+   "loop": false
+  },
+  "ThrowUp": {
+   "frames": 32,
+   "loop": false
+  },
+  "ThrowDown": {
+   "frames": 44,
+   "loop": false
+  },
+  "BurpCloud": {
+   "frames": 46,
+   "loop": false
+  },
+  "DevourPounce": {
+   "frames": 44,
+   "loop": false
+  },
+  "DevourBite": {
+   "frames": 18,
+   "loop": false
+  },
+  "GasRocket": {
+   "frames": 46,
+   "loop": false
+  },
+  "BurrowIn": {
+   "frames": 18,
+   "loop": false
+  },
+  "BurrowErupt": {
+   "frames": 34,
+   "loop": false
+  },
+  "SuperStart": {
+   "frames": 60,
+   "loop": false
+  },
+  "SuperFly": {
+   "frames": 40,
+   "loop": true
+  },
+  "SuperBeam": {
+   "frames": 24,
+   "loop": true
+  },
+  "HamSlam": {
+   "frames": 50,
+   "loop": false
+  },
+  "Entrance": {
+   "frames": 80,
+   "loop": false
+  },
+  "Taunt": {
+   "frames": 90,
+   "loop": false
+  },
+  "Victory": {
+   "frames": 96,
+   "loop": true
+  },
+  "Lose": {
+   "frames": 60,
+   "loop": true
+  }
+ },
+ "introLines": [
+  "Oink oink. That means move.",
+  "You smell like lunch.",
+  "I skipped breakfast. And second breakfast.",
+  "Is that a truffle, or are you just scared?"
+ ]
+}
