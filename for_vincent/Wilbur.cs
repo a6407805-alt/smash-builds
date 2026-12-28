@@ -1081,3 +1081,104 @@ public partial class GameView
 		Graphics.DrawMesh(back.mesh, Matrix4x4.Translate(new Vector3(me.x, me.y + 0.8f, 14f)), fx, 0);
 	}
 }
+
+/// his 8 skins
+public static partial class Skins
+{
+	private static readonly Skin[] Pen = new Skin[8]
+	{
+		new Skin
+		{
+			name = "ORIGINAL"
+		},
+		new Skin
+		{
+			name = "CHOCOLATE TRUFFLE",
+			ramp = 1f,
+			keep = 0f,
+			dark = C(0.05f, 0.02f, 0.01f),
+			mid = C(0.16f, 0.07f, 0.04f),
+			lite = C(0.42f, 0.22f, 0.14f)
+		},
+		new Skin
+		{
+			name = "PIGGY BANK",
+			ramp = 1f,
+			keep = 0f,
+			dark = C(0.45f, 0.2f, 0.02f),
+			mid = C(0.95f, 0.52f, 0.04f),
+			lite = C(1f, 0.78f, 0.16f)
+		},
+		new Skin
+		{
+			name = "MUDBATH",
+			ramp = 1f,
+			keep = 0f,
+			dark = C(0.1f, 0.05f, 0.025f),
+			mid = C(0.3f, 0.15f, 0.08f),
+			lite = C(0.78f, 0.42f, 0.4f)
+		},
+		new Skin
+		{
+			name = "BLUEBERRY PIE",
+			ramp = 1f,
+			keep = 0f,
+			dark = C(0.03f, 0.03f, 0.2f),
+			mid = C(0.1f, 0.13f, 0.55f),
+			lite = C(0.32f, 0.4f, 0.95f)
+		},
+		new Skin
+		{
+			name = "SOUR GAS",
+			ramp = 1f,
+			keep = 0f,
+			dark = C(0.05f, 0.14f, 0.02f),
+			mid = C(0.2f, 0.45f, 0.05f),
+			lite = C(0.55f, 0.85f, 0.2f)
+		},
+		new Skin
+		{
+			name = "BLACK TIE",
+			ramp = 1f,
+			keep = 0f,
+			dark = C(0.004f, 0.004f, 0.008f),
+			mid = C(0.025f, 0.025f, 0.035f),
+			lite = C(0.07f, 0.07f, 0.09f)
+		},
+		new Skin
+		{
+			name = "GHOST PEPPER",
+			ramp = 1f,
+			keep = 0f,
+			dark = C(0.2f, 0.01f, 0.01f),
+			mid = C(0.6f, 0.03f, 0.02f),
+			lite = C(1f, 0.16f, 0.06f)
+		}
+	};
+}
+
+/// the sounds of his moves
+public static partial class Bank
+{
+	private static void WilburSounds()
+	{
+		string voice = "WB_atk1,WB_atk2,WB_atk3,WB_atk4";
+		A("Wilbur." + "Jab1", null, "wb_whoosh_1:.4", voice, 0.35f);
+		A("Wilbur." + "Jab2", null, "wb_whoosh_1:.4:1.1", voice, 0.35f);
+		A("Wilbur." + "Jab3", null, "wb_chomp_1:.7", voice, 0.4f);
+		A("Wilbur." + "ForwardTilt", null, "wb_whoosh_1:.6:.9", voice, 0.5f);
+		A("Wilbur." + "UpTilt", null, "wb_whoosh_2:.5:1.1", voice, 0.5f);
+		A("Wilbur." + "DownTilt", null, "wb_whoosh_1:.5:1.2", voice, 0.4f);
+		A("Wilbur." + "DashAttack", null, "wb_whoosh_2:.6:.8", "WB_hurt3", 0.6f);
+		A("Wilbur." + "ForwardSmash", null, "wb_whoosh_2:.8:.7", "WB_hurt1", 0.9f);
+		A("Wilbur." + "UpSmash", null, "wb_whoosh_2:.7:.8", "WB_atk5", 0.9f);
+		A("Wilbur." + "DownSmash", null, "wb_stomp_1:.8", "WB_atk5", 0.7f);
+		A("Wilbur." + "NeutralAir", null, "wb_whoosh_2:.5", voice, 0.4f);
+		A("Wilbur." + "ForwardAir", null, "wb_whoosh_1:.6:.8", voice, 0.5f);
+		A("Wilbur." + "BackAir", null, "wb_whoosh_2:.6:1.1", voice, 0.5f);
+		A("Wilbur." + "UpAir", null, "wb_chomp_2:.6", voice, 0.4f);
+		A("Wilbur." + "DownAir", null, "wb_whoosh_2:.7:.7", "WB_hurt2", 0.5f);
+		A("Wilbur." + "Grab", null, "wb_slurp_2:.7");
+		A("Wilbur." + "Throw", null, "wb_puke_1:.6");
+	}
+}
