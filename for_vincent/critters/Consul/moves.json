@@ -1,0 +1,487 @@
+{
+  "id": "Consul",
+  "name": "CONSUL",
+  "role": "TACTICIAN / ALL-ROUNDER",
+  "weight": 1.02,
+  "runSpeed": 0.98,
+  "jumps": 2,
+  "mechanic": "VETERANCY & EAGLE STANDARD: Fighting like a Roman rooster! Winning exchanges grants Veteran XP (max Lv2). Leveling up boosts Legion Shield Wall durability (SpecialDown) and empowers Archer Volley (SpecialNeutral) & Bombard Siege (SpecialSide). KO resets to Lv0.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "GLADIUS JAB",
+      "desc": "Crisp disciplined forward beak/blade thrust.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Clean Roman jab opener."
+    },
+    {
+      "anim": "Jab2",
+      "name": "SHIELD BASH",
+      "desc": "Punches straight out with Legion shield.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "PropA",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Sturdy combo bridge."
+    },
+    {
+      "anim": "Jab3",
+      "name": "CENTURION STRIKE",
+      "desc": "Heavy forward marching shield slam.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "PropA",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Solid knockback ender."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "LEGION POKE",
+      "desc": "Disciplined forward thrust.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Reliable safe footsies."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "EAGLE SWEEP",
+      "desc": "Spins cloak & shield in tight arc.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Solid close-range reset."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "STANDARD RAISE",
+      "desc": "Hoists Eagle Standard upward.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp anti-air scoop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "SPUR SWEEP",
+      "desc": "Low rooster spur kick across ground.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low poke."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "CAVALRY CHARGE",
+      "desc": "High-stepping armored march lunge.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "PropA",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Pushes shields through light shots."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "PRAETOR CLEAVE",
+      "desc": "Massive charged strike with iron might.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "HandR",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Heavy disciplined finisher."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "VICTORY CROW",
+      "desc": "Explosive upward wing & crest strike.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical KO."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "SHIELD QUAKE",
+      "desc": "Slams shield rim downward both ways.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Wide low shockwave."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "CLOAK WHIRL",
+      "desc": "Tucked imperial spin midair.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Solid defensive nair."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "SPUR DROP",
+      "desc": "Sharp forward descending claw chop.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Crisp edgeguard tool."
+    },
+    {
+      "anim": "BackAir",
+      "name": "TAIL FEATHER KICK",
+      "desc": "Bucks proud tail feathers backward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast rear KO kick."
+    },
+    {
+      "anim": "UpAir",
+      "name": "CREST POP",
+      "desc": "Jabs crest upward midair.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean juggle hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "BOMBARD DROP",
+      "desc": "Slams iron cannonball straight down.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "PropB",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Heavy downward meteor."
+    },
+    {
+      "anim": "Grab",
+      "name": "LEGION CLAMP",
+      "desc": "Pins enemy behind the shield.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Reliable grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "BUCKLER KNOCK",
+      "desc": "Rhythmic shield bump on held foe.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "PropA",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Solid pummel damage."
+    },
+    {
+      "anim": "Throw",
+      "name": "BANISH TO RUINS",
+      "desc": "Hurls enemy sharply forward.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "PropA",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sets up Bombard spacing."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "SWORD ITEM",
+      "desc": "Disciplined item swing.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "ARCHER VOLLEY",
+      "desc": "Orders a crisp arrow volley flying ahead.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "HandR",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Volley: shoots a rapid forward shot across the stage."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "BOMBARD SIEGE",
+      "desc": "Fires a heavy iron cannonball blast.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Siege: launches an arcing iron Bombard ball that explodes heavily."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "EAGLE SOAR",
+      "desc": "Flaps cape and wings vaulting upward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "HandL",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery: proud rooster flutter climb back to ledge."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "SHIELD WALL",
+      "desc": "Locks behind an unyielding Roman Scutum.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropA",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Shield Wall: heavy damage reduction & bash counter when hit."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "DICTATOR DECREE",
+      "desc": "Crows loudly summoning the entire Legion.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: raises the Eagle Standard in crimson light."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "LEGION MARCH",
+      "desc": "Advances behind an iron wall of shields.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops bulldozing foes across the stage."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "IMPERIAL BOMBARDMENT",
+      "desc": "Drops a massive barrage of iron cannonballs.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal siege detonation blasting rivals away."
+    }
+  ]
+}
