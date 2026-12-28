@@ -1,0 +1,487 @@
+{
+  "id": "EmperorPenguin",
+  "name": "EMPEROR PENGUIN",
+  "role": "HEAVY BRAWLER / STAGE CONTROL",
+  "weight": 1.15,
+  "runSpeed": 0.94,
+  "jumps": 2,
+  "mechanic": "COLD SHOULDER: Pushing enemies off balance or launching them with ice moves scores Cold Shoulder stacks (max 3). Each stack chills nearby ground, adding +10% knockback to Slip & Slide (SpecialSide) and Avalanche (SpecialDown). Stacks reset on KO.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "FLIPPER SLAP",
+      "desc": "Brisk left flipper smack.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandL",
+          "radius": 0.38,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick flipper slap; chains into Jab2."
+    },
+    {
+      "anim": "Jab2",
+      "name": "ROYAL BACKSLAP",
+      "desc": "Right flipper swat back across the chest.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandR",
+          "radius": 0.38,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Sweeps opposite flipper cleanly; chains into Jab3."
+    },
+    {
+      "anim": "Jab3",
+      "name": "BEAK PECK",
+      "desc": "Sharp forward peck with a frosty pop.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Head",
+          "radius": 0.42,
+          "damage": 4,
+          "angle": 40,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Snaps beak straight forward knocking opponents back."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "REGAL SHOVE",
+      "desc": "Heavy double-flipper chest bump push.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 8,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Shoves foes forward firmly, triggering Cold Shoulder bonus."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "BELLY TWIRL",
+      "desc": "Spins wide slapping with both icy flippers.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide spinning sweep covering front and flanks."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "CROWN TOSS",
+      "desc": "Pops enemies upward with his ice-spike crown.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Fast vertical anti-air headbutt."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "FOOT SKIM",
+      "desc": "Low webbed-foot sweep kicking frost shards.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Low quick poke tripping approaching foes."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "BELLY SLIDE",
+      "desc": "Dives flat on his belly sliding fast forward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.52,
+          "damage": 10,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Low horizontal slide that slips under high attacks and plows foes away."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "GLACIER BELLY SLAM",
+      "desc": "Charges and launches forward belly-first with frost.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "Chest",
+          "radius": 0.6,
+          "damage": 18,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Explosive heavyweight royal belly smash with big knockback."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "ICE CROWN GEYSER",
+      "desc": "Springs upward spearing foes with crown spikes.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High-power vertical launch right above the crown."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "FROST STOMP",
+      "desc": "Hops and slams both flippers & feet sending ice out.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "Chest",
+          "radius": 0.7,
+          "damage": 16,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Low radial shockwave pushing enemies off both sides."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "SNOWFLAKE SPIN",
+      "desc": "Midair round belly spin hitting all around.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Full 360-degree tucked flipper whirl."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "FLIPPER CRUSH",
+      "desc": "Overhead double-flipper chop downward.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Crisp sweeping aerial knockback strike."
+    },
+    {
+      "anim": "BackAir",
+      "name": "TAIL THWACK",
+      "desc": "Twists midair swinging his stout tail & back.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Solid defensive rear knockback bump."
+    },
+    {
+      "anim": "UpAir",
+      "name": "ICE FLAP",
+      "desc": "Arches upward swatting with both flippers.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean juggling hit above the crown."
+    },
+    {
+      "anim": "DownAir",
+      "name": "CANNONBALL DROP",
+      "desc": "Plummets straight down feet-and-belly first.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "Chest",
+          "radius": 0.52,
+          "damage": 13,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Heavy downward meteor drop off-stage."
+    },
+    {
+      "anim": "Grab",
+      "name": "FLIPPER HUG",
+      "desc": "Lunging royal bear-hug with both flippers.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Snags close foes into his cozy-cold embrace."
+    },
+    {
+      "anim": "Pummel",
+      "name": "FROST NOOGIE",
+      "desc": "Bumps the held foe with his crown spikes.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick frosty headbutt chip damage."
+    },
+    {
+      "anim": "Throw",
+      "name": "SLIDE TOSS",
+      "desc": "Heaves the opponent sliding far across the ice.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Flings foes horizontally with Cold Shoulder push."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM WHACK",
+      "desc": "Swings a held item with a stiff royal flipper.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Broad forward swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "SNOWBALL ROLL",
+      "desc": "Hurls a growing Snowball forward down the lane.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 36,
+          "bone": "PropSnowball",
+          "radius": 0.5,
+          "damage": 11,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Packs a frosty Snowball (frames 0-17), then launches it forward pushing enemies back."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "SLIP & SLIDE",
+      "desc": "Zooms flat on his belly across a sheet of ice.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 14,
+          "to": 40,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 12,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Slip & Slide: drops flat and rockets far horizontally, shoving enemies aside and stacking Cold Shoulder."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "ICEBERG LAUNCH",
+      "desc": "Raises an Iceberg pillar beneath him to vault skyward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 10,
+          "to": 28,
+          "bone": "PropIceberg",
+          "radius": 0.58,
+          "damage": 9,
+          "angle": 82,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery move: summons a jagged Iceberg Wall beneath his feet that launches him high back toward stage and blocks low projectiles briefly."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "AVALANCHE",
+      "desc": "Summons a rolling Snowfall Avalanche pushing everyone away.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 38,
+          "bone": "PropSnowball",
+          "radius": 0.85,
+          "damage": 14,
+          "angle": 45,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Board-game Avalanche: slams feet down, growing an icy snow wave & Iceberg shards that shove all nearby enemies outward."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "ICE AGE",
+      "desc": "Raises his crown summoning a blinding blizzard.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: chills the entire arena in swirling Glacier frost."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "EMPEROR STAMPEDE",
+      "desc": "Turbo-charged belly slide carving ice walls behind.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "Chest",
+          "radius": 0.72,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops while sliding at high speed knocking rivals sideways."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "GLACIER AVALANCHE",
+      "desc": "Crushes rivals beneath a colossal Iceberg & Avalanche.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 36,
+          "bone": "PropIceberg",
+          "radius": 0.98,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: erupts a massive Iceberg Wall and giant Snowball detonation."
+    }
+  ]
+}
