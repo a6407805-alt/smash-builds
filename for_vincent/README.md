@@ -6,8 +6,9 @@ Made against version 2026.12.27.10. Every code file opens as plain text: tap it,
 |---|---|---|
 | **3 car dealership maps** | [DealerMaps.cs](DealerMaps.cs) | [MAPS.md](MAPS.md), 7 small pastes |
 | **Wilbur, a new fighter** | [Wilbur.cs](Wilbur.cs) | [WILBUR.md](WILBUR.md) |
+| **Iron Fauna, 10 mechs and 60 martial arts moves** | [Fauna.cs](ironfauna/Fauna.cs), [FaunaMoves.cs](ironfauna/FaunaMoves.cs), [FaunaMenu.cs](ironfauna/FaunaMenu.cs) | [IRONFAUNA.md](IRONFAUNA.md) |
 
-The maps need no other files. Wilbur also needs his model, sounds and portrait; WILBUR.md has one command to paste that downloads them.
+The maps need no other files. The fighters also need their models and sounds; their pages have one command to paste that downloads them.
 
 ![Map menu with the new maps](maps_menu.jpg)
 
