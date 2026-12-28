@@ -1,0 +1,487 @@
+{
+  "id": "Pyromaniac",
+  "name": "PYROMANIAC",
+  "role": "GLASS CANNON / RUSHDOWN",
+  "weight": 0.78,
+  "runSpeed": 1.24,
+  "jumps": 2,
+  "mechanic": "FLAMES OF WAR (CHARCOAL): Fire moves (SpecialNeutral, SpecialSide, SpecialDown) build Charcoal (max 3). Oil Slick (SpecialDown) marks foes; hitting oiled foes with any fire move ignites them for +30% knockback and bonus burn damage! Resets on KO.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "SPARK SCRATCH",
+      "desc": "Zippy fiery squirrel claw swipe.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Lightning-fast jab opener."
+    },
+    {
+      "anim": "Jab2",
+      "name": "FLAME NIP",
+      "desc": "Opposite blazing paw cross.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick follow-up spark."
+    },
+    {
+      "anim": "Jab3",
+      "name": "TAIL TORCH",
+      "desc": "Whips blazing bushy tail forward.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Tail",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Knocks back with ember sparks."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "MATCH STRIKE",
+      "desc": "Jabs forward sparking embers.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Snappy forward poke."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "BLAZING WHIRL",
+      "desc": "Spins whipping flaming tail wide.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Tail",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Covers front and rear fast."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "FLARE FLIP",
+      "desc": "Flips upward shooting flame sparks.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Quick anti-air pop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "EMBER SWEEP",
+      "desc": "Low skittering ankle singe.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low combo starter."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "COMET POUNCE",
+      "desc": "Dives headfirst like a shooting ember.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast blazing burst approach."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "ACORN BLAST",
+      "desc": "Detonates an Acorn Firestarter forward.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Explosive fiery KO smash."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "VOLCANO TAIL",
+      "desc": "Erupts upward spinning in flames.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Tail",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Strong vertical flame pillar."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "SCORCH RING",
+      "desc": "Slams fiery oil slick outward both ways.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Low fiery burst around feet."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "FIREBALL SPIN",
+      "desc": "Curled flaming squirrel barrel roll.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Fast multi-hit nair."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "SCORCH SLASH",
+      "desc": "Downward blazing claw arc.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Snappy edgeguard tool."
+    },
+    {
+      "anim": "BackAir",
+      "name": "TAIL FLARE",
+      "desc": "Kicks bushy burning tail backward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast crisp back-air KO."
+    },
+    {
+      "anim": "UpAir",
+      "name": "ASH RISE",
+      "desc": "Flicks glowing embers straight overhead.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Fast juggling pop."
+    },
+    {
+      "anim": "DownAir",
+      "name": "METEOR SPARK",
+      "desc": "Blazing diving drop kick.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "FootL",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Risky fast meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "HOT GRAB",
+      "desc": "Quick skittering paw snatch.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Short-range twitch grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "SINGE POKE",
+      "desc": "Burns held foe rapidly.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Fast fiery pummel."
+    },
+    {
+      "anim": "Throw",
+      "name": "PYRE TOSS",
+      "desc": "Flings enemy straight out with sparks.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Combo into Acorn Firestarter."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "TORCH SWING",
+      "desc": "Swings held item recklessly.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "ACORN FIRESTARTER",
+      "desc": "Tosses a volatile glowing Acorn Bomb.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Acorn Firestarter: bursts on contact into a short-lived Fire Tile."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "FLAME DASH",
+      "desc": "Rockets ahead engulfed in blazing fire.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "Chest",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast horizontal fire dash ignoring light projectiles; ignites oiled foes!"
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "THERMAL UPDRAFT",
+      "desc": "Blasts upward on a scorching jet of flame.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "Tail",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery: explosive vertical squirrel leap soaring back to the ledge."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "OIL SPILL",
+      "desc": "Splashes flammable Oil beneath foes.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropB",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Oil Token: coats the ground ahead; any fire move ignites it for big damage."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "Bunker Burn",
+      "desc": "Cackles as flames erupt all around.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: lights the entire stage in roaring orange fire."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "WILDFIRE DASH",
+      "desc": "Blazes back and forth like a comet.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "Chest",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops leaving a trail of burning Fire Tiles."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "FOREST INFERNO",
+      "desc": "Detonates a gigantic Oil & Acorn fireball.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal scorching blast knocking foes sky-high."
+    }
+  ]
+}
