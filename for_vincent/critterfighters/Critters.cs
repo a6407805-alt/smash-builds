@@ -9,7 +9,7 @@ namespace SMASH;
 // CRITTERS OF CALAMITY: fifteen leaders of the board game, one engine. Their numbers and moves are in CritterData.cs
 public class Critter
 {
-	public string id, name, role, tag, meter, meterCol, color, swing, smash, roar, word, rain;
+	public string id, name, series, role, tag, meter, meterCol, color, swing, smash, roar, word, rain;
 
 	public Weight weight;
 
@@ -97,7 +97,7 @@ public static partial class Defs
 			id = q.id,
 			crit = k + 1,
 			name = q.name,
-			series = "Critters",
+			series = q.series,
 			tagline = q.tag,
 			power = q.power,
 			weight = q.weight,
@@ -190,6 +190,14 @@ public partial class Fighter
 	}
 
 	/// what the critters add to a special: pulling, healing, throwing things
+	public bool GrabTest(Fighter v)
+	{
+		if (v.Boss || v.Untouchable) return false;
+		Take(v);
+		Set(St.Holding, "Grab", 0f, lp: false, 13f);
+		return true;
+	}
+
 	private void CritStep(FaunaMove art, int num)
 	{
 		int num2 = ((art.shot != null) ? art.shot.f : ((art.hits.Length != 0) ? art.hits[0].f0 : 10));

@@ -5,7 +5,7 @@ namespace SMASH;
 /// who the critters are: the texts of the lore screen
 public static partial class CtDex
 {
-	public static readonly string[] Nick = new string[15]
+	public static readonly string[] Nick = new string[17]
 	{
 		"\"Never Lost a Snack\"",
 		"\"It Was Like That When I Found It\"",
@@ -21,10 +21,12 @@ public static partial class CtDex
 		"\"No Worries\"",
 		"\"Do Not Smell Me\"",
 		"\"Read Page Six\"",
-		"\"Sign Here\""
+		"\"Sign Here\"",
+		"\"Do Not Turn On the Light\"",
+		"\"Quack\""
 	};
 
-	public static readonly string[] Bio = new string[15]
+	public static readonly string[] Bio = new string[17]
 	{
 		"Curly Tail leads the biggest warband in the forest, and he feeds it by winning. The golden sword, the axe, the gauntlet, the crown: every piece came from a fight somebody else started and he finished. He gets hungry fast. When he is hungry he charges, and when he is full he charges a bit slower.",
 		"Everybody fights in the forest, and nobody thinks about who cleans up afterwards. The Necromouser does. He waits until it is quiet, pushes his cauldron out, and goes home with company. He will tell you he is not brave, and he is right. That is what the skeletons are for.",
@@ -40,15 +42,17 @@ public static partial class CtDex
 		"He has walked every river in the forest with a shop on his back, and he has never once been in a hurry. Tea, crates, gold, whatever you need. People have attacked him. He sat down. It went badly for them, and he was very nice about it afterwards. They are all guests now. They buy things.",
 		"It was the prettiest flower in the garden, so somebody leaned in to smell it. There is no garden now. The Briar does not move much, because it does not have to. The thorns do the walking. If a seed lands near your foot, do not look at it to see what grows. Go.",
 		"Faust joined the cult for the robes. He stayed for the library. There is one book in it that opens by itself, and he reads aloud from it, and things come out of the floor to listen. He has made some deals. He is behind on some payments. The thing with the horns says he has until the end of the match.",
-		"Mole does the digging and Shrew does the talking. Between them they own a tunnel under everything you have. They are not criminals. They have paperwork. Somewhere on page nine you agreed to this, and there is your paw print. The briefcase is heavy for a reason, and it comes back to them every time."
+		"Mole does the digging and Shrew does the talking. Between them they own a tunnel under everything you have. They are not criminals. They have paperwork. Somewhere on page nine you agreed to this, and there is your paw print. The briefcase is heavy for a reason, and it comes back to them every time.",
+		"He was sent to map a place nobody had mapped, and then the lights went out. He cannot see. The scanner sees for him, one dot at a time, and lately the dots have been in the shape of somebody standing behind him. The suit is heavy, the gun has six barrels, and he keeps both hands on it. Please do not ask him what is in the room.",
+		"You had one when you were small. It sat on the edge of the bath and it looked at you. It is bigger now. It never walks while you are watching, and every time you blink it is a little closer. It is not angry. It just wants to know why you stopped playing. If you hear a quack behind you, it is already too late to be brave."
 	};
 
 	public static string[] Join(string[] a, string[] b)
 	{
 		List<string> list = new List<string>(a);
-		for (int i = 0; i < 15; i++)
+		for (int i = 0; i < All.Length; i++)
 		{
-			list.Add((b == null) ? "BOARD GAME: CRITTERS OF CALAMITY" : b[i]);
+			list.Add((b != null) ? b[i] : ((All[i].series == "Critters") ? "BOARD GAME: CRITTERS OF CALAMITY" : ((All[i].id == "Surveyor") ? "RoR2 mod: THE SURVEYOR" : "G.H.O.S.T: HAZARD LEVEL 4")));
 		}
 		return list.ToArray();
 	}

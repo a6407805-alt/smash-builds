@@ -36,6 +36,10 @@ D={
   s=[('Q',dict(shot=S('hex','H',ox=12,oy=13,vx=1.7,r=5,dmg=9,ang=361,bkb=40,kbg=60,life=80,size=6,fx='Fire',max=2),range=70)),('S',dict(big=13,ox=22,ring=1,range=32)),U(3.6,.9,12,30,inv=(10,24)),('Q',dict(shot=S('prop_summon_circle','F',ox=18,oy=0,vx=0,r=15,dmg=14,ang=86,bkb=56,kbg=72,life=52,size=20,fx='Fire',flat=1,max=1),range=30))]),
 'MoleAndShrew':dict(w='Medium',p=1.08,wk=1.0,rn=1.92,ar=1.2,j=35,m='BOUNTY',mc='D9B26A',c='D9B26A',tag='Two business partners. You have already signed',sfx=('s_whif','ck_smash','ck_steal'),crash='rush',word='HOSTILE BUYOUT!',
   s=[('Q',dict(shot=S('prop_briefcase','P',ox=12,oy=11,vx=2.5,r=5,dmg=8,ang=361,bkb=36,kbg=52,life=46,size=8,fx='Cash',spin=11,weak=240),range=66)),('S',dict(vel=[[8,30,2.7,0,0]],inv=(9,26),dig=1,range=66)),U(3.7,.7,12,30,inv=(6,16),dig=1),('Q',dict(shot=S('prop_dirt_mound','T',ox=13,oy=1,vx=0,r=9,dmg=11,ang=84,bkb=56,kbg=54,life=540,size=12,fx='Stone',max=2),range=26))]),
+'Surveyor':dict(w='Heavy',series='RoR2 Mods',p=1.10,wk=.84,rn=1.62,ar=1.02,j=33,m='SPOOL',mc='7FE9FF',c='7FE9FF',tag='Blind. Armored. Something follows',sfx=('s_whif','n_spkboom','k_charge'),crash='storm',word='LIDAR OVERDRIVE!',rain='prop_lance_beam',
+  s=[('Q',dict(shot=S('tracer','P',n=8,gap=3,ox=15,oy=11,vx=4.4,r=3.6,dmg=1.7,ang=361,bkb=20,kbg=14,life=26,size=5,fx='Lead',max=12,point=1),range=96)),('S',dict(beam=106,range=100)),U(3.3,.7,10,32,trail=1),('S',dict(wide=1,ring=1,limp=1,k='W',range=20))]),
+'RubberDucky':dict(w='Ultraheavy',series='G.H.O.S.T',p=1.12,wk=.74,rn=1.44,ar=1.0,j=32,m='STATIC',mc='FF6FA5',c='FFD83A',tag='It was in the hallway. It is behind you now. Quack',sfx=('s_whip','ck_boom0','aw_bigroar'),crash='storm',word='HAZARD LEVEL 4!',rain='prop_mini_ducky',
+  s=[('Q',dict(shot=S('prop_static_rift','V',ox=13,oy=10,vx=2.0,r=10,dmg=11,ang=361,bkb=44,kbg=66,life=30,size=14,fx='Volt',spin=14,weak=200),range=60)),('S',dict(vel=[[13,19,7.0,0,0],[20,30,1.2,0,0]],inv=(10,21),range=58)),U(3.4,.6,10,30),('S',dict(wide=1,ring=1,limp=1,k='W',range=20,also=S('prop_mini_ducky','T',ox=-10,oy=2,vx=0,r=8,dmg=8,ang=80,bkb=46,kbg=50,life=480,size=7,fx='Volt',max=1)))]),
 }
 import os
 PW=json.load(open('power.json')) if os.path.exists('power.json') else {}
@@ -53,11 +57,11 @@ def shot(s,at):
         elif k in('both','pool','hop','flat','point'):o.append(f'{k} = true')
         else:o.append(f'{k} = {f(v)}')
     return 'new Shot { '+', '.join(o)+' }'
-out=['// made by for_vincent/critters: the 15 leaders of Critters of Calamity','using System.Collections.Generic;','','namespace SMASH;','','public static partial class CtDex','{','	public static readonly Critter[] All = new Critter[15]','	{']
+out=['// made by for_vincent/critters: the 15 leaders of Critters of Calamity','using System.Collections.Generic;','','namespace SMASH;','','public static partial class CtDex','{','	public static readonly Critter[] All = new Critter[17]','	{']
 for n in ORDER:
     d=D[n];d['p']=PW.get(n,d['p']);mj=json.load(open(f'{G}{n}/moves.json'));mv={x['anim']:x for x in mj['moves']};I=json.load(open(f'info_{n}.json'));sz=np.fromfile(f'pak/Clips/{n}.clips','<u1',0);big=json.load(open('size.json'))[n]
     tall=max(.72,min(1.1,big[1]/1.75));girth=max(1.0,min(1.45,(big[0]+big[2])/2/1.05))
-    sp=FEEL[n][0];q=[f'id = "{n}"',f'name = "{mj["name"]}"',f'role = "{mj["role"]}"',f'tag = "{d["tag"]}"',f'weight = Weight.{d["w"]}',f'power = {f(d["p"])}',f'walk = {f(d["wk"])}',f'run = {f(d["rn"])}',f'air = {f(d["ar"])}',f'jump = {f(d["j"])}',f'girth = {f(girth)}',f'tall = {f(tall)}',f'meter = "{d["m"]}"',f'meterCol = "{d["mc"]}"',f'color = "{d["c"]}"',f'swing = "{d["sfx"][0]}"',f'smash = "{d["sfx"][1]}"',f'roar = "{d["sfx"][2]}"',f'storm = {"true" if d["crash"]=="storm" else "false"}',f'word = "{d["word"]}"',f'rain = "{d.get("rain","")}"']
+    sp=FEEL[n][0];q=[f'id = "{n}"',f'series = "{d.get("series","Critters")}"',f'name = "{mj["name"]}"',f'role = "{mj["role"]}"',f'tag = "{d["tag"]}"',f'weight = Weight.{d["w"]}',f'power = {f(d["p"])}',f'walk = {f(d["wk"])}',f'run = {f(d["rn"])}',f'air = {f(d["ar"])}',f'jump = {f(d["j"])}',f'girth = {f(girth)}',f'tall = {f(tall)}',f'meter = "{d["m"]}"',f'meterCol = "{d["mc"]}"',f'color = "{d["c"]}"',f'swing = "{d["sfx"][0]}"',f'smash = "{d["sfx"][1]}"',f'roar = "{d["sfx"][2]}"',f'storm = {"true" if d["crash"]=="storm" else "false"}',f'word = "{d["word"]}"',f'rain = "{d.get("rain","")}"']
     H=[]
     for a,(kind,land,r,ang,bk,kg,fx,(mx,my)) in BASE.items():
         src=I[a];N=src[-1];hs=src[:-1];o=[]
@@ -90,7 +94,7 @@ for n in ORDER:
             c0=h0;p+=[f'win0 = {o["win"][0]}',f'win1 = {o["win"][1]}',f'strike = {max(o["win"][1]+2,c0-3)}'];c0=max(o['win'][1]+3,c0);hh=[hit(c0,max(h1,c0+6),13,9,11,dm*1.25,40,56,86,fx,0,ex)]
         elif k=='S':
             r=o.get('big',9);x=o.get('ox',max(11,min(16,hs[0]['far']*9)))
-            if o.get('beam'):hh=[hit(h0,h1,10+13*z,11,6,dm*.75,361,40,60,'Volt') for z in range(6)]
+            if o.get('beam'):hh=[hit(h0,h1,10+13*z,11,6,dm*.75,361,40,60,'Volt') for z in range(int(o['beam']/12.3))]
             elif o.get('reach'):hh=[hit(h0,h1,x0,9,6.4,dm*(1 if x0>28 else .8),361,44,76,'Slash') for x0 in(12,21,30,37)]
             elif o.get('push'):hh=[hit(h0,h1,x,8,9.5,dm*.7,28,72,44,fx)]
             elif o.get('wide'):hh=[hit(h0,h1,0,8,16 if n!='CurlyTail' else 17,dm*(.7 if o.get('heal') else .9),62,54,68,fx)]

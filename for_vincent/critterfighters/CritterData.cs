@@ -5,16 +5,17 @@ namespace SMASH;
 
 public static partial class CtDex
 {
-	public static readonly Critter[] All = new Critter[15]
+	public static readonly Critter[] All = new Critter[17]
 	{
 		new Critter
 		{
 			id = "CurlyTail",
+			series = "Critters",
 			name = "CURLY TAIL",
 			role = "HEAVY BRUISER",
 			tag = "A boar in golden armor. He charges, he gores, he never apologizes",
 			weight = Weight.Heavy,
-			power = 1.109f,
+			power = 1.101f,
 			walk = 0.86f,
 			run = 1.68f,
 			air = 1.04f,
@@ -59,11 +60,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "Necromouser",
+			series = "Critters",
 			name = "NECROMOUSER",
 			role = "ZONER / SUMMONER",
 			tag = "A mouse with a skull on a stick. The dead do his chores",
 			weight = Weight.Light,
-			power = 1.274f,
+			power = 1.306f,
 			walk = 0.92f,
 			run = 1.78f,
 			air = 1.14f,
@@ -108,11 +110,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "EmperorPenguin",
+			series = "Critters",
 			name = "EMPEROR PENGUIN",
 			role = "HEAVY BRAWLER / STAGE CONTROL",
 			tag = "King of the ice. Slides on his belly and makes it look noble",
 			weight = Weight.Heavy,
-			power = 1.223f,
+			power = 1.184f,
 			walk = 0.84f,
 			run = 1.62f,
 			air = 1f,
@@ -157,11 +160,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "Cockatrice",
+			series = "Critters",
 			name = "COCKATRICE",
 			role = "RUSHDOWN / STANCE",
 			tag = "Half rooster, half lizard, all bad ideas. Will eat your jewelry",
 			weight = Weight.Medium,
-			power = 1.097f,
+			power = 1.095f,
 			walk = 1.04f,
 			run = 2.1f,
 			air = 1.26f,
@@ -206,11 +210,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "ToadAlchemist",
+			series = "Critters",
 			name = "TOAD ALCHEMIST",
 			role = "TRAPPER / DEBUFF",
 			tag = "Poison, mushrooms, a very big hat. Do not drink anything he gives you",
 			weight = Weight.Medium,
-			power = 1.208f,
+			power = 1.202f,
 			walk = 0.88f,
 			run = 1.66f,
 			air = 1.18f,
@@ -255,11 +260,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "Pyromaniac",
+			series = "Critters",
 			name = "PYROMANIAC",
 			role = "GLASS CANNON / RUSHDOWN",
 			tag = "A squirrel with matches. The forest was here a minute ago",
 			weight = Weight.Superlight,
-			power = 0.876f,
+			power = 0.883f,
 			walk = 1.12f,
 			run = 2.28f,
 			air = 1.36f,
@@ -304,11 +310,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "BandOfTroublemakers",
+			series = "Critters",
 			name = "TROUBLEMAKERS",
 			role = "TRICKSTER / ALL-ROUNDER",
 			tag = "Three tanukis, one drum, no adult supervision",
 			weight = Weight.Medium,
-			power = 1.4f,
+			power = 1.416f,
 			walk = 0.96f,
 			run = 1.86f,
 			air = 1.2f,
@@ -353,11 +360,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "PlatyPope",
+			series = "Critters",
 			name = "PLATY-POPE",
 			role = "DEFENSIVE / ZONER",
 			tag = "Holy, humble and extremely armed. Bring a donation",
 			weight = Weight.Medium,
-			power = 1.226f,
+			power = 1.249f,
 			walk = 0.84f,
 			run = 1.58f,
 			air = 1.06f,
@@ -402,11 +410,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "CarnivorousQueen",
+			series = "Critters",
 			name = "CARNIVOROUS QUEEN",
 			role = "ASSASSIN / COMBO",
 			tag = "She wraps you, she eats you, she grows. In that order",
 			weight = Weight.Light,
-			power = 0.999f,
+			power = 1.012f,
 			walk = 1.08f,
 			run = 2.16f,
 			air = 1.32f,
@@ -451,11 +460,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "Consul",
+			series = "Critters",
 			name = "CONSUL",
 			role = "TACTICIAN / ALL-ROUNDER",
 			tag = "A rooster of the Republic. He brought a legion, a shield and a cannon",
 			weight = Weight.Medium,
-			power = 1.114f,
+			power = 1.158f,
 			walk = 0.94f,
 			run = 1.8f,
 			air = 1.14f,
@@ -500,11 +510,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "KingOfTheMillions",
+			series = "Critters",
 			name = "KING OF MILLIONS",
 			role = "SWARM / HEAVYWEIGHT",
 			tag = "One king. Several million rabbits. You do the math",
 			weight = Weight.Heavy,
-			power = 1.327f,
+			power = 1.35f,
 			walk = 0.88f,
 			run = 1.7f,
 			air = 1.06f,
@@ -549,11 +560,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "CapybaraTrader",
+			series = "Critters",
 			name = "CAPYBARA TRADER",
 			role = "COUNTER / TANK",
 			tag = "He is fine. Everything is fine. Would you like to buy something?",
 			weight = Weight.Ultraheavy,
-			power = 1.341f,
+			power = 1.394f,
 			walk = 0.76f,
 			run = 1.46f,
 			air = 0.96f,
@@ -598,11 +610,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "BloomingBriar",
+			series = "Critters",
 			name = "BLOOMING BRIAR",
 			role = "HEAVY ZONER / TURRET",
 			tag = "Pretty flower. Terrible neighbor",
 			weight = Weight.Heavy,
-			power = 1.198f,
+			power = 1.196f,
 			walk = 0.72f,
 			run = 1.38f,
 			air = 1f,
@@ -647,11 +660,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "Faust",
+			series = "Critters",
 			name = "FAUST",
 			role = "MAGE / SUMMONER",
 			tag = "A goat with a book. The book is looking back at you",
 			weight = Weight.Light,
-			power = 1.179f,
+			power = 1.181f,
 			walk = 0.9f,
 			run = 1.72f,
 			air = 1.14f,
@@ -696,11 +710,12 @@ public static partial class CtDex
 		new Critter
 		{
 			id = "MoleAndShrew",
+			series = "Critters",
 			name = "MOLE & SHREW",
 			role = "DUO / TRICKSTER",
 			tag = "Two business partners. You have already signed",
 			weight = Weight.Medium,
-			power = 1.07f,
+			power = 1.068f,
 			walk = 1f,
 			run = 1.92f,
 			air = 1.2f,
@@ -740,6 +755,106 @@ public static partial class CtDex
 				new FaunaMove { id = "ct_MoleAndShrew1", name = "TUNNEL AMBUSH", style = "MOLE & SHREW", slot = 1, kind = 'S', end = 55, desc = "Dives under dirt mound bursting forward.", range = 66f, hits = new Hit[] { new Hit { f0 = 16, f1 = 38, id = 0, ox = 11f, oy = 6f, r = 9f, dmg = 13f, ang = 45f, bkb = 54f, kbg = 72f, fx = Fx.Slam } }, vel = new float[][] { new float[] { 8f, 30f, 2.7f, 0f, 0f } }, inv0 = 9, inv1 = 26, dig = true },
 				new FaunaMove { id = "ct_MoleAndShrew2", name = "TUNNEL ESCAPE", style = "MOLE & SHREW", slot = 2, kind = 'U', end = 48, desc = "Digs fast and erupts high back onto stage.", range = 13f, hits = new Hit[] { new Hit { f0 = 12, f1 = 30, id = 0, ox = 5f, oy = 12f, r = 9.2f, dmg = 10f, ang = 76f, bkb = 56f, kbg = 58f, fx = Fx.Slam } }, vel = new float[][] { new float[] { 12f, 30f, 0.7f, 3.7f, 2f } }, up = true, inv0 = 6, inv1 = 16, dig = true },
 				new FaunaMove { id = "ct_MoleAndShrew3", name = "BLACK MARKET", style = "MOLE & SHREW", slot = 3, kind = 'Q', end = 54, desc = "Drops a dirt mound trap springing Mercenaries.", range = 26f, shot = new Shot { f = 19, prop = "prop_dirt_mound", mode = 'T', n = 1, gap = 6, ox = 13f, oy = 1f, vx = 0f, vy = 0f, grav = 0f, r = 9f, dmg = 11f, ang = 84f, bkb = 56f, kbg = 54f, life = 540, size = 12f, fx = Fx.Stone, max = 2 } }
+			}
+		},
+		new Critter
+		{
+			id = "Surveyor",
+			series = "RoR2 Mods",
+			name = "THE SURVEYOR",
+			role = "HEAVY ZONER / GUNNER",
+			tag = "Blind. Armored. Something follows",
+			weight = Weight.Heavy,
+			power = 1.377f,
+			walk = 0.84f,
+			run = 1.62f,
+			air = 1.02f,
+			jump = 33f,
+			girth = 1.174f,
+			tall = 1.074f,
+			meter = "SPOOL",
+			meterCol = "7FE9FF",
+			color = "7FE9FF",
+			swing = "s_whif",
+			smash = "n_spkboom",
+			roar = "k_charge",
+			storm = true,
+			word = "LIDAR OVERDRIVE!",
+			rain = "prop_lance_beam",
+			hits = new Dictionary<string, (int, int, Hit[])>
+			{
+				["Jab1"] = (20, 0, new Hit[] { new Hit { f0 = 6, f1 = 10, id = 0, ox = 11f, oy = 14f, r = 5.2f, dmg = 2f, ang = 361f, bkb = 24f, kbg = 20f, fx = Fx.Punch } }),
+				["Jab2"] = (21, 0, new Hit[] { new Hit { f0 = 6, f1 = 10, id = 0, ox = 11.5f, oy = 8.276f, r = 5.4f, dmg = 3f, ang = 361f, bkb = 24f, kbg = 20f, fx = Fx.Punch } }),
+				["Jab3"] = (36, 0, new Hit[] { new Hit { f0 = 11, f1 = 17, id = 0, ox = 13f, oy = 13.101f, r = 6.8f, dmg = 4f, ang = 361f, bkb = 56f, kbg = 76f, fx = Fx.Punch } }),
+				["ForwardTilt"] = (32, 0, new Hit[] { new Hit { f0 = 11, f1 = 17, id = 0, ox = 14f, oy = 12.595f, r = 6.8f, dmg = 8f, ang = 361f, bkb = 42f, kbg = 82f, fx = Fx.Kick } }),
+				["UpTilt"] = (29, 0, new Hit[] { new Hit { f0 = 8, f1 = 14, id = 0, ox = 5f, oy = 16f, r = 7.6f, dmg = 8f, ang = 88f, bkb = 48f, kbg = 70f, fx = Fx.Punch } }),
+				["DownTilt"] = (30, 0, new Hit[] { new Hit { f0 = 10, f1 = 16, id = 0, ox = 12f, oy = 3.487f, r = 6.2f, dmg = 7f, ang = 76f, bkb = 46f, kbg = 44f, fx = Fx.Kick } }),
+				["DashAttack"] = (39, 0, new Hit[] { new Hit { f0 = 11, f1 = 24, id = 0, ox = 8f, oy = 10.583f, r = 8.2f, dmg = 10f, ang = 52f, bkb = 64f, kbg = 66f, fx = Fx.Slam } }),
+				["ForwardSmash"] = (53, 0, new Hit[] { new Hit { f0 = 21, f1 = 28, id = 0, ox = 15f, oy = 6.11f, r = 9.8f, dmg = 17f, ang = 361f, bkb = 44f, kbg = 92f, fx = Fx.Slam } }),
+				["UpSmash"] = (51, 0, new Hit[] { new Hit { f0 = 19, f1 = 26, id = 0, ox = 1f, oy = 19f, r = 9.8f, dmg = 16f, ang = 89f, bkb = 42f, kbg = 91f, fx = Fx.Slam } }),
+				["DownSmash"] = (59, 0, new Hit[] { new Hit { f0 = 24, f1 = 31, id = 0, ox = -11f, oy = 4f, r = 8.8f, dmg = 15f, ang = 33f, bkb = 44f, kbg = 86f, fx = Fx.Slam }, new Hit { f0 = 24, f1 = 31, id = 0, ox = 11f, oy = 4f, r = 9.6f, dmg = 15f, ang = 33f, bkb = 44f, kbg = 86f, fx = Fx.Slam } }),
+				["NeutralAir"] = (38, 9, new Hit[] { new Hit { f0 = 9, f1 = 16, id = 0, ox = 0f, oy = 9f, r = 11.8f, dmg = 9f, ang = 361f, bkb = 42f, kbg = 76f, fx = Fx.Kick }, new Hit { f0 = 17, f1 = 25, id = 0, ox = 0f, oy = 9f, r = 10.8f, dmg = 5.85f, ang = 361f, bkb = 38f, kbg = 64f, fx = Fx.Kick } }),
+				["ForwardAir"] = (40, 13, new Hit[] { new Hit { f0 = 13, f1 = 20, id = 0, ox = 12f, oy = 13.784f, r = 7.6f, dmg = 11f, ang = 361f, bkb = 42f, kbg = 88f, fx = Fx.Punch } }),
+				["BackAir"] = (38, 12, new Hit[] { new Hit { f0 = 12, f1 = 19, id = 0, ox = -11f, oy = 11.236f, r = 7.6f, dmg = 10f, ang = 361f, bkb = 42f, kbg = 92f, fx = Fx.Kick } }),
+				["UpAir"] = (37, 11, new Hit[] { new Hit { f0 = 10, f1 = 17, id = 0, ox = 3f, oy = 18f, r = 8.4f, dmg = 9f, ang = 84f, bkb = 44f, kbg = 82f, fx = Fx.Kick } }),
+				["DownAir"] = (44, 18, new Hit[] { new Hit { f0 = 16, f1 = 23, id = 0, ox = 0f, oy = 1f, r = 7.8f, dmg = 12f, ang = 270f, bkb = 32f, kbg = 82f, fx = Fx.Kick, meteor = true } })
+			},
+			moves = new FaunaMove[4]
+			{
+				new FaunaMove { id = "ct_Surveyor0", name = "ROTARY SURVEY GUN", style = "THE SURVEYOR", slot = 0, kind = 'Q', end = 53, desc = "Spools up the six barrels for rapid pushing rounds.", range = 96f, shot = new Shot { f = 21, prop = "tracer", mode = 'P', n = 8, gap = 3, ox = 15f, oy = 11f, vx = 4.4f, vy = 0f, grav = 0f, r = 3.6f, dmg = 1.7f, ang = 361f, bkb = 20f, kbg = 14f, life = 26, size = 5f, fx = Fx.Lead, max = 12, point = true } },
+				new FaunaMove { id = "ct_Surveyor1", name = "SURVEYOR LANCE", style = "THE SURVEYOR", slot = 1, kind = 'S', end = 58, desc = "Charges and fires a piercing beam of light.", range = 100f, hits = new Hit[] { new Hit { f0 = 17, f1 = 39, id = 0, ox = 10f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt }, new Hit { f0 = 17, f1 = 39, id = 0, ox = 23f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt }, new Hit { f0 = 17, f1 = 39, id = 0, ox = 36f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt }, new Hit { f0 = 17, f1 = 39, id = 0, ox = 49f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt }, new Hit { f0 = 17, f1 = 39, id = 0, ox = 62f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt }, new Hit { f0 = 17, f1 = 39, id = 0, ox = 75f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt }, new Hit { f0 = 17, f1 = 39, id = 0, ox = 88f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt }, new Hit { f0 = 17, f1 = 39, id = 0, ox = 101f, oy = 11f, r = 6f, dmg = 9.75f, ang = 361f, bkb = 40f, kbg = 60f, fx = Fx.Volt } }, beam = 106f },
+				new FaunaMove { id = "ct_Surveyor2", name = "THRUSTER BOOST", style = "THE SURVEYOR", slot = 2, kind = 'U', end = 51, desc = "Fires backpack EVA jets climbing skyward.", range = 13f, hits = new Hit[] { new Hit { f0 = 10, f1 = 32, id = 0, ox = 5f, oy = 12f, r = 9.2f, dmg = 10f, ang = 76f, bkb = 56f, kbg = 58f, fx = Fx.Slam } }, vel = new float[][] { new float[] { 10f, 32f, 0.7f, 3.3f, 2f } }, up = true, jet0 = 10, jet1 = 32 },
+				new FaunaMove { id = "ct_Surveyor3", name = "ACOUSTIC SHOCKWAVE", style = "THE SURVEYOR", slot = 3, kind = 'W', end = 59, desc = "360-degree sonar blast painting every foe in sight.", range = 20f, hits = new Hit[] { new Hit { f0 = 22, f1 = 36, id = 0, ox = 0f, oy = 8f, r = 16f, dmg = 12.6f, ang = 62f, bkb = 54f, kbg = 68f, fx = Fx.Slam } }, ring = 22, limp = 1 }
+			}
+		},
+		new Critter
+		{
+			id = "RubberDucky",
+			series = "G.H.O.S.T",
+			name = "THE RUBBER DUCKY",
+			role = "SUPER-HEAVY HORROR / STALKER",
+			tag = "It was in the hallway. It is behind you now. Quack",
+			weight = Weight.Ultraheavy,
+			power = 1.429f,
+			walk = 0.74f,
+			run = 1.44f,
+			air = 1f,
+			jump = 32f,
+			girth = 1.45f,
+			tall = 1.1f,
+			meter = "STATIC",
+			meterCol = "FF6FA5",
+			color = "FFD83A",
+			swing = "s_whip",
+			smash = "ck_boom0",
+			roar = "aw_bigroar",
+			storm = true,
+			word = "HAZARD LEVEL 4!",
+			rain = "prop_mini_ducky",
+			hits = new Dictionary<string, (int, int, Hit[])>
+			{
+				["Jab1"] = (21, 0, new Hit[] { new Hit { f0 = 5, f1 = 9, id = 0, ox = 11f, oy = 13.159f, r = 5.2f, dmg = 2f, ang = 361f, bkb = 24f, kbg = 20f, fx = Fx.Punch } }),
+				["Jab2"] = (24, 0, new Hit[] { new Hit { f0 = 7, f1 = 11, id = 0, ox = 11.5f, oy = 7.306f, r = 5.4f, dmg = 3f, ang = 361f, bkb = 24f, kbg = 20f, fx = Fx.Punch } }),
+				["Jab3"] = (39, 0, new Hit[] { new Hit { f0 = 13, f1 = 19, id = 0, ox = 13f, oy = 5.901f, r = 6.8f, dmg = 4f, ang = 361f, bkb = 56f, kbg = 76f, fx = Fx.Punch } }),
+				["ForwardTilt"] = (36, 0, new Hit[] { new Hit { f0 = 12, f1 = 18, id = 0, ox = 14f, oy = 9.37f, r = 6.8f, dmg = 8f, ang = 361f, bkb = 42f, kbg = 82f, fx = Fx.Kick } }),
+				["UpTilt"] = (31, 0, new Hit[] { new Hit { f0 = 9, f1 = 15, id = 0, ox = 5f, oy = 16f, r = 7.6f, dmg = 8f, ang = 88f, bkb = 48f, kbg = 70f, fx = Fx.Punch } }),
+				["DownTilt"] = (31, 0, new Hit[] { new Hit { f0 = 10, f1 = 16, id = 0, ox = 12f, oy = 2.1f, r = 6.2f, dmg = 7f, ang = 76f, bkb = 46f, kbg = 44f, fx = Fx.Kick } }),
+				["DashAttack"] = (41, 0, new Hit[] { new Hit { f0 = 12, f1 = 25, id = 0, ox = 8f, oy = 6.338f, r = 8.2f, dmg = 10f, ang = 52f, bkb = 64f, kbg = 66f, fx = Fx.Slam } }),
+				["ForwardSmash"] = (62, 0, new Hit[] { new Hit { f0 = 24, f1 = 31, id = 0, ox = 15f, oy = 5.4f, r = 9.8f, dmg = 17f, ang = 361f, bkb = 44f, kbg = 92f, fx = Fx.Slam } }),
+				["UpSmash"] = (54, 0, new Hit[] { new Hit { f0 = 20, f1 = 27, id = 0, ox = 1f, oy = 19f, r = 9.8f, dmg = 16f, ang = 89f, bkb = 42f, kbg = 91f, fx = Fx.Slam } }),
+				["DownSmash"] = (62, 0, new Hit[] { new Hit { f0 = 25, f1 = 32, id = 0, ox = -11f, oy = 4f, r = 8.8f, dmg = 15f, ang = 33f, bkb = 44f, kbg = 86f, fx = Fx.Slam }, new Hit { f0 = 25, f1 = 32, id = 0, ox = 11f, oy = 4f, r = 9.6f, dmg = 15f, ang = 33f, bkb = 44f, kbg = 86f, fx = Fx.Slam } }),
+				["NeutralAir"] = (39, 9, new Hit[] { new Hit { f0 = 9, f1 = 16, id = 0, ox = 0f, oy = 9f, r = 11.8f, dmg = 9f, ang = 361f, bkb = 42f, kbg = 76f, fx = Fx.Kick }, new Hit { f0 = 17, f1 = 25, id = 0, ox = 0f, oy = 9f, r = 10.8f, dmg = 5.85f, ang = 361f, bkb = 38f, kbg = 64f, fx = Fx.Kick } }),
+				["ForwardAir"] = (42, 13, new Hit[] { new Hit { f0 = 13, f1 = 20, id = 0, ox = 12f, oy = 5.247f, r = 7.6f, dmg = 11f, ang = 361f, bkb = 42f, kbg = 88f, fx = Fx.Punch } }),
+				["BackAir"] = (42, 12, new Hit[] { new Hit { f0 = 14, f1 = 21, id = 0, ox = -11f, oy = 6.732f, r = 7.6f, dmg = 10f, ang = 361f, bkb = 42f, kbg = 92f, fx = Fx.Kick } }),
+				["UpAir"] = (37, 11, new Hit[] { new Hit { f0 = 10, f1 = 17, id = 0, ox = 3f, oy = 18f, r = 8.4f, dmg = 9f, ang = 84f, bkb = 44f, kbg = 82f, fx = Fx.Kick } }),
+				["DownAir"] = (46, 18, new Hit[] { new Hit { f0 = 18, f1 = 25, id = 0, ox = 0f, oy = 1f, r = 7.8f, dmg = 12f, ang = 270f, bkb = 32f, kbg = 82f, fx = Fx.Kick, meteor = true } })
+			},
+			moves = new FaunaMove[4]
+			{
+				new FaunaMove { id = "ct_RubberDucky0", name = "ECHOING QUACK", style = "THE RUBBER DUCKY", slot = 0, kind = 'Q', end = 56, desc = "Deafening echoing quack rippling with Nightmare Static.", range = 60f, shot = new Shot { f = 23, prop = "prop_static_rift", mode = 'V', n = 1, gap = 6, ox = 13f, oy = 10f, vx = 2f, vy = 0f, grav = 0f, r = 10f, dmg = 11f, ang = 361f, bkb = 44f, kbg = 66f, life = 30, size = 14f, fx = Fx.Volt, max = 3, spin = 14f, weak = 200 } },
+				new FaunaMove { id = "ct_RubberDucky1", name = "BLINK AMBUSH", style = "THE RUBBER DUCKY", slot = 1, kind = 'S', end = 62, desc = "Teleports behind the nearest foe to strike unseen.", range = 58f, hits = new Hit[] { new Hit { f0 = 20, f1 = 42, id = 0, ox = 11f, oy = 6.069f, r = 9f, dmg = 13f, ang = 45f, bkb = 54f, kbg = 72f, fx = Fx.Slam } }, vel = new float[][] { new float[] { 13f, 19f, 7f, 0f, 0f }, new float[] { 20f, 30f, 1.2f, 0f, 0f } }, inv0 = 10, inv1 = 21 },
+				new FaunaMove { id = "ct_RubberDucky2", name = "HAUNTED PLUNGE", style = "THE RUBBER DUCKY", slot = 2, kind = 'U', end = 55, desc = "Leaps skyward crashing down through reality.", range = 13f, hits = new Hit[] { new Hit { f0 = 10, f1 = 34, id = 0, ox = 5f, oy = 12f, r = 9.2f, dmg = 10f, ang = 76f, bkb = 56f, kbg = 58f, fx = Fx.Slam } }, vel = new float[][] { new float[] { 10f, 30f, 0.6f, 3.4f, 2f } }, up = true },
+				new FaunaMove { id = "ct_RubberDucky3", name = "NIGHTMARE STATIC", style = "THE RUBBER DUCKY", slot = 3, kind = 'W', end = 65, desc = "Emits an oppressive crimson static field freezing nearby foes.", range = 20f, hits = new Hit[] { new Hit { f0 = 26, f1 = 40, id = 0, ox = 0f, oy = 8f, r = 16f, dmg = 12.6f, ang = 62f, bkb = 54f, kbg = 68f, fx = Fx.Volt } }, ring = 26, limp = 1, shot = new Shot { f = 26, prop = "prop_mini_ducky", mode = 'T', n = 1, gap = 6, ox = -10f, oy = 2f, vx = 0f, vy = 0f, grav = 0f, r = 8f, dmg = 8f, ang = 80f, bkb = 46f, kbg = 50f, life = 480, size = 7f, fx = Fx.Volt, max = 1 } }
 			}
 		},
 	};

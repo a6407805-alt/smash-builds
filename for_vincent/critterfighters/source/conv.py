@@ -1,10 +1,10 @@
 import json,struct,os,sys,re,subprocess,numpy as np
 from scipy.spatial.transform import Rotation as Ro
 G='src/';OUT='pak/'
-ORDER='CurlyTail Necromouser EmperorPenguin Cockatrice ToadAlchemist Pyromaniac BandOfTroublemakers PlatyPope CarnivorousQueen Consul KingOfTheMillions CapybaraTrader BloomingBriar Faust MoleAndShrew'.split()
+ORDER='CurlyTail Necromouser EmperorPenguin Cockatrice ToadAlchemist Pyromaniac BandOfTroublemakers PlatyPope CarnivorousQueen Consul KingOfTheMillions CapybaraTrader BloomingBriar Faust MoleAndShrew Surveyor RubberDucky'.split()
 COL={'EmperorPenguin':{'Body':'24466B'},'CarnivorousQueen':{'Body':'4F7B2E','Blanket':'C9B23A','Hell':'A81E22'},'MoleAndShrew':{'Body':'26262C'},'PlatyPope':{'Body':'B0835A'}}
 #            attack speed, wind-up share, pose size
-FEEL={'CurlyTail':(1,1,1),'Necromouser':(1,1,1.1),'EmperorPenguin':(.94,1.12,1.35),'Cockatrice':(1.12,.9,1.3),'ToadAlchemist':(.98,1.1,1.6),'Pyromaniac':(1.2,.82,1.4),'BandOfTroublemakers':(1.04,1.06,1.35),'PlatyPope':(.95,1.08,1.35),'CarnivorousQueen':(1.16,.8,1.3),'Consul':(1.05,.95,1.35),'KingOfTheMillions':(.95,1.1,1.35),'CapybaraTrader':(.88,1.18,1.5),'BloomingBriar':(.9,1.15,1.5),'Faust':(.98,1.02,1.4),'MoleAndShrew':(1.1,.92,1.4)}
+FEEL={'CurlyTail':(1,1,1),'Necromouser':(1,1,1.1),'EmperorPenguin':(.94,1.12,1.35),'Cockatrice':(1.12,.9,1.3),'ToadAlchemist':(.98,1.1,1.6),'Pyromaniac':(1.2,.82,1.4),'BandOfTroublemakers':(1.04,1.06,1.35),'PlatyPope':(.95,1.08,1.35),'CarnivorousQueen':(1.16,.8,1.3),'Consul':(1.05,.95,1.35),'KingOfTheMillions':(.95,1.1,1.35),'CapybaraTrader':(.88,1.18,1.5),'BloomingBriar':(.9,1.15,1.5),'Faust':(.98,1.02,1.4),'MoleAndShrew':(1.1,.92,1.4),'Surveyor':(.97,1.05,1.3),'RubberDucky':(.9,1.15,1.45)}
 LOOP={'Idle','Walk','Run','Fall','Crouch','Shield','Launched','LedgeHang','Hold','CrashLoop'}
 ATK='Jab1 Jab2 Jab3 ForwardTilt Roundhouse UpTilt DownTilt DashAttack ForwardSmash UpSmash DownSmash NeutralAir ForwardAir BackAir UpAir DownAir Grab Throw ItemSwing SpecialNeutral SpecialSide SpecialUp SpecialDown CrashFinish'.split()
 MAP={'Head':'head','Chest':'spine','HandL':'hand.l','HandR':'hand.r','FootL':'foot.l','FootR':'foot.r','Tail':'tail','ForearmL':'fore.l','ForearmR':'fore.r','UpperArmL':'uarm.l','UpperArmR':'uarm.r'}

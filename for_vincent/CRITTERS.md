@@ -1,6 +1,8 @@
-# Adding the 15 Critters of Calamity leaders
+# Adding the 15 Critters of Calamity leaders, the Surveyor and the Rubber Ducky
 
-They become fighters 28 to 42, so add [Wilbur](WILBUR.md) (26) and [Iron Fauna](IRONFAUNA.md) (27) first. They run on the special move engine of Iron Fauna.
+> **Update: freeze fixed.** If you already added the critters, paste the [throw fix](#throw-fix-needed) into `Fighter.cs`. Without it a critter that throws somebody stays stuck.
+
+They become fighters 28 to 44 (43 is the Surveyor, 44 the Rubber Ducky), so add [Wilbur](WILBUR.md) (26) and [Iron Fauna](IRONFAUNA.md) (27) first. They run on the special move engine of Iron Fauna.
 
 ![The critters](critterfighters/critters.jpg)
 
@@ -89,6 +91,21 @@ case string _ when Crit:
 	return;
 ```
 
+### Throw fix (needed)
+
+In `ThrowTick` a throw ended only at `move.end`. The critters' throw clips are shorter than that, so the thrower never came out of it, and a thrower can't be hit either. In `Fighter.cs`, above `ThrowTick`:
+```csharp
+private bool ClipDone => !loop && clip != null && ct >= (float)clip.frames;
+```
+In `ThrowTick`, the release and the end:
+```csharp
+if (holding >= 0 && (ct >= (float)move.land || ClipDone))
+```
+```csharp
+if (ct >= (float)move.end || ClipDone)
+```
+Make the same `|| ClipDone` change at the two `ct >= (float)move.end` lines in `Fauna.cs`.
+
 **World.cs**: in `StepProj`, before `piggas`:
 ```csharp
 if (item.k == "ct")
@@ -130,6 +147,8 @@ if (item < 0 || item >= f.Count) { continue; }
 
 ## Tested, in a rebuilt copy of the game
 
-- Every move of all 15 on a dummy
-- More than 10,000 CPU matches against everybody. Each critter wins between 40% and 56%
+- Every move of all 17 on a dummy
+- 6,000 matches of a player who grabs a lot against the CPU, watching for anybody who gets stuck: none
+- More than 10,000 CPU matches against everybody. Each of the 15 critters wins between 40% and 56%
+- Not made yet: lore clips for the Surveyor and the Rubber Ducky
 - Not tested: a LAN match with critters, a real phone
