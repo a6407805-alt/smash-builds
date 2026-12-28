@@ -1,0 +1,487 @@
+{
+  "id": "BandOfTroublemakers",
+  "name": "TROUBLEMAKERS",
+  "role": "TRICKSTER / ALL-ROUNDER",
+  "weight": 1.04,
+  "runSpeed": 1.02,
+  "jumps": 2,
+  "mechanic": "COINS & FALLEN LEAVES: Throwing Coins (SpecialNeutral) and placing hidden Leaf Traps (SpecialDown) controls the stage. Each Coin hit adds 1 Coin (max 3), boosting Taiko Shockwave (SpecialSide) knockback! Fallen Leaves flip into Prank (drops a bonus Coin) or Trap (brief stun).",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "TOP-PAW BONK",
+      "desc": "Top tanuki leans in with a cheeky slap.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick mischievous starter."
+    },
+    {
+      "anim": "Jab2",
+      "name": "MID-PAW JAB",
+      "desc": "Middle tanuki punches straight out.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Crisp combo extension."
+    },
+    {
+      "anim": "Jab3",
+      "name": "TAIKO THUMP",
+      "desc": "Whole stack bangs the belly drum forward.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Chest",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Booming knockback finish."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "STACK LEAN",
+      "desc": "Tipping three-tanuki forward headbutt.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Funny long-reach lean poke."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "DRUM SPIN",
+      "desc": "Spins the whole tanuki tower around.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide playful sweep."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "HOPPING BONK",
+      "desc": "Top tanuki pops upward cheering.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp vertical juggle."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "LEAF TRIP",
+      "desc": "Bottom tanuki sweeps a leaf low.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low trip."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "TUMBLE ROLL",
+      "desc": "Whole stack barrels forward giggling.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Wobbly advancing attack."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "THUNDEROUS TAIKO",
+      "desc": "Massive drum beat blasting shockwaves.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "Chest",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Heavy booming forward smash."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "ACROBAT TOWER",
+      "desc": "Top tanuki springs sky-high off shoulders.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical launch."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "DRUMQUAKE",
+      "desc": "Stomps the ground dropping Fallen Leaves.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Hits both sides low."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "TANUKI WHIRL",
+      "desc": "Three-critter spinning tower midair.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "All-around playful nair."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "BONK DROP",
+      "desc": "Tips whole stack forward swinging drum.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong horizontal aerial."
+    },
+    {
+      "anim": "BackAir",
+      "name": "TAIL BOUNCE",
+      "desc": "Whips fluffy striped tanuki tail back.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast crisp back-air."
+    },
+    {
+      "anim": "UpAir",
+      "name": "STACK TOSS",
+      "desc": "Upper tanuki swats upward overhead.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Easy juggling hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "CANNON STACK",
+      "desc": "Plummets straight down like a heavy drum.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Solid meteor slam."
+    },
+    {
+      "anim": "Grab",
+      "name": "GROUP HUG",
+      "desc": "All three tanukis snatch together.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Wide goofy grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "DRUM BOOP",
+      "desc": "Tiny rhythmic belly-drum tap.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Chest",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick chip pummel."
+    },
+    {
+      "anim": "Throw",
+      "name": "SWITCHEROO FLING",
+      "desc": "Spins foe around and tosses forward.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Disorients and launches."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM BONK",
+      "desc": "Swings held item with cheeky grin.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "COIN TOSS",
+      "desc": "Flings gleaming Coin Tokens straight ahead.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Coin projectile: fast horizontal arc that stacks Coins on hit."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "TAIKO SHOCKWAVE",
+      "desc": "Bangs a booming shockwave dashing ahead.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "Chest",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Taiko Drum: sends out a wide booming ring amplified by held Coins."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "SWITCHEROO LEAP",
+      "desc": "Swaps top-to-bottom midair vaulting skyward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "Head",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery (inspired by Switcheroo): chaotic acrobatic bounce back onto stage."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "FALLEN LEAF TRAP",
+      "desc": "Slips a hidden Fallen Leaf onto the ground.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropB",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Fallen Leaves: steps trigger either a Prank (Coin drop) or Trap (brief stun)."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "BELLY DRUM RALLY",
+      "desc": "All three beat drums in thunderous rhythm.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: scatters Coins and Fallen Leaves everywhere."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "PARADE OF PRANKS",
+      "desc": "Wobbly high-speed drum march across stage.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "Chest",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops bouncing forward blasting rhythmic shockwaves."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "GRAND FINALE DRUM",
+      "desc": "Triple-stack thunderous Taiko explosion.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal coin-and-drum shockwave blasting foes off-stage."
+    }
+  ]
+}
