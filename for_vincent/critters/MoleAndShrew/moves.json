@@ -1,0 +1,487 @@
+{
+  "id": "MoleAndShrew",
+  "name": "MOLE & SHREW",
+  "role": "DUO / TRICKSTER",
+  "weight": 0.86,
+  "runSpeed": 1.06,
+  "jumps": 2,
+  "mechanic": "BLACK MARKET & BOUNTY: From the board game rulebook, hitting with Contracts (SpecialNeutral) places a Weak Point/Bounty mark on the rival (+15% damage from the duo's next attack!). Tunnel Digs (SpecialUp/Down) pop up cleanly behind guarded edges.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "MEMO SLAP",
+      "desc": "Crisp quick contract-page smack.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast starter jab."
+    },
+    {
+      "anim": "Jab2",
+      "name": "CLAW DIG",
+      "desc": "Mole swipes sharply forward.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Snappy combo link."
+    },
+    {
+      "anim": "Jab3",
+      "name": "BRIEFCASE BONK",
+      "desc": "Slams heavy leather briefcase shut.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "PropA",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Strong businesslike finish."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "SIGN HERE!",
+      "desc": "Shrew jabs ledger forward fast.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean mid-range poke."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "TAG-TEAM SPIN",
+      "desc": "Both partners spin briefcase wide.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "PropA",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Covers both sides cleanly."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "UPPER-CLAW",
+      "desc": "Mole pops upward digging gravel.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp anti-air scoop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "DIRT KICK",
+      "desc": "Low scraping tunnel dirt kick.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low trip."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "COURIER RUSH",
+      "desc": "Duo dashes ahead briefcase leading.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "PropA",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sneaky quick lunge."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "HOSTILE TAKEOVER",
+      "desc": "Massive two-handed Briefcase smash!",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Heavy knockback finisher."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "PROMOTION POP",
+      "desc": "Shrew vaults upward waving contract.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical KO."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "TUNNEL ERUPT",
+      "desc": "Mole bursts dirt up on both sides.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Low radial ambush."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "SYNERGY SPIN",
+      "desc": "Compact duo spinning tumble.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Solid multi-hit nair."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "CASE CHOP",
+      "desc": "Brings briefcase edge sharply down.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "PropA",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Crisp edgeguard."
+    },
+    {
+      "anim": "BackAir",
+      "name": "SHREW KICK",
+      "desc": "Snappy tag-team kick backward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast rear knockback."
+    },
+    {
+      "anim": "UpAir",
+      "name": "LEDGER LIFT",
+      "desc": "Flips briefcase upward overhead.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean juggle hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "HEAVY AUDIT",
+      "desc": "Drops weighted briefcase straight down.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "PropA",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "ABDUCTION GRAB",
+      "desc": "Quick sneaky snatch from front.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Fast sneaky grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "FINE PRINT",
+      "desc": "Tiny sharp pin-prick chip.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Fast pummel."
+    },
+    {
+      "anim": "Throw",
+      "name": "REPO TOSS",
+      "desc": "Hurls enemy out cleanly.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "PropA",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sets up Bounty mark."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "CASE ITEM",
+      "desc": "Swings held item efficiently.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "CONTRACT FLING",
+      "desc": "Tosses a binding Bounty contract straight ahead.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Marks hit foe with Weak Point (+15% damage on next duo strike)."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "TUNNEL AMBUSH",
+      "desc": "Dives under dirt mound bursting forward.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Abduction Tunnel: slips under projectiles and pops up striking."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "TUNNEL ESCAPE",
+      "desc": "Digs fast and erupts high back onto stage.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "PropB",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery (inspired by The Split): safe vertical tunnel emergence."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "BLACK MARKET",
+      "desc": "Drops a dirt mound trap springing Mercenaries.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropB",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Black Market: bursts upward launching trespassers."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "FINE PRINT DUE",
+      "desc": "Ledger glows as contracts swirl.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: marks nearby foes with massive golden Bounties."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "DEBT COLLECTED",
+      "desc": "Duo charges throwing briefcases & dirt.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops bulldozing debtors across stage."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "HOSTILE BUYOUT",
+      "desc": "Giant exploding Briefcase & Tunnel eruption.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal contract slam cashing in all Bounties."
+    }
+  ]
+}
