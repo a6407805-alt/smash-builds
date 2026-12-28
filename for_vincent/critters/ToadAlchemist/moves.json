@@ -1,0 +1,487 @@
+{
+  "id": "ToadAlchemist",
+  "name": "TOAD ALCHEMIST",
+  "role": "TRAPPER / DEBUFF",
+  "weight": 0.94,
+  "runSpeed": 0.9,
+  "jumps": 2,
+  "mechanic": "POISON COUNTERS: From the board game rulebook, Toxic Ooze (SpecialNeutral), Croak Burst (SpecialSide), and Mushrooms (SpecialDown) apply Poison Counters (up to 3) to enemies. At 3 counters the poison pops for 8% burst damage and resets! Taking damage also triggers Toxic Hide (brief close-range poison aura).",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "FROG SLAP",
+      "desc": "Quick webbed-hand smack.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast starter slap."
+    },
+    {
+      "anim": "Jab2",
+      "name": "POTION TAP",
+      "desc": "Bops forward with a corked vial.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Applies light toxic puff."
+    },
+    {
+      "anim": "Jab3",
+      "name": "HAT BUMP",
+      "desc": "Leaps forward bumping wide mushroom hat.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Knocks enemies back safely."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "TONGUE FLICK",
+      "desc": "Snaps head forward in a toxic spit jab.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Long quick poke."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "ROBE TWIRL",
+      "desc": "Spins wide splashing vial droplets.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide double-sided swipe."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "TOADSTOOL TOSS",
+      "desc": "Flicks mushroom hat straight up.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp anti-air scoop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "MUDDY KICK",
+      "desc": "Low webbed-foot sweep.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast trip starter."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "LEAPING HOP",
+      "desc": "Springs forward belly-first.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Bouncy frog lunge."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "BREWING BOMB",
+      "desc": "Hurls an overcharged Toxic Ooze flask.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Heavy splashing poison blast."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "SPORE ERUPTION",
+      "desc": "Explodes purple spores above his hat.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical launch."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "GARDEN SLAM",
+      "desc": "Drops a giant poisonous Mushroom beside him.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Wide radial poison bump."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "BOUNCY SPIN",
+      "desc": "Round frog spin midair.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Covers all angles cleanly."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "FLASK SWIPE",
+      "desc": "Swings a glowing potion flask downward.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong aerial poke."
+    },
+    {
+      "anim": "BackAir",
+      "name": "HAMP-BACK KICK",
+      "desc": "Kicks both webbed feet backward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "FootL",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Solid rear knockback."
+    },
+    {
+      "anim": "UpAir",
+      "name": "CAP LIFT",
+      "desc": "Pops mushroom hat upward.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean juggle hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "TOAD DROP",
+      "desc": "Meteor-drops wide hat-and-belly straight down.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Heavy downward drop."
+    },
+    {
+      "anim": "Grab",
+      "name": "STICKY GRAB",
+      "desc": "Reaches out with sticky frog hands.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Solid short-range grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "TOXIC BOOP",
+      "desc": "Rubs poisoned vial on held enemy.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick poison chip."
+    },
+    {
+      "anim": "Throw",
+      "name": "CROAK TOSS",
+      "desc": "Flings held foe straight out.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sets up mushroom trap spacing."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM TOSS-SWING",
+      "desc": "Swings held item with stubby arm.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "TOXIC OOZE",
+      "desc": "Lobs a bubbling green poison flask forward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Applies 1 Poison Counter on hit and splashes a brief green hazard puddle."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "CROAK HOP",
+      "desc": "Bounds forward leaving bursting poison spores.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "Chest",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Croak leap: lunges ahead and pops poisonous Fragile bursts on contact."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "SPORE BOUNCE",
+      "desc": "Plants a springy Mushroom and rockets upward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "PropB",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery: spawns a bouncing giant mushroom under feet launching the Toad high."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "PLANT MUSHROOM",
+      "desc": "Plants a Mushroom trap that sprays poison.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropB",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Garden mushroom: sits on floor and bursts into a toxic cloud when enemies step close."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "WHITE ROT BREW",
+      "desc": "Chugs a Tonic and summons Rotten Spores.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: brews a bubbling neon cauldron cloud around the Toad."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "PLAGUE HOP",
+      "desc": "Hops wildly trailing toxic potion flasks.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops tossing bubbling flasks along the ground."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "CAULDRON OVERFLOW",
+      "desc": "Shatters a colossal Toxic Mushroom bomb.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: pops every poison stack in one massive spore detonation."
+    }
+  ]
+}
