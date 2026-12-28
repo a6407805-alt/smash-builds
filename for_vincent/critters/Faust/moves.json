@@ -1,0 +1,487 @@
+{
+  "id": "Faust",
+  "name": "FAUST",
+  "role": "MAGE / SUMMONER",
+  "weight": 0.9,
+  "runSpeed": 0.94,
+  "jumps": 2,
+  "mechanic": "PURGATORY & BINDINGS: From the board game rulebook, landing Grimoire spells fills Purgatory (max 5). At 3+ Purged, Faust summons a towering Demon Claw (SpecialSide / Crash) for massive damage and knockback! KO resets Purgatory.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "HORN JAB",
+      "desc": "Sharp forward goat-horn flick.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick starter poke."
+    },
+    {
+      "anim": "Jab2",
+      "name": "HEX SNAP",
+      "desc": "Cursed flame snap from open palm.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Clean mid-range spark."
+    },
+    {
+      "anim": "Jab3",
+      "name": "TOME SLAM",
+      "desc": "Snaps heavy Grimoire shut on foe.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "PropA",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Solid knockback ender."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "CULTIST THRUST",
+      "desc": "Steps forward thrusting dark energy.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp spacing poke."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "ROBE SWEEP",
+      "desc": "Spins dark cultist robes wide.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide double-sided reset."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "GRIMOIRE LIFT",
+      "desc": "Flips glowing tome skyward.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "PropA",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Strong anti-air pop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "HOOF SKIM",
+      "desc": "Low sharp cloven-hoof sweep.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low trip."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "SIGIL DASH",
+      "desc": "Glides ahead wrapped in red runes.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast advancing burst."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "CANTO INFERNO",
+      "desc": "Blasts crimson demon fire from Grimoire.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Heavy KO beam."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "PORTAL ERUPTION",
+      "desc": "Calls a fiery pillar rising overhead.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Kills off the top."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "RITUAL RING",
+      "desc": "Ignores shields briefly blasting red runes out.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Low radial shockwave."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "OCCULT WHIRL",
+      "desc": "Tucked spin surrounded by floating runes.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean all-around nair."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "TOME CHOP",
+      "desc": "Swings glowing Grimoire downward.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "PropA",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong edgeguard."
+    },
+    {
+      "anim": "BackAir",
+      "name": "HEX BACK-KICK",
+      "desc": "Kicks cloven hooves backward with sparks.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "FootL",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Solid rear KO kick."
+    },
+    {
+      "anim": "UpAir",
+      "name": "RUNE RISE",
+      "desc": "Thrusts cursed hands upward.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Easy juggle follow-up."
+    },
+    {
+      "anim": "DownAir",
+      "name": "ABYSS DROP",
+      "desc": "Sends a downward crimson rune spike.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "PropA",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sharp meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "ELDRITCH GRIP",
+      "desc": "Binds foe momentarily with dark threads.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Solid mystic grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "CURSE TAP",
+      "desc": "Brands held enemy with tiny rune.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick chip damage."
+    },
+    {
+      "anim": "Throw",
+      "name": "BANISH FLING",
+      "desc": "Flings enemy out of Summoning Circle.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sets up spell spacing."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "RITUAL SWING",
+      "desc": "Swings held item with flair.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "GRIMOIRE SPELL",
+      "desc": "Reads a cursed page firing a red hex bolt.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Grimoire: builds +1 Purgatory on hit."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "DEMON CALL",
+      "desc": "Unleashes a roaring demonic surge ahead.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Canto Inferno: stronger wide demon strike at 3+ Purgatory."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "VOID PORTAL",
+      "desc": "Opens a red rift warping high upward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "PropB",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery: smooth crimson portal vault back to stage."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "SUMMONING CIRCLE",
+      "desc": "Etches a glowing crimson circle on the floor.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropB",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Summoning Circle: charges Purgatory and erupts when enemies step inside."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "SECRETS OF ANCIENTS",
+      "desc": "Levitation circle blazes under Faust.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: flips open the Grimoire releasing blinding crimson fire."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "UNBOUND MARCH",
+      "desc": "Glides ahead inside a blazing Summoning Circle.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops scorching enemies beneath floating runes."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "HORNED BEAST",
+      "desc": "Calls a massive demonic burst shattering the circle.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal crimson explosion blasting foes skyward."
+    }
+  ]
+}
