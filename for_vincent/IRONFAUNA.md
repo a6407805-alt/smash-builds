@@ -285,6 +285,14 @@ case 32:
 	Nav();
 	break;
 ```
+![Dojo page with clips](ironfauna/dojo_page.jpg)
+
+The Dojo plays a clip of the move you point at. Copy the 60 files from `ironfauna/files/lore` into your `lore` folder, next to the `.ogv` clips of the fighters. In `StopVideo`, keep clips running on the Dojo page:
+```csharp
+if ((bool)vid && vid.isPlaying && screen != 7 && screen != 32)
+```
+Without the clips the page still works, the picture just stays empty.
+
 On the character cards, use `(def.mech > 0) ? Skins.Face(def.id, 0) : Hud.Face(def.id)`.
 
 Each lore list grows by one: `From`, `Nick`, `Bio`, `Clips` and the title screen list (`"IronFauna"`).
@@ -313,6 +321,7 @@ w.Write(slot3.cpu ? 0u : slot3.kit);
 - All 60 moves with all 10 mechs on a dummy: every one starts, hits and ends
 - More than 4,000 CPU matches with random moves against everybody: no errors. He wins about 45%
 - A LAN match with a custom move set stayed in sync
+- The Dojo page with a real mouse pointer: the clip, text and damage change with the move
 - Not tested: a real phone, a real Windows PC
 
 `ironfauna/source/` holds the scripts that made the models and animations.

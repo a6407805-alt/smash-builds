@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.Video;
 
 namespace SMASH;
 
@@ -140,12 +141,12 @@ public partial class App
 		for (int j = 0; j < list.Count; j++)
 		{
 			FaunaMove m = list[j];
-			Vector2 at2 = new Vector2((float)(j % 3 - 1) * 616f, 236f - (float)(j / 3) * 84f);
+			Vector2 at2 = new Vector2((j % 2 == 0) ? -697f : -235f, 240f - (float)(j / 2) * 64f);
 			if (m == faunaMove)
 			{
-				Hud.Img(hud.menu, Mid, at2, new Vector2(606f, 78f), new Color(0.25f, 0.92f, 1f));
+				Hud.Img(hud.menu, Mid, at2, new Vector2(456f, 60f), new Color(0.25f, 0.92f, 1f));
 			}
-			Tile(at2, new Vector2(596f, 68f), StyleCol(m.style), () =>
+			Tile(at2, new Vector2(446f, 50f), StyleCol(m.style), () =>
 			{
 				sfx.Play("jx_clamp", 0.7f);
 				FaunaDex.Save(mech, FaunaDex.With(FaunaDex.Saved(mech), dojoSlot, m));
@@ -153,29 +154,155 @@ public partial class App
 				Dojo(q);
 				sel = num;
 			}, out var t2);
-			Hud.Txt(t2, Mid, new Vector2(-66f, 0f), new Vector2(440f, 60f), m.name, (m.name.Length > 24) ? 25 : 29, Color.white, TextAnchor.MiddleLeft, 2f);
-			Hud.Txt(t2, Mid, new Vector2(212f, 0f), new Vector2(156f, 40f), m.style, 19, new Color(1f, 1f, 1f, 0.8f), TextAnchor.MiddleRight, 1f);
+			Hud.Txt(t2, Mid, new Vector2(0f, 0f), new Vector2(424f, 46f), m.name, (m.name.Length > 25) ? 23 : 27, Color.white, TextAnchor.MiddleLeft, 2f);
 		}
-		Text about = Hud.Txt(hud.menu, Mid, new Vector2(0f, -306f), new Vector2(1840f, 50f), "", 31, Gd, TextAnchor.MiddleCenter, 2f);
-		about.text = About(faunaMove);
+		// the clip of the move under the hand, and what it does
+		Image rim = Hud.Img(hud.menu, Mid, new Vector2(465f, 48f), new Vector2(812f, 462f), Color.white);
+		Hud.Img(hud.menu, Mid, new Vector2(465f, 48f), new Vector2(800f, 450f), new Color(0.03f, 0.04f, 0.07f));
+		MakeVid();
+		Raw(hud.menu, new Vector2(465f, 48f), new Vector2(800f, 450f), vidT);
+		Text head = Hud.Txt(hud.menu, Mid, new Vector2(465f, -210f), new Vector2(900f, 44f), "", 36, Color.white, TextAnchor.MiddleCenter, 2f);
+		Text about = Hud.Txt(hud.menu, Mid, new Vector2(465f, -256f), new Vector2(930f, 40f), "", 27, Gd, TextAnchor.MiddleCenter, 2f);
+		Text facts = Hud.Txt(hud.menu, Mid, new Vector2(465f, -308f), new Vector2(930f, 60f), "", 23, new Color(0.65f, 0.95f, 1f), TextAnchor.MiddleCenter, 1f);
+		FaunaMove shown = null;
 		onSel = () =>
 		{
 			int num2 = sel - 4;
-			about.text = About((num2 >= 0 && num2 < list.Count) ? list[num2] : faunaMove);
+			FaunaMove m2 = (num2 >= 0 && num2 < list.Count) ? list[num2] : faunaMove;
+			if (m2 == shown)
+			{
+				return;
+			}
+			shown = m2;
+			rim.color = StyleCol(m2.style) * 1.5f + new Color(0f, 0f, 0f, 1f);
+			head.text = m2.name + "   <size=22>" + m2.style + "</size>";
+			about.text = m2.desc;
+			facts.text = FaunaDex.Facts(m2);
+			vid.Stop();
+			vid.url = Application.streamingAssetsPath + "/Lore/dojo_" + m2.id + ".mp4";
+			vid.Play();
 		};
-		Btn(new Vector2(-330f, -400f), new Vector2(620f, 84f), "BACK TO THIS MECH'S OWN MOVES", 31, new Color(0.35f, 0.1f, 0.14f), () =>
+		Btn(new Vector2(-330f, -410f), new Vector2(620f, 84f), "BACK TO THIS MECH'S OWN MOVES", 31, new Color(0.35f, 0.1f, 0.14f), () =>
 		{
 			FaunaDex.Save(mech, 0u);
 			Dojo(q);
 		});
-		Btn(new Vector2(330f, -400f), new Vector2(620f, 84f), "DONE", 48, Rd, () =>
+		Btn(new Vector2(330f, -410f), new Vector2(620f, 84f), "DONE", 48, Rd, () =>
 		{
 			MechMenu(q);
 		});
 		sel = 4 + list.IndexOf(faunaMove);
-		static string About(FaunaMove m2)
+		onSel();
+	}
+
+	private void MakeVid()
+	{
+		if ((bool)vid)
 		{
-			return m2.name + ":  " + m2.desc;
+			return;
 		}
+		vid = gameObject.AddComponent<VideoPlayer>();
+		vidT = new RenderTexture(640, 360, 0);
+		vid.renderMode = VideoRenderMode.RenderTexture;
+		vid.targetTexture = vidT;
+		vid.isLooping = true;
+		vid.playOnAwake = false;
+		vid.audioOutputMode = VideoAudioOutputMode.None;
+		vid.errorReceived += (VideoPlayer v, string e) =>
+		{
+			Debug.LogWarning("SMASH video: " + e);
+		};
+	}
+}
+
+public static partial class FaunaDex
+{
+	/// how much a clean hit takes off in a match (measured: average of the ten mechs, all hits landing)
+	private static readonly Dictionary<string, int> Real = new Dictionary<string, int>
+	{
+		["double_jab_cross"] = 15, ["dempsey_roll"] = 19, ["liver_blow"] = 14, ["wing_chun_chain"] = 14, ["one_inch_palm"] = 21,
+		["piston_haymaker"] = 28, ["switch_kick"] = 16, ["question_kick"] = 19, ["tomahawk_over"] = 22, ["teep_launcher"] = 11,
+		["spinning_elbow"] = 21, ["spinning_backfist"] = 18, ["side_kick"] = 17, ["meteor_lariat"] = 18, ["chokeslam"] = 20,
+		["clinch_knees"] = 20, ["clothesline"] = 20, ["spear"] = 21, ["rocket_dropkick"] = 22, ["flying_side"] = 20,
+		["superman_elbow"] = 21, ["spinning_back"] = 20, ["seoi_nage"] = 18, ["uchi_mata"] = 18, ["angle_slam"] = 20,
+		["powerbomb"] = 24, ["german_suplex"] = 20, ["suplex"] = 18, ["rope_rebound"] = 24, ["double_leg"] = 14,
+		["giant_swing"] = 20, ["flying_armbar"] = 18, ["gazelle_punch"] = 18, ["corkscrew_upper"] = 21, ["bolo_uppercut"] = 24,
+		["flying_knee"] = 16, ["crane_kick"] = 22, ["tornado_540"] = 21, ["dragon_upper"] = 16, ["hurricanrana"] = 17,
+		["rolling_thunder"] = 22, ["meia_lua"] = 20, ["flying_scissor"] = 16, ["pin_cover"] = 11, ["ddt"] = 18,
+		["backbreaker"] = 18, ["elbow_drop"] = 22, ["stunner"] = 18, ["frog_splash"] = 27, ["piledriver"] = 27,
+		["boston_crab"] = 16, ["sharpshooter"] = 18, ["anaconda_vice"] = 17, ["philly_counter"] = 19, ["axe_kick"] = 21,
+		["osoto_gari"] = 14, ["kimura_lock"] = 17, ["rear_naked"] = 21, ["drunken_sweep"] = 13, ["seismic_stomp"] = 28
+	};
+
+	/// the short line under a clip in the Dojo: damage and what is special about the move
+	public static string Facts(FaunaMove m)
+	{
+		List<string> list = new List<string>();
+		if (Real.TryGetValue(m.id, out var pct))
+		{
+			bool part = m.id == "corkscrew_upper" || m.id == "tornado_540" || m.id == "rolling_thunder";
+			list.Add((part ? "DAMAGE: UP TO " : "DAMAGE: ABOUT ") + pct + "%");
+		}
+		switch (m.kind)
+		{
+		case 'G':
+			list.Add("GRAB: GOES THROUGH SHIELDS");
+			break;
+		case 'C':
+			list.Add("COUNTER: ONLY WORKS WHEN THEY HIT YOU");
+			break;
+		case 'N':
+			list.Add("BEST ON A FIGHTER WHO IS DOWN");
+			break;
+		case 'D':
+			list.Add("SHOCKWAVE ON LANDING");
+			break;
+		}
+		if (m.up)
+		{
+			list.Add("CARRIES YOU UP");
+		}
+		int num = 0;
+		float num2 = 0f;
+		bool flag = false;
+		foreach (Hit hit in m.hits)
+		{
+			num = Mathf.Max(num, hit.stun);
+			num2 = Mathf.Max(num2, hit.shield);
+			flag |= hit.meteor;
+		}
+		if (num > 0)
+		{
+			list.Add("STUNS");
+		}
+		if (num2 > 0f)
+		{
+			list.Add("HURTS SHIELDS");
+		}
+		if (flag)
+		{
+			list.Add("SPIKES IN THE AIR");
+		}
+		if (m.armor0 >= 0)
+		{
+			list.Add("ARMOR: HITS DON'T STOP IT");
+		}
+		if (m.inv0 >= 0)
+		{
+			list.Add("DODGES HITS");
+		}
+		if (m.low)
+		{
+			list.Add("DUCKS UNDER HIGH HITS");
+		}
+		if (m.lame > 0)
+		{
+			list.Add("SLOWS THEM");
+		}
+		if (m.weak > 0)
+		{
+			list.Add("WEAKENS THEIR HITS");
+		}
+		return string.Join("   \u2022   ", list);
 	}
 }
