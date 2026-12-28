@@ -1,0 +1,487 @@
+{
+  "id": "RubberDucky",
+  "name": "THE RUBBER DUCKY",
+  "role": "SUPER-HEAVY HORROR / STALKER",
+  "weight": 1.32,
+  "runSpeed": 0.92,
+  "jumps": 2,
+  "mechanic": "HAZARD LEVEL 4 (DEANDRE'S NIGHTMARE): Freezes with heavy armor while shielding or standing still; attacks and echoes build Nightmare Static on foes, empowering Blink Ambush (SpecialSide) and Echoing Quack (SpecialNeutral) for massive launch power.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "BEAK SNAP",
+      "desc": "Snappy glossy orange bill bite.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick starter snap; chains into Jab2."
+    },
+    {
+      "anim": "Jab2",
+      "name": "WING SLAP",
+      "desc": "Heavy molded plastic flipper swipe.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Wide horizontal slap."
+    },
+    {
+      "anim": "Jab3",
+      "name": "BILL CHOMP",
+      "desc": "Oversized double-jaw rubber chomp.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Knocks enemies cleanly away."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "STATUE HEADBUTT",
+      "desc": "Rigid unblinking head lunge.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Good poking reach."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "TAIL SWING",
+      "desc": "Pivots plump hull whipping tail fin.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Tail",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Covers flanks and rear."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "BEAK SCOOP",
+      "desc": "Tilts bill skyward anti-airing jumpers.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "High vertical pop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "WEBBED STOMP",
+      "desc": "Heavy flat orange foot stomp.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low poke."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "BLINK LUNGE",
+      "desc": "Vanishes briefly and pops forward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Surprise heavy dash."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "NIGHTMARE PECK",
+      "desc": "Charged monstrous rubber bill slam.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "Head",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Massive forward KO hit."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "BATHHOUSE LIFT",
+      "desc": "Springs upward wings rigid.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical launch."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "HEAVY WADDLE SLAM",
+      "desc": "Hops and crushes the floor flat.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Radial tremor both sides."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "RIGID SPIN",
+      "desc": "Rotates like a solid plastic statue midair.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Multi-hit aerial blender."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "WING CHOP",
+      "desc": "Brings heavy wing ridge crashing down.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong off-stage swat."
+    },
+    {
+      "anim": "BackAir",
+      "name": "REAR BUMP",
+      "desc": "Bucks giant yellow hull backward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Big rear KO punch."
+    },
+    {
+      "anim": "UpAir",
+      "name": "DOLL-EYE UPPER",
+      "desc": "Lunges unblinking dome upward.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Juggling vertical hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "PLUNGE DROP",
+      "desc": "Drops nine-foot hull straight down.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "FootL",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Crushing meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "BILL SNATCH",
+      "desc": "Snaps oversized bill to clamp foe.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Wide menacing grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "SQUEAK PUMMEL",
+      "desc": "Chews held foe with eerie squeaks.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Chips held foe."
+    },
+    {
+      "anim": "Throw",
+      "name": "QUACK FLING",
+      "desc": "Flings victim sideways with a loud quack.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Long horizontal throw."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM WHACK",
+      "desc": "Swings held item with rigid wing.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Heavy item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "ECHOING QUACK",
+      "desc": "Deafening echoing quack rippling with Nightmare Static.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Signature blast: cone of static waves pushing foes back and applying Static."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "BLINK AMBUSH",
+      "desc": "Teleports behind the nearest foe to strike unseen.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "Chest",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Closes distance fast; bonus launch on Static-marked targets."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "HAUNTED PLUNGE",
+      "desc": "Leaps skyward crashing down through reality.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "FootL",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "High vertical recovery with slam hitbox."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "NIGHTMARE STATIC",
+      "desc": "Emits an oppressive crimson static field freezing nearby foes.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropA",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Slows and marks close foes while dropping a mini ducky decoy."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "UNBLINKING STARE",
+      "desc": "Lights flicker out as the ducky freezes dead still.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Locks eyes onto the foe while building crushing dread!"
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "STATIC STORM",
+      "desc": "Blinks rapidly in a ring of glitching static waves.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops heavy shockwaves around the stage."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "HAZARD LEVEL 4",
+      "desc": "Towering final echoing quack shatters reality.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: huge Nightmare Static blast launching everyone off-stage."
+    }
+  ]
+}

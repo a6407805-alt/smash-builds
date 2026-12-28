@@ -1,0 +1,487 @@
+{
+  "id": "Surveyor",
+  "name": "THE SURVEYOR",
+  "role": "HEAVY ZONER / GUNNER",
+  "weight": 1.24,
+  "runSpeed": 0.94,
+  "jumps": 2,
+  "mechanic": "LIDAR & SPOOL (ROR2): Holding Rotary Survey Gun attacks builds Spool for rapid knockback; Acoustic Shockwave (SpecialDown) and LiDAR Scan paint foes for bonus Surveyor Lance (SpecialSide) damage; Hydraulic Slide anchors for heavy armor.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "BARREL JAB",
+      "desc": "Quick heavy rotary barrel check.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast starter check; chains into Jab2."
+    },
+    {
+      "anim": "Jab2",
+      "name": "FOREGRIP SHOVE",
+      "desc": "Two-handed EVA gauntlet push.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Creates breathing room."
+    },
+    {
+      "anim": "Jab3",
+      "name": "MUZZLE THUMP",
+      "desc": "Heavy steel minigun butt strike.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Solid knockback ender."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "MINIGUN BASH",
+      "desc": "Lunges forward slamming the rotary gun.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Strong poking reach."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "BACKPACK SWEEP",
+      "desc": "Spins heavy life-support pack wide.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide double-sided cleave."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "LIDAR LIFT",
+      "desc": "Heaves the barrel upward anti-airing jumpers.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "High vertical pop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "BOOT STOMP",
+      "desc": "Heavy low EVA mag-boot kick.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low poke."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "HYDRAULIC SLIDE",
+      "desc": "Boosted low heavy armor slide.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Fast approach with low profile."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "SPOOL OVERBURST",
+      "desc": "Fires a short spooled rotary blast.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Heavy forward knockback."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "VENT BLAST",
+      "desc": "Upward thruster exhaust plume.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Chest",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical launch."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "ANCHOR SLAM",
+      "desc": "Plants both boots slamming the stage.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Radial heavy tremor."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "EVA SPIN",
+      "desc": "Slow armored midair barrel whirl.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Multi-hit aerial blender."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "BARREL CHOP",
+      "desc": "Swings rotary assembly forward midair.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandR",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Crisp edge-guard swat."
+    },
+    {
+      "anim": "BackAir",
+      "name": "PACK RECOIL",
+      "desc": "Back-thrusts jetpack hard behind.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Chest",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong rear finisher."
+    },
+    {
+      "anim": "UpAir",
+      "name": "HELMET ARC",
+      "desc": "Swings upward with glowing bubble visor.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Juggling vertical hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "MAG-BOOT DROP",
+      "desc": "Plunges straight down heavy boots first.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "FootL",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sharp meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "GAUNTLET CLAMP",
+      "desc": "Heavy hydraulic grip grab.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Reliable grab range."
+    },
+    {
+      "anim": "Pummel",
+      "name": "VISOR BASH",
+      "desc": "Quick pressurized helmet headbutt.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Chips held foe."
+    },
+    {
+      "anim": "Throw",
+      "name": "RECOIL TOSS",
+      "desc": "Shoves foe away with thruster burst.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "High horizontal launch."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM SLAM",
+      "desc": "Swings held item with EVA torque.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Heavy item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "ROTARY SURVEY GUN",
+      "desc": "Spools up the six barrels for rapid pushing rounds.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Signature M1: high-pressure tracer stream that pushes foes back and builds Spool."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "SURVEYOR LANCE",
+      "desc": "Charges and fires a piercing beam of light.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Signature M2: huge range piercing beam with amplified knockback on LiDAR-painted targets."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "THRUSTER BOOST",
+      "desc": "Fires backpack EVA jets climbing skyward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "Chest",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Heavy recovery burst with vertical lift."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "ACOUSTIC SHOCKWAVE",
+      "desc": "360-degree sonar blast painting every foe in sight.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropA",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Paints foes with LiDAR rings and knocks away close attackers."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "VISOR PEEK",
+      "desc": "Flips the darkened visor up flooding the world with light.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Flash blinds nearby foes with a dazzling glare!"
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "OVERDRIVE SWEEP",
+      "desc": "Spins a blinding 360-degree LiDAR beam across the stage.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops rapid rotary fire and sweeping scan pulses."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "LIDAR OVERDRIVE",
+      "desc": "Unleashes Focus Lance + Acoustic Burst simultaneously.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal piercing beam blasting foes off-stage."
+    }
+  ]
+}

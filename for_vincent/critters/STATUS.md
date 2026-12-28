@@ -3,7 +3,7 @@
 Branch: `critters-art` (branched from `wilbur-fighter`).
 Scope: `for_vincent/critters/` only. No game code committed; `critters-of-calamity` repo untouched; no game binaries/builds uploaded to GitHub.
 
-## Roster Progress (15 / 15 Complete & Verified)
+## Roster Progress (17 / 17 Complete & Verified — 15 Critters + 2 Guest Fighters)
 
 | # | Fighter | Status | Tris | Bones | Actions | Sounds | Portrait | Preview | Props (`prop_*`) & Notes |
 |---|---|---|---|---|---|---|---|---|---|
@@ -22,6 +22,8 @@ Scope: `for_vincent/critters/` only. No game code committed; `critters-of-calami
 | 13 | **BloomingBriar** | **Done & Verified** | 11,006 | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | `prop_thorn_spike`, `prop_thorn_seed`; rooted heavy botanical rig & Frenzied Bloom |
 | 14 | **Faust** | **Done & Verified** | 11,552 | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | `prop_grimoire`, `prop_summon_circle`; goat cultist spells, Purgatory & Demon Call |
 | 15 | **MoleAndShrew** | **Done & Verified** | 12,580 | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | `prop_briefcase`, `prop_dirt_mound`; decimated from 35.2k; duo rig keeping both partners together |
+| 16 | **Surveyor** | **Done & Verified** | 14,374 | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Guest from user's Risk of Rain 2 mod (`surveyor_model.bin.gz`, 110.6k→14.2k per-part decimation keeping exact DUEL bone tags); `prop_lidar_ring`, `prop_lance_beam`; height 1.88 m, 0 verify failures |
+| 17 | **RubberDucky** | **Done & Verified** | 10,080 | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Hazard Level 4 tribute to DeAndre's `G.H.O.S.T` (100% original procedural sculpt & synthesized quack/static audio, zero `G.H.O.S.T` assets extracted); `prop_static_rift`, `prop_mini_ducky`; height 2.06 m, 0 verify failures |
 
 ## Verification Summary (All 15 / 15 Fighters)
 Every fighter passed `work/_lib/verify_fighter.py` inside a clean `--factory-startup` Blender 5.3 session (`--python-exit-code 1`, **0 failures**) covering:
@@ -37,4 +39,6 @@ Every fighter passed `work/_lib/verify_fighter.py` inside a clean `--factory-sta
   > `Couldn't load project data at path ".../local_test/smash_game". Is the .pck file missing?`
   Because `Desktop/game.zip` does not include the game's `.pck` file alongside `S.M.A.S.H.exe` (it appears to be distributed separately or launched via `SMASH-Launcher.exe`), live in-game match/hitbox testing could **not** be completed here. (The earlier `task-244` run had stayed open on Godot's error dialog while reading a stale `godot.log` from an earlier session.)
 - **Audio:** WAVs passed all numerical/format/fade checks, not auditioned by ear.
-- **Ready for Claude:** All 15 GLBs, `moves.json` files, 225 WAVs, portraits, and previews are clean and ready for Claude to wire into S.M.A.S.H.'s C# fighter code and run full match/hitbox testing.
+## Guest Fighter Notes (v2026.12.28)
+- Both **Surveyor** and **RubberDucky** passed `work/_lib/verify_fighter.py` inside a clean `--factory-startup` Blender 5.3 session (`0` failures each: 44/44 exact actions, 27 moves, 15 valid WAVs, seamless loops, `0.000000` root XY drift, `512×512` transparent portraits, visually inspected `2138×2042` contact sheets).
+- Local `S.M.A.S.H.exe` test with `S.M.A.S.H.pck` copied into `local_test/smash_game/` booted and loaded `Pig_Smash.smashmod: 117 files` cleanly, though `glb_to_smashmod.py`'s `.fig` wrapper hit `SMASH.Host.Stagehand.Skin` `IndexOutOfRangeException` on character select; original `Pig_Smash.smashmod.bak` was restored cleanly. Full match/hitbox testing requires wiring the GLBs/WAVs/`moves.json` into S.M.A.S.H.'s C# fighter code.
