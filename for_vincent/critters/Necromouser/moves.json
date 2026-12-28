@@ -1,0 +1,487 @@
+{
+  "id": "Necromouser",
+  "name": "NECROMOUSER",
+  "role": "ZONER / SUMMONER",
+  "weight": 0.84,
+  "runSpeed": 0.96,
+  "jumps": 2,
+  "mechanic": "CAULDRON & DEAD: From the board game rulebook, fighting near Necromouser's Miasma fills his Cauldron with Dead (max 5). Spending Dead empowers his summons: 1 Dead raises a Skeleton (SpecialSide) or an exploding Bloat (SpecialDown), and holding 2+ Dead grants a slow eerie purple aura (+10% special damage). Taking a KO drops Dead to 0.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "MIASMA FLICK",
+      "desc": "Snaps glowing purple mist from his right claw.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick close-range hex flick; chains into Jab2."
+    },
+    {
+      "anim": "Jab2",
+      "name": "SKULL TAP",
+      "desc": "Swings the skull-topped staff across the front.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "Staff",
+          "radius": 0.4,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Longer reach staff tap that leads into Jab3."
+    },
+    {
+      "anim": "Jab3",
+      "name": "NECROTIC BURST",
+      "desc": "Blasts a puff of grave mist from staff and claw.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "PropMiasma",
+          "radius": 0.48,
+          "damage": 4,
+          "angle": 40,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Pushes opponents back with a short-range burst of Miasma."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "SKULL POKE",
+      "desc": "Thrusts the mouse skull staff straight forward.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "Staff",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Good disjointed zoning poke keeping attackers at bay."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "GRAVE SWEEP",
+      "desc": "Spins tail and skull staff wide in an eerie arc.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Staff",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide horizontal sweep covering both sides close in."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "HEX RISE",
+      "desc": "Pokes the skull staff skyward emitting purple spores.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Staff",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 84,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp anti-air scoop with a lingering mist hitbox."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "SHROUD SWEEP",
+      "desc": "Crouches low and brushes the floor with his staff.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "Staff",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Low disjointed trip that pops enemies up for follow-ups."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "SCURRY HEX",
+      "desc": "Lunges forward cloaked in cursed purple vapors.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "PropMiasma",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 45,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Skittering lunge sending a wave of miasma slightly ahead."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "SOVEREIGN CURSE",
+      "desc": "Heavy overhead skull-staff slam unleashing Miasma.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropMiasma",
+          "radius": 0.6,
+          "damage": 16,
+          "angle": 38,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High-damage forward disjointed blast of necrotic energy."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "SPIRIT PILLAR",
+      "desc": "Channels an erupting column of purple mist overhead.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "PropMiasma",
+          "radius": 0.56,
+          "damage": 15,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Tall vertical blast that catches jumpers above the hood."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "CAULDRON SPILL",
+      "desc": "Slams the staff down spreading grave fog both ways.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropMiasma",
+          "radius": 0.68,
+          "damage": 15,
+          "angle": 52,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Low wide shockwave cloud punishing close-range foes on either side."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "SPECTER WHIRL",
+      "desc": "Spins inside a ring of swirling purple mist.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "PropMiasma",
+          "radius": 0.56,
+          "damage": 8,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "All-around spinning aerial keeping aggressive fighters off him."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "REAPER ARC",
+      "desc": "Swings the skull staff in a crisp downward chop.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Staff",
+          "radius": 0.48,
+          "damage": 10,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Disjointed edgeguard swipe with glowing miasma tip."
+    },
+    {
+      "anim": "BackAir",
+      "name": "TAIL LASH",
+      "desc": "Whips his long tail and staff backward midair.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Staff",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Quick rear defensive kick/sweep to punish chasers."
+    },
+    {
+      "anim": "UpAir",
+      "name": "SOUL LIFT",
+      "desc": "Thrusts both claws and skull staff upward.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "PropMiasma",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Soft juggling burst covering above his hooded ears."
+    },
+    {
+      "anim": "DownAir",
+      "name": "PLAGUE DROP",
+      "desc": "Drives the skull staff straight down beneath him.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "Staff",
+          "radius": 0.46,
+          "damage": 11,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Sharp downward spike hitbox at the bottom of the staff."
+    },
+    {
+      "anim": "Grab",
+      "name": "BONE CLUTCH",
+      "desc": "Reaches forward with glowing necromantic claws.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandR",
+          "radius": 0.42,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Short-range mystic grab pulling foes into his shroud."
+    },
+    {
+      "anim": "Pummel",
+      "name": "HEX SQUEEZE",
+      "desc": "Pulses cursed purple smoke into the held foe.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "PropMiasma",
+          "radius": 0.32,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick magical chip damage while holding an opponent."
+    },
+    {
+      "anim": "Throw",
+      "name": "GRAVE BANISH",
+      "desc": "Hurls the foe outward on a wave of cursed mist.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "PropMiasma",
+          "radius": 0.46,
+          "damage": 7,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Pushes the enemy far away into zoning range; grants +1 Dead if KO'd."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM HEX",
+      "desc": "Whips a held item forward in a sharp arc.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard forward swing with a held item."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "MIASMA CLOUD",
+      "desc": "Conjures a lingering toxic cloud in front of him.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 22,
+          "to": 34,
+          "bone": "PropMiasma",
+          "radius": 0.78,
+          "damage": 10,
+          "angle": 60,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "1) Channels purple mist in palm (frames 0-21). 2) Releases a drifting Miasma Cloud that ticks damage and grants +1 Dead on hit/KO near the cloud."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "ARISE SKELETON",
+      "desc": "Summons a Skeleton minion that marches forward.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 20,
+          "to": 38,
+          "bone": "PropSkeleton",
+          "radius": 0.5,
+          "damage": 11,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Spends 1 Dead (or short cooldown) to summon a Skeleton marching straight ahead, slashing foes in its path."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "COWARDICE FLEE",
+      "desc": "Dissolves into purple smoke and floats back toward stage.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 16,
+          "to": 32,
+          "bone": "PropMiasma",
+          "radius": 0.55,
+          "damage": 8,
+          "angle": 82,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery move (inspired by Cowardice): lifts high upward and forward in a billowing Miasma shroud before transitioning to Fall."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "NECROSIS BLOAT",
+      "desc": "Raises a swollen Bloat minion that detonates in fog.",
+      "frames": 62,
+      "hits": [
+        {
+          "from": 24,
+          "to": 36,
+          "bone": "PropBloat",
+          "radius": 0.72,
+          "damage": 15,
+          "angle": 52,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Spends 1 Dead to summon The Bloat directly in front; after a brief swell (frames 24-33) it bursts in a massive necrotic explosion hitting nearby foes."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "CAULDRON AWAKENS",
+      "desc": "Raises the skull staff as grave mist swallows the stage.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: channels maximum Dead, flooding the ground with glowing purple Miasma."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "UNDEAD MARCH",
+      "desc": "Flanked by Skeleton and Bloat minions in a surging hex wave.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropMiasma",
+          "radius": 0.85,
+          "damage": 10,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops while Necromouser glides forward sending undead minions ripping across the arena."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "MASS NECROSIS",
+      "desc": "Detonates the giant Bloat and Skeleton horde at once.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 28,
+          "to": 38,
+          "bone": "PropBloat",
+          "radius": 1.05,
+          "damage": 23,
+          "angle": 45,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: swells The Bloat to huge size and shatters it in a massive purple explosion."
+    }
+  ]
+}

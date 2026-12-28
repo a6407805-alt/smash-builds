@@ -3,13 +3,13 @@
 Branch: `critters-art` (branched from `wilbur-fighter`).
 Scope: `for_vincent/critters/` only. No game code modified; `critters-of-calamity` repo untouched.
 
-## Roster Progress (1 / 15)
+## Roster Progress (2 / 15)
 
 | # | Fighter | Status | Tris | Bones | Actions | Sounds | Portrait | Preview | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **CurlyTail** | **Done & Verified (awaiting approval)** | 16,611 | 19 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Stopping here for user review before Necromouser |
-| 2 | Necromouser | Pending | — | — | — | — | — | — | — |
-| 3 | EmperorPenguin | Pending | — | — | — | — | — | — | — |
+| 1 | **CurlyTail** | **Done & Verified** | 16,611 | 19 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Also passed local S.M.A.S.H. mod load check (Godot 4.8) |
+| 2 | **Necromouser** | **Done & Verified** | 14,376 | 21 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Includes `prop_skull_staff`, `prop_skeleton`, `prop_bloat`, `prop_miasma`; 0 verify failures |
+| 3 | EmperorPenguin | In progress | — | — | — | — | — | — | — |
 | 4 | Cockatrice | Pending | — | — | — | — | — | — | — |
 | 5 | ToadAlchemist | Pending | — | — | — | — | — | — | — |
 | 6 | Pyromaniac | Pending | — | — | — | — | — | — | — |
