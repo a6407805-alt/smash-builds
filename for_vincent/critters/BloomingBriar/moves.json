@@ -1,0 +1,487 @@
+{
+  "id": "BloomingBriar",
+  "name": "BLOOMING BRIAR",
+  "role": "HEAVY ZONER / TURRET",
+  "weight": 1.28,
+  "runSpeed": 0.78,
+  "jumps": 2,
+  "mechanic": "THORNS & FRENZIED BLOOM: From the board game rulebook, starts with 6 Thorns powering Thistle Barrage (SpecialNeutral). At 0 Thorns enters FRENZIED BLOOM (+20% melee lash damage, furious crimson glow)! Seeds (SpecialDown) sprout extra Thorns.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "VINE SNAP",
+      "desc": "Snappy thorny left vine whip.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Crisp quick mid-range jab."
+    },
+    {
+      "anim": "Jab2",
+      "name": "BRIAR LASH",
+      "desc": "Whips right thorny stem forward.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Clean follow-up lash."
+    },
+    {
+      "anim": "Jab3",
+      "name": "THORN BITE",
+      "desc": "Snaps flower maw sharply forward.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Heavy jab finisher."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "STEM REACH",
+      "desc": "Thrusts spiked vine horizontally.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Huge turret spacing reach."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "PETAL WHIRL",
+      "desc": "Spins wide whipping thorny fronds.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Protects rooted base."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "BLOOM SNAP",
+      "desc": "Chomps flower head straight overhead.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Anti-air bite."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "ROOT POKE",
+      "desc": "Jabs sharp bramble roots along floor.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "Hips",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Fast low check."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "TANGLE LUNGE",
+      "desc": "Heaves heavy flower forward slamming vines.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Slow heavy push."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "FURIOUS LASHING",
+      "desc": "Massive twin thorny vine whip forward.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "HandL",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Huge damage; boosted in Frenzied Bloom!"
+    },
+    {
+      "anim": "UpSmash",
+      "name": "SUN EATER",
+      "desc": "Erupts giant spiked petals straight up.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Kills cleanly off the top."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "BRAMBLE RING",
+      "desc": "Sprouts thorny vines around both sides.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Wide defensive shockwave."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "SPORE BLOOM",
+      "desc": "Twirls petals shedding sharp thorns.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "All-around aerial shield."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "WHIP CHOP",
+      "desc": "Brings thorny vine down cleanly.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong edgeguard lash."
+    },
+    {
+      "anim": "BackAir",
+      "name": "STEM FLICK",
+      "desc": "Snaps prickly stalk backward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Chest",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Defends rear flank."
+    },
+    {
+      "anim": "UpAir",
+      "name": "POLLEN POP",
+      "desc": "Snaps bloom open straight above.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Crisp juggle hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "ROOT DROP",
+      "desc": "Plummets heavy bulb straight down.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "Hips",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Massive meteor slam."
+    },
+    {
+      "anim": "Grab",
+      "name": "VINE BIND",
+      "desc": "Wraps foe tight in thorny vines.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Long-range tether grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "THORN SQUEEZE",
+      "desc": "Tightens spiky grip slightly.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Chest",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Sharp chip pummel."
+    },
+    {
+      "anim": "Throw",
+      "name": "FLING WEED",
+      "desc": "Whirls enemy far away.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Resets to zoner range."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "VINE ITEM",
+      "desc": "Whips held item on vine tip.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "THISTLE BARRAGE",
+      "desc": "Hurls a sharp piercing Thorn Spike forward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Thistle Barrage: spends 1 Thorn for high-speed long-range poke."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "VINE LASH",
+      "desc": "Extends a heavy sweeping whip vine ahead.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "HandL",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Wide sweeping mid-range lash that pulls lightly inward."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "WITHER & SPROUT",
+      "desc": "Sheds petals and sprouts upward at a new spot.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "Head",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery (inspired by Wither): bursts up and forward back to the ledge."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "SEED TRAP",
+      "desc": "Plants a dormant Thorned Seed on the ground.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropB",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Propagation: sprouts into a sharp snapping hazard restoring +1 Thorn."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "FULL BLOOM",
+      "desc": "Unleashes wild crimson petals and thorns.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: drains remaining Thorns into Frenzied power."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "PRICKLY THICKET",
+      "desc": "Advances behind a swirling storm of brambles.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops firing sharp thorns ahead."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "LAST GASP",
+      "desc": "Massive twin-vine storm & thorn explosion.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal radial bramble burst knocking foes off-stage."
+    }
+  ]
+}
