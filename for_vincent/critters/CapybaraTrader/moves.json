@@ -1,0 +1,487 @@
+{
+  "id": "CapybaraTrader",
+  "name": "CAPYBARA TRADER",
+  "role": "COUNTER / TANK",
+  "weight": 1.24,
+  "runSpeed": 0.84,
+  "jumps": 2,
+  "mechanic": "CUSTOMARY GREETING (MELLOW COUNTER): From the board game rulebook, staying relaxed pays off! Blocking or countering attacks with Mellow Sit (SpecialDown) marks attackers as Guests (+10% damage taken briefly) and stocks a random Traded Good for SpecialNeutral.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "CHILL NOSE BUMP",
+      "desc": "Unbothered slow snout boop.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Calm starter boop."
+    },
+    {
+      "anim": "Jab2",
+      "name": "SOFT PAW PAT",
+      "desc": "Gentle drowsy paw nudge.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Totally relaxed follow-up."
+    },
+    {
+      "anim": "Jab3",
+      "name": "ZEN YAWN",
+      "desc": "Big calm yawn pushing foes gently away.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Surprisingly solid knockback."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "MERCHANT NOD",
+      "desc": "Polite weighted nod forward.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Long calm poke."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "PACK SWING",
+      "desc": "Slowly rotates backpack sweeping both sides.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Heavy tanky sweep."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "BASKET LIFT",
+      "desc": "Lifts trade goods softly overhead.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Easy anti-air pop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "LAZY SPLASH",
+      "desc": "Low calm paw brush kicking water.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Simple low trip."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "SLOW CARAVAN",
+      "desc": "Steady unbothered trot ramming ahead.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Hard to interrupt."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "RIVER SURGE",
+      "desc": "Summons a broad calm River Wave forward.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Heavy sweeping horizontal push."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "HOT SPRING GEYSER",
+      "desc": "Warm soothing stream erupts overhead.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "PropA",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High gentle launch."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "WALLOW SPLASH",
+      "desc": "Sits heavily creating a splashing ring.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Hits both sides solidly."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "RELAXED ROLL",
+      "desc": "Slow buoyant barrel float midair.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Big cozy hitbox."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "PACK BUMP",
+      "desc": "Heavy relaxed forward bump.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong tanky fair."
+    },
+    {
+      "anim": "BackAir",
+      "name": "CALM BACK-NUDGE",
+      "desc": "Turns gently bumping rear pack.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Surprisingly strong knockback."
+    },
+    {
+      "anim": "UpAir",
+      "name": "STEAM LIFT",
+      "desc": "Soft upward warm mist puff.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean juggle hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "CANNON WALLOW",
+      "desc": "Plops straight down totally calm.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Big heavy meteor."
+    },
+    {
+      "anim": "Grab",
+      "name": "FRIENDLY WELCOME",
+      "desc": "Open-arm calm welcoming hug.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Wide patient grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "HEAD PAT",
+      "desc": "Gentle calm tap on held guest.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Relaxed pummel."
+    },
+    {
+      "anim": "Throw",
+      "name": "BON VOYAGE",
+      "desc": "Politely sends the guest flying.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Solid throw spacing."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "GOODS SWING",
+      "desc": "Casually waves held item.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "TRADED GOODS",
+      "desc": "Tosses a random good (Tea heal / Crate / Gold).",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropB",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Stall: cycles random goods\u2014crates stun, coins poke, tea heals 3%."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "RIVER WAVE",
+      "desc": "Rides a smooth rolling stream wave forward.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Semiaquatic: glides ahead pushing foes cleanly across the stage."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "STREAM GEYSER",
+      "desc": "Rides a gentle warm spout straight upward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "PropA",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery: calm buoyant river lift returning safely to ledge."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "MELLOW COUNTER",
+      "desc": "Sits completely relaxed\u2014counters any strike!",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropA",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Mellow: takes a serene pose; if struck, splashes attackers back hard as Guests."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "WALLOWING PEACE",
+      "desc": "Soaks in a steaming hot spring ring.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: total calm washes across the stage."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "CARAVAN RIVER",
+      "desc": "Glides calmly on a rushing river flood.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops carrying enemies along the tide."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "DELUGE OF TRANQUILITY",
+      "desc": "Sends a colossal calm tidal wave outward.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: enormous serene splash knocking everyone off-stage."
+    }
+  ]
+}
