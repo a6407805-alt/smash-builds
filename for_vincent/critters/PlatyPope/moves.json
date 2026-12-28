@@ -1,0 +1,487 @@
+{
+  "id": "PlatyPope",
+  "name": "PLATY-POPE",
+  "role": "DEFENSIVE / ZONER",
+  "weight": 1.08,
+  "runSpeed": 0.88,
+  "jumps": 2,
+  "mechanic": "FAITH & CRUSADE: From the board game rulebook, landing specials and defending cleanly builds Faith (0-5). Reaching 5 Faith triggers ALMS: levels up the Platy-Pope into a 2-turn Crusade (+15% attack damage, radiant gold staff glow, stronger Crusader summon). KO resets Faith to 0.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "STAFF TAP",
+      "desc": "Gentle warning poke with papal staff.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick spacing jab."
+    },
+    {
+      "anim": "Jab2",
+      "name": "BILL BOOP",
+      "desc": "Duck-bill forward snap.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "Head",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Crisp quick poke."
+    },
+    {
+      "anim": "Jab3",
+      "name": "BENEDICTION",
+      "desc": "Radiant cross-beam puff from staff.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "PropA",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Finishes jab with holy knockback."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "CROZIER SWEEP",
+      "desc": "Long horizontal papal staff poke.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Great defensive reach."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "TAIL SLAP",
+      "desc": "Heavy flat beaver-tail spin slap.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Tail",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Wide defensive knockback."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "MITRE RISE",
+      "desc": "Raises papal crown releasing sparkles.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Safe anti-air scoop."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "ROBE BRUSH",
+      "desc": "Low flat tail brush across the ground.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "Tail",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick low poke."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "PILGRIM MARCH",
+      "desc": "Unyielding braced robe glide forward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Shoves aggressively forward."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "PAPAL DECREE",
+      "desc": "Calls down a blazing golden light beam.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High-power disjointed smash."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "ASCENSION",
+      "desc": "Blasts a column of sacred gold upward.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "High vertical KO beam."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "CONSECRATE",
+      "desc": "Plants staff sending gold light rings out.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Wide low defensive wave."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "HALO SPIN",
+      "desc": "Spins wrapped in golden light rings.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Safe all-around aerial."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "RELIC ARC",
+      "desc": "Downward swing releasing sacred glow.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "PropA",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Solid aerial knockback."
+    },
+    {
+      "anim": "BackAir",
+      "name": "TAIL THUMP",
+      "desc": "Swats flat platypus tail backward.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Tail",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Heavy defensive rear hit."
+    },
+    {
+      "anim": "UpAir",
+      "name": "CHALICE LIFT",
+      "desc": "Sweeps glowing light overhead.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Easy juggling arc."
+    },
+    {
+      "anim": "DownAir",
+      "name": "JUDGMENT DROP",
+      "desc": "Drives golden staff straight downward.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "HandR",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "CONFESSION GRAB",
+      "desc": "Reaches out with solemn webbed hands.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Solid close grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "BLESSING BONK",
+      "desc": "Taps held foe with the relic.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick light chip."
+    },
+    {
+      "anim": "Throw",
+      "name": "EXCOMMUNICATE",
+      "desc": "Hurls enemy out in a flash of light.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "PropA",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Clean zoning throw."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM BLESS",
+      "desc": "Swings held item calmly forward.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "HOLY BEAM",
+      "desc": "Fires a long piercing beam of golden light.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Builds +1 Faith on hit; extended beam reach during Crusade."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "SUMMON CRUSADER",
+      "desc": "Calls forth a platypus Crusader charging ahead.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Crusader: marches forward striking enemies; hits harder during Crusade."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "LEVITATION",
+      "desc": "Floats gently skyward on golden wings of light.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "Head",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery: smooth high upward & forward float back to ledge."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "INDULGENCE GUARD",
+      "desc": "Places a Holy Relic dome pulsing Faith.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropA",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Generates +1 Faith while pulsing a defensive golden ring pushing attackers away."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "PROPHETIC VISION",
+      "desc": "Halos blaze as the heavens open.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: enters max-level Crusade immediately."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "CRUSADE PROCESSION",
+      "desc": "Glides forward flanked by radiant Crusaders.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropB",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops sweeping foes ahead with holy light."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "DIVINE JUDGMENT",
+      "desc": "Massive heavenly beam & Crusader charge.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropA",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: colossal golden pillar blasting foes across the stage."
+    }
+  ]
+}
