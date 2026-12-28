@@ -1,0 +1,285 @@
+{
+  "id": "CurlyTail",
+  "name": "CURLY TAIL",
+  "role": "HEAVY BRUISER",
+  "weight": 1.22,
+  "runSpeed": 0.92,
+  "jumps": 2,
+  "mechanic": "MOMENTUM (0-4): Landing attacks without getting launched builds Curly Tail's Momentum meter from his board game meters. Lv1 unlocks Pillage (heals 2% on throw or KO); Lv2 grants +10% attack damage (like +1 Attack); Lv3 adds light knockback armor during Golden War Axe startups; Lv4 grants +20% attack damage and golden aura. Getting launched hard drops Momentum by 1, and being KO'd resets it to 0.",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "SWORD POMMEL",
+      "desc": "Quick right-handed jab leading with the Golden Sword.",
+      "frames": 20,
+      "hits": [
+        { "from": 5, "to": 9, "bone": "Sword", "radius": 0.36, "damage": 2, "angle": 45, "knockback": "light" }
+      ],
+      "effect": "Fast opener swipe with the Golden Sword; links cleanly into Jab2."
+    },
+    {
+      "anim": "Jab2",
+      "name": "GAUNTLET CROSS",
+      "desc": "Heavy left cross driven by the ruby-studded Golden Gauntlet.",
+      "frames": 22,
+      "hits": [
+        { "from": 6, "to": 10, "bone": "HandL", "radius": 0.34, "damage": 3, "angle": 45, "knockback": "light" }
+      ],
+      "effect": "Steps slightly forward with a crisp left hook; links into Jab3."
+    },
+    {
+      "anim": "Jab3",
+      "name": "TUSK GORE",
+      "desc": "Ferocious head-down boar lunge that gores foes away.",
+      "frames": 36,
+      "hits": [
+        { "from": 11, "to": 17, "bone": "Head", "radius": 0.42, "damage": 4, "angle": 42, "knockback": "medium" }
+      ],
+      "effect": "Drops snout low, then snaps forward on both tusks to finish the jab combo."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "WARLORD THRUST",
+      "desc": "Stepping horizontal lunge thrust with the Golden Sword.",
+      "frames": 32,
+      "hits": [
+        { "from": 10, "to": 16, "bone": "Sword", "radius": 0.42, "damage": 9, "angle": 38, "knockback": "medium" }
+      ],
+      "effect": "Extends the Golden Sword forward at chest height for strong horizontal spacing."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "IRON SWEEP",
+      "desc": "Full-torso spinning backhand and blade sweep.",
+      "frames": 36,
+      "hits": [
+        { "from": 12, "to": 19, "bone": "Sword", "radius": 0.48, "damage": 10, "angle": 40, "knockback": "strong" },
+        { "from": 12, "to": 19, "bone": "HandL", "radius": 0.38, "damage": 9, "angle": 40, "knockback": "medium" }
+      ],
+      "effect": "Winds torso back, then whips both the Golden Sword and Gauntlet wide around his front arc."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "TUSK UPPERCUT",
+      "desc": "Rising tusk scoop that pops foes upward for juggles.",
+      "frames": 30,
+      "hits": [
+        { "from": 8, "to": 14, "bone": "Head", "radius": 0.44, "damage": 8, "angle": 85, "knockback": "medium" }
+      ],
+      "effect": "Dips tusks low and erupts upward with head and arms to anti-air approaching fighters."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "ANKLE CLEAVER",
+      "desc": "Low crouched sweep with gauntlet and sword blade.",
+      "frames": 30,
+      "hits": [
+        { "from": 9, "to": 15, "bone": "Sword", "radius": 0.42, "damage": 7, "angle": 65, "knockback": "light" }
+      ],
+      "effect": "Crouches deep and sweeps the blade low across the floor to trip foes upward."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "BOAR RAM",
+      "desc": "Armored shoulder and tusk charge out of a full sprint.",
+      "frames": 38,
+      "hits": [
+        { "from": 10, "to": 23, "bone": "Chest", "radius": 0.52, "damage": 10, "angle": 42, "knockback": "strong" }
+      ],
+      "effect": "Lowers Golden Chest Plate and left pauldron to plow straight through defenders."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "GOLDEN WAR AXE",
+      "desc": "Unloads the double-bladed Golden War Axe in a crushing cleave.",
+      "frames": 54,
+      "hits": [
+        { "from": 20, "to": 27, "bone": "Axe", "radius": 0.62, "damage": 19, "angle": 36, "knockback": "heavy" }
+      ],
+      "effect": "Draws the Golden War Axe from his back high overhead, then slams it down forward for massive KO power."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "TYRANT ERUPTION",
+      "desc": "Explosive leaping twin-tusk and skyward fist uppercut.",
+      "frames": 50,
+      "hits": [
+        { "from": 18, "to": 25, "bone": "Head", "radius": 0.48, "damage": 16, "angle": 88, "knockback": "heavy" },
+        { "from": 18, "to": 25, "bone": "HandL", "radius": 0.40, "damage": 16, "angle": 88, "knockback": "heavy" }
+      ],
+      "effect": "Coils into a deep crouch before springing skyward with tusks and raised fists."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "WARBAND QUAKE",
+      "desc": "Short hop into a double-fist ground slam on both sides.",
+      "frames": 56,
+      "hits": [
+        { "from": 22, "to": 29, "bone": "HandL", "radius": 0.52, "damage": 15, "angle": 50, "knockback": "strong" },
+        { "from": 22, "to": 29, "bone": "Sword", "radius": 0.50, "damage": 15, "angle": 130, "knockback": "strong" }
+      ],
+      "effect": "Hops slightly and crashes both armored arms down, sending a low shockwave outward to both sides."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "BARREL SPIN",
+      "desc": "Midair tucked armored spin hitting all around.",
+      "frames": 38,
+      "hits": [
+        { "from": 8, "to": 24, "bone": "Chest", "radius": 0.58, "damage": 9, "angle": 48, "knockback": "medium" }
+      ],
+      "effect": "Tucks knees and whips his armored torso and blade through a full 360-degree spin."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "SKY CLEAVE",
+      "desc": "Heavy overhead aerial chop with the Golden Sword.",
+      "frames": 40,
+      "hits": [
+        { "from": 12, "to": 19, "bone": "Sword", "radius": 0.50, "damage": 12, "angle": 35, "knockback": "strong" }
+      ],
+      "effect": "Raises the sword behind his crown and chops cleanly down in front."
+    },
+    {
+      "anim": "BackAir",
+      "name": "HOOF BUCK",
+      "desc": "Midair twist into a vicious rear armored hoof kick.",
+      "frames": 38,
+      "hits": [
+        { "from": 11, "to": 18, "bone": "FootL", "radius": 0.44, "damage": 11, "angle": 145, "knockback": "strong" }
+      ],
+      "effect": "Twists midair and bucks his left hoof straight backward with heavy knockback."
+    },
+    {
+      "anim": "UpAir",
+      "name": "CROWN FLIP",
+      "desc": "Arching upward slash and tusk scoop overhead.",
+      "frames": 36,
+      "hits": [
+        { "from": 9, "to": 16, "bone": "Head", "radius": 0.46, "damage": 9, "angle": 86, "knockback": "medium" }
+      ],
+      "effect": "Arches backward in the air, sweeping tusks and Golden Gauntlet across the space above."
+    },
+    {
+      "anim": "DownAir",
+      "name": "METEOR CRUSH",
+      "desc": "Overhead double-arm spike slam that sends foes straight down.",
+      "frames": 42,
+      "hits": [
+        { "from": 15, "to": 22, "bone": "Sword", "radius": 0.46, "damage": 13, "angle": 270, "knockback": "strong" },
+        { "from": 15, "to": 22, "bone": "HandL", "radius": 0.42, "damage": 12, "angle": 270, "knockback": "strong" }
+      ],
+      "effect": "Raises both arms overhead, then spikes downward for a brutal off-stage meteor smash."
+    },
+    {
+      "anim": "Grab",
+      "name": "BEAR HUG",
+      "desc": "Lunging two-armed snatch to lock down a rival.",
+      "frames": 26,
+      "hits": [
+        { "from": 8, "to": 14, "bone": "HandL", "radius": 0.44, "damage": 0, "angle": 0, "knockback": "none" }
+      ],
+      "effect": "Reaches wide and clamps both armored arms shut to hold an opponent in place."
+    },
+    {
+      "anim": "Pummel",
+      "name": "TUSK BUTT",
+      "desc": "Short-range headbutt while holding an opponent.",
+      "frames": 18,
+      "hits": [
+        { "from": 5, "to": 9, "bone": "Head", "radius": 0.34, "damage": 3, "angle": 0, "knockback": "none" }
+      ],
+      "effect": "Snaps his forehead and tusks straight into the grabbed fighter for quick chip damage."
+    },
+    {
+      "anim": "Throw",
+      "name": "GORE TOSS",
+      "desc": "Heaves the opponent forward with a warlord roar.",
+      "frames": 34,
+      "hits": [
+        { "from": 12, "to": 18, "bone": "Head", "radius": 0.45, "damage": 8, "angle": 42, "knockback": "strong" }
+      ],
+      "effect": "Leans back loading the opponent on his tusks, then violently hurls them forward. Triggers Pillage heal at Momentum Lv1+."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM SMASH",
+      "desc": "Broad horizontal warlord swing with a held item.",
+      "frames": 30,
+      "hits": [
+        { "from": 10, "to": 16, "bone": "HandR", "radius": 0.48, "damage": 10, "angle": 40, "knockback": "strong" }
+      ],
+      "effect": "Twists hard across his chest to smash enemies with any equipped item."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "FORGE CLEAVE",
+      "desc": "Hoists the Golden War Axe and crushes downward with forged armor.",
+      "frames": 56,
+      "hits": [
+        { "from": 22, "to": 30, "bone": "Axe", "radius": 0.66, "damage": 16, "angle": 40, "knockback": "heavy" }
+      ],
+      "effect": "Draws the Golden War Axe overhead while gaining brief heavy armor at Momentum Lv3+, then slams straight down ignoring light hits. Breaks shields heavily."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "WAR CHARGE",
+      "desc": "Paws the ground and blasts forward in a relentless boar charge.",
+      "frames": 60,
+      "hits": [
+        { "from": 16, "to": 38, "bone": "Head", "radius": 0.56, "damage": 13, "angle": 42, "knockback": "strong" }
+      ],
+      "effect": "1) Double hoof-paw wind-up (frames 0-15). 2) Rockets straight forward with lowered tusks (frames 16-38), dragging through light attacks. 3) Braces to a skid; hitting a foe grants +1 Momentum."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "GLORY UPPERCUT",
+      "desc": "Soaring spiral tusk-and-gauntlet uppercut that recovers back to stage.",
+      "frames": 56,
+      "hits": [
+        { "from": 10, "to": 30, "bone": "HandL", "radius": 0.48, "damage": 11, "angle": 78, "knockback": "strong" },
+        { "from": 10, "to": 24, "bone": "Head", "radius": 0.40, "damage": 8, "angle": 80, "knockback": "medium" }
+      ],
+      "effect": "Stage recovery move. Coils briefly (frames 0-9), then launches high upward and slightly forward in a spinning Golden Gauntlet uppercut before transitioning cleanly to Fall."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "TAUNT & PILLAGE",
+      "desc": "Roars to pull nearby foes closer, braces armor, and counters hard.",
+      "frames": 64,
+      "hits": [
+        { "from": 10, "to": 22, "bone": "Chest", "radius": 1.35, "damage": 0, "angle": 180, "knockback": "pull" },
+        { "from": 28, "to": 37, "bone": "HandL", "radius": 0.58, "damage": 14, "angle": 45, "knockback": "strong" }
+      ],
+      "effect": "Inspired by Thirst for Glory Taunt and Golden Chest Plate: 1) Roars and gently pulls nearby foes inward (frames 10-22). 2) Braces armor briefly (frames 22-27). 3) Explodes out with a Golden Gauntlet shockwave punch (frames 28-37); hitting raises Momentum."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "TYRANT'S RAMPAGE",
+      "desc": "Raises the Tyrant's Crown and roars to rally the Warband.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: Curly Tail bellows skyward with golden aura, locks onto foes, then drops into a stampede crouch."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "WARBAND STAMPEDE",
+      "desc": "Thundering unstoppable boar charge across the arena.",
+      "frames": 30,
+      "hits": [
+        { "from": 0, "to": 29, "bone": "Head", "radius": 0.72, "damage": 12, "angle": 32, "knockback": "strong" }
+      ],
+      "effect": "Loops while rocketing forward across the stage, trampling everyone caught in his tusks until reaching an edge or target."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "TYRANT'S EXECUTION",
+      "desc": "Leaping double-bladed Golden War Axe slam that ends the rampage.",
+      "frames": 65,
+      "hits": [
+        { "from": 26, "to": 35, "bone": "Axe", "radius": 0.90, "damage": 24, "angle": 38, "knockback": "heavy" }
+      ],
+      "effect": "Super finisher: leaps skyward drawing the Golden War Axe overhead, then crashes down in a massive golden shockwave."
+    }
+  ]
+}
