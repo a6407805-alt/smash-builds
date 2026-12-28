@@ -1,0 +1,487 @@
+{
+  "id": "KingOfTheMillions",
+  "name": "KING OF MILLIONS",
+  "role": "SWARM / HEAVYWEIGHT",
+  "weight": 1.18,
+  "runSpeed": 0.96,
+  "jumps": 2,
+  "mechanic": "SWARM & FORAGE: From the board game rulebook, every hit from the Rabbit Swarm (SpecialNeutral) or Catapult (SpecialSide) builds Swarm stacks (max 3), adding extra mini-rabbits to Crash Attack and slightly speeding up Burrow recovery (SpecialUp).",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "ROYAL THUMP",
+      "desc": "Stout rabbit forepaw jab.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "HandR",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Quick heavy jab."
+    },
+    {
+      "anim": "Jab2",
+      "name": "EAR WHIP",
+      "desc": "Snaps towering ears across front.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "Head",
+          "radius": 0.36,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Surprisingly wide reach."
+    },
+    {
+      "anim": "Jab3",
+      "name": "RABBIT KICK",
+      "desc": "Massive lunging double-foot kick.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "FootL",
+          "radius": 0.44,
+          "damage": 4,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Heavy knockback finish."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "SCEPTER SWING",
+      "desc": "Broad heavyweight forward shove.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Strong spacing tilt."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "CROWN SPIN",
+      "desc": "Spins wide scattering fur and dust.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Covers front and rear."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "HOPPING HEADBUTT",
+      "desc": "Launches ears straight overhead.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Head",
+          "radius": 0.44,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Big vertical juggle."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "LOW THUMP",
+      "desc": "Thumps heavy paw low kicking dust.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "FootL",
+          "radius": 0.42,
+          "damage": 7,
+          "angle": 62,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Low trip starter."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "BUNNY STAMPEDE",
+      "desc": "Barrels ahead ears pinned back.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 23,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Heavy advancing lunge."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "KINGLY DROP-KICK",
+      "desc": "Huge two-legged royal kick forward.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "FootL",
+          "radius": 0.58,
+          "damage": 17,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Monster KO smash."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "MONARCH LEAP",
+      "desc": "Springs sky-high slamming ears upward.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "Head",
+          "radius": 0.52,
+          "damage": 16,
+          "angle": 88,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Kills off the top."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "BURROW QUAKE",
+      "desc": "Stomps both giant feet rattling stage.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "FootR",
+          "radius": 0.66,
+          "damage": 15,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Big radial shockwave."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "COTTONTAIL SPIN",
+      "desc": "Round heavy bunny ball spin.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 9,
+          "angle": 48,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Solid multi-hit nair."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "FOREPAW SLAM",
+      "desc": "Overhead royal chop downward.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "HandL",
+          "radius": 0.48,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Crisp edgeguard."
+    },
+    {
+      "anim": "BackAir",
+      "name": "HIND-LEG BUCK",
+      "desc": "Vicious twin-hind-leg kick straight back.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "FootL",
+          "radius": 0.46,
+          "damage": 10,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Brutal kill move back-air."
+    },
+    {
+      "anim": "UpAir",
+      "name": "EAR LIFT",
+      "desc": "Flips giant rabbit ears up midair.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Head",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Clean juggle hit."
+    },
+    {
+      "anim": "DownAir",
+      "name": "RABBIT STOMP",
+      "desc": "Drops both heavy feet straight down.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "FootR",
+          "radius": 0.48,
+          "damage": 12,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Strong meteor spike."
+    },
+    {
+      "anim": "Grab",
+      "name": "KINGLY SNATCH",
+      "desc": "Grabs with both massive paws.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "HandL",
+          "radius": 0.44,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Heavy grab."
+    },
+    {
+      "anim": "Pummel",
+      "name": "BUNNY HEADBUTT",
+      "desc": "Bumps opponent with royal nose.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.34,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Quick pummel."
+    },
+    {
+      "anim": "Throw",
+      "name": "CATAPULT TOSS",
+      "desc": "Hurls enemy across the battlefield.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "HandL",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Huge throw distance."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "ITEM THUMP",
+      "desc": "Swings held item heavily.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Standard item swing."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "RABBIT SWARM",
+      "desc": "Summons a scurrying Millions rabbit forward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.62,
+          "damage": 12,
+          "angle": 42,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Millions: launches a biting rabbit minion across the ground."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "CATAPULT FLING",
+      "desc": "Sets down a Catapult flinging rabbits far.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.58,
+          "damage": 13,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Board-game Catapult: fires high-arcing rabbit ammo across the stage."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "BURROW TUNNEL",
+      "desc": "Dives under the stage and erupts upward.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "Head",
+          "radius": 0.54,
+          "damage": 10,
+          "angle": 80,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Stage recovery (inspired by Burrows): pops straight up back onto the platform."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "PROLIFIC STOMP",
+      "desc": "Calls reinforcements slamming ground around him.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropA",
+          "radius": 0.7,
+          "damage": 14,
+          "angle": 48,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Summons a brief rabbit ring bouncing nearby attackers back."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "OUT OF HIBERNATION",
+      "desc": "Roars summoning a sea of blinking eyes.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Super startup: Burrows burst open around the King."
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "MILLION STRONG",
+      "desc": "Charges forward with the rabbit horde.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropA",
+          "radius": 0.74,
+          "damage": 11,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Loops trampling everyone beneath bouncing Millions."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "ROYAL CATAPULT",
+      "desc": "Fires a colossal volley of swarm rabbits.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.96,
+          "damage": 23,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Super finisher: giant catapult explosion burying rivals in rabbits."
+    }
+  ]
+}
