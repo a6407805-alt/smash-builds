@@ -1,0 +1,493 @@
+{
+  "id": "PubSubPrime",
+  "name": "PUB SUB PRIME",
+  "series": "Pub Sub",
+  "color": "#1A8C38",
+  "tagline": "Where shopping is a pleasure and fighting is a privilege.",
+  "nickname": "Employee of the Month",
+  "bio": "A towering, sentient chicken tender sub who believes himself to be Florida's greatest culinary achievement. Built with the confidence of a pro wrestler, the charisma of a motivational speaker, and thirty-seven years of deli counter customer service training.",
+  "role": "HEAVYWEIGHT BRAWLER / DUPLICATOR",
+  "weight": 1.35,
+  "runSpeed": 0.9,
+  "jumps": 2,
+  "crashName": "THE LUNCH RUSH",
+  "mechanic": "EMPLOYEE OF THE MONTH & INGREDIENT INTEGRITY: Landing hits, blocking damage, or recovering earns Customer Satisfaction Points that promote Prime from Trainee -> Part-Time Associate (speed) -> Full-Time Associate (damage) -> Assistant Manager (defense) -> Employee of the Month (damage, speed, and recovery + gold star on his name tag). Taking damage knocks loose ingredients (tenders, lettuce, cheese) onto the stage: Prime can pick them up to heal slightly, while enemies can eat them. If an enemy eats one of his chicken tenders, Prime enters temporary Enrage ('THAT WAS PREMIUM WHITE MEAT!').",
+  "moves": [
+    {
+      "anim": "Jab1",
+      "name": "TENDER LOVING CARE 1",
+      "desc": "Quick golden chicken tender straight punch.",
+      "frames": 20,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "PropF",
+          "radius": 0.42,
+          "damage": 2,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Step 1: Prime winds back his right provolone arm holding a giant chicken tender. Step 2: Snaps a fast straight jab forward. Step 3: Chains immediately into Jab2."
+    },
+    {
+      "anim": "Jab2",
+      "name": "TENDER LOVING CARE 2",
+      "desc": "Crisp left provolone cross punch.",
+      "frames": 22,
+      "hits": [
+        {
+          "from": 6,
+          "to": 10,
+          "bone": "HandL",
+          "radius": 0.4,
+          "damage": 3,
+          "angle": 45,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Step 1: Pivots hips to load his left fist. Step 2: Swings a snappy cross punch across the front. Step 3: Chains directly into Jab3."
+    },
+    {
+      "anim": "Jab3",
+      "name": "TENDER LOVING CARE 3",
+      "desc": "Two-handed giant chicken tender lariat finisher.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 11,
+          "to": 17,
+          "bone": "PropF",
+          "radius": 0.5,
+          "damage": 4,
+          "angle": 40,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Pulls both arms and the oversized tender high overhead. Step 2: Slams forward with a double-fisted wrestler lariat. Step 3: Pops the enemy away and returns to stance."
+    },
+    {
+      "anim": "ForwardTilt",
+      "name": "TAKE A NUMBER",
+      "desc": "Slaps a deli ticket on the opponent for a delayed hit.",
+      "frames": 32,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "PropC",
+          "radius": 0.46,
+          "damage": 8,
+          "angle": 38,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Draws a giant deli ticket from his belt dispenser. Step 2: Slaps it straight onto the enemy's chest to mark them. Step 3: After a brief delay, the ticket pops with a bonus burst hit."
+    },
+    {
+      "anim": "Roundhouse",
+      "name": "DELI COUNTER",
+      "desc": "Bread halves snap shut to trap and counter attackers.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "Chest",
+          "radius": 0.54,
+          "damage": 9,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Opens his white sub roll halves and provolone arms wide. Step 2: If struck or timed close, snaps both halves shut like a clamshell. Step 3: Crushes the foe between his bread and knocks them back."
+    },
+    {
+      "anim": "UpTilt",
+      "name": "FRESHLY BAKED",
+      "desc": "Releases a scorching steam burst upward from the bread.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "Chest",
+          "radius": 0.48,
+          "damage": 8,
+          "angle": 85,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Squashes low to compress hot bakery steam inside his roll. Step 2: Stretches tall and vents a scalding upward burst. Step 3: Juggles airborne foes straight above him."
+    },
+    {
+      "anim": "DownTilt",
+      "name": "MAYO CLINIC",
+      "desc": "Sprays low mayonnaise across the floor to make it slippery.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 9,
+          "to": 15,
+          "bone": "HandR",
+          "radius": 0.46,
+          "damage": 7,
+          "angle": 60,
+          "knockback": "light"
+        }
+      ],
+      "effect": "Step 1: Crouches low and tilts forward. Step 2: Fires a wide low mayo spray across the stage in front of him. Step 3: Leaves a slippery puddle that trips rushing opponents."
+    },
+    {
+      "anim": "DashAttack",
+      "name": "SUB BELLY FLOP",
+      "desc": "Launches himself forward belly-first with the whole sub.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 10,
+          "to": 22,
+          "bone": "Chest",
+          "radius": 0.56,
+          "damage": 10,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Hops back slightly with arms thrown behind him. Step 2: Dives horizontal belly-first across the floor. Step 3: Squashes flat on contact with heavy wrestler knockback."
+    },
+    {
+      "anim": "ForwardSmash",
+      "name": "CHICKEN TENDERIZER",
+      "desc": "Pounds the opponent into the ground with an oversized tender.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 20,
+          "to": 27,
+          "bone": "PropF",
+          "radius": 0.62,
+          "damage": 18,
+          "angle": 36,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Step 1: Stretches tall hoisting a colossal fried chicken tender high overhead. Step 2: Brings it crashing down into the stage floor with full bread squash. Step 3: Holds impact for crushing knockback before recovering."
+    },
+    {
+      "anim": "UpSmash",
+      "name": "CUSTOMER SATISFACTION",
+      "desc": "Enormous uppercut while keeping his fixed customer-service smile.",
+      "frames": 50,
+      "hits": [
+        {
+          "from": 18,
+          "to": 25,
+          "bone": "HandR",
+          "radius": 0.56,
+          "damage": 17,
+          "angle": 86,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Step 1: Dips into a deep wrestler coil loading his right provolone fist. Step 2: Explodes skyward with a giant smiling uppercut. Step 3: Launches opponents steeply toward the upper blast zone."
+    },
+    {
+      "anim": "DownSmash",
+      "name": "WHOLE OR HALF?",
+      "desc": "Splits into two halves hitting both sides before recombining.",
+      "frames": 56,
+      "hits": [
+        {
+          "from": 22,
+          "to": 29,
+          "bone": "Chest",
+          "radius": 0.72,
+          "damage": 16,
+          "angle": 48,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Step 1: Pulls tall and tight preparing to divide down the middle. Step 2: Splits wide to smash both left and right sides simultaneously. Step 3: Snaps both sub halves back together into his idle stance."
+    },
+    {
+      "anim": "NeutralAir",
+      "name": "LETTUCE PRAY",
+      "desc": "Spinning tornado of shredded lettuce lifting nearby enemies.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 8,
+          "to": 24,
+          "bone": "PropG",
+          "radius": 0.66,
+          "damage": 9,
+          "angle": 55,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Tucks arms outward midair. Step 2: Spins 360 degrees summoning a swirling vortex of shredded lettuce around his torso. Step 3: Pulls and lifts nearby foes upward before dropping into Fall."
+    },
+    {
+      "anim": "ForwardAir",
+      "name": "TENDER SWING",
+      "desc": "Swings a giant chicken tender forward in midair.",
+      "frames": 40,
+      "hits": [
+        {
+          "from": 12,
+          "to": 19,
+          "bone": "PropF",
+          "radius": 0.52,
+          "damage": 11,
+          "angle": 36,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Cocks the oversized tender behind his shoulder midair. Step 2: Swings through in a sweeping forward arc. Step 3: Great for crisp edge-guard swats."
+    },
+    {
+      "anim": "BackAir",
+      "name": "BREAD SLAM",
+      "desc": "Bucks his heavy white sub roll backward midair.",
+      "frames": 38,
+      "hits": [
+        {
+          "from": 11,
+          "to": 18,
+          "bone": "Chest",
+          "radius": 0.5,
+          "damage": 11,
+          "angle": 145,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Twists shoulders toward the front. Step 2: Slams the full padded weight of his back roll rearward. Step 3: Strong rear finisher off-stage."
+    },
+    {
+      "anim": "UpAir",
+      "name": "MULLET WHIP",
+      "desc": "Snaps his extravagant lettuce mullet overhead.",
+      "frames": 36,
+      "hits": [
+        {
+          "from": 9,
+          "to": 16,
+          "bone": "Tail",
+          "radius": 0.52,
+          "damage": 9,
+          "angle": 86,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Tilts chin down to gather his lettuce mullet behind him. Step 2: Snaps his head back whipping the oversized mullet straight upward. Step 3: Pops juggling foes higher into the air."
+    },
+    {
+      "anim": "DownAir",
+      "name": "BODY SLAM",
+      "desc": "Drops whole heavyweight body straight down on foes below.",
+      "frames": 42,
+      "hits": [
+        {
+          "from": 15,
+          "to": 22,
+          "bone": "Hips",
+          "radius": 0.56,
+          "damage": 13,
+          "angle": 270,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Flares arms high above his roll in midair. Step 2: Pivots horizontally and plummets straight down like a pro wrestler. Step 3: Spikes enemies underneath toward the bottom blast zone."
+    },
+    {
+      "anim": "Grab",
+      "name": "PAPER OR PLASTIC?",
+      "desc": "Opens a grocery bag forward to scoop up an opponent.",
+      "frames": 26,
+      "hits": [
+        {
+          "from": 8,
+          "to": 14,
+          "bone": "PropE",
+          "radius": 0.5,
+          "damage": 0,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Step 1: Opens a sturdy grocery bag out in front of him. Step 2: Scoops the close opponent right inside. Step 3: Transitions straight into Hold."
+    },
+    {
+      "anim": "Pummel",
+      "name": "PRICE CHECK",
+      "desc": "Quickly headbutts the bagged opponent.",
+      "frames": 18,
+      "hits": [
+        {
+          "from": 5,
+          "to": 9,
+          "bone": "Head",
+          "radius": 0.36,
+          "damage": 2,
+          "angle": 0,
+          "knockback": "none"
+        }
+      ],
+      "effect": "Step 1: Draws head back slightly while holding the bag. Step 2: Thumps the bagged foe with a cheerful forehead tap. Step 3: Adds quick chip damage."
+    },
+    {
+      "anim": "Throw",
+      "name": "EXPRESS BAG TOSS",
+      "desc": "Hurls the bagged opponent violently across the stage.",
+      "frames": 34,
+      "hits": [
+        {
+          "from": 12,
+          "to": 18,
+          "bone": "PropE",
+          "radius": 0.5,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Leans back swinging the filled grocery bag low. Step 2: Heaves the entire bag forward across the battlefield. Step 3: Launches the foe far toward the blast zone."
+    },
+    {
+      "anim": "ItemSwing",
+      "name": "DELI SWING",
+      "desc": "Swings a held item with heavyweight wrestler torque.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 10,
+          "to": 16,
+          "bone": "HandR",
+          "radius": 0.48,
+          "damage": 9,
+          "angle": 40,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Winds the item wide to his right side. Step 2: Rip-swings it cleanly across the front. Step 3: Returns smoothly to stance."
+    },
+    {
+      "anim": "SpecialNeutral",
+      "name": "PICKLE ME THIS",
+      "desc": "Throws a giant spinning pickle slice that returns like a boomerang.",
+      "frames": 52,
+      "hits": [
+        {
+          "from": 20,
+          "to": 34,
+          "bone": "PropA",
+          "radius": 0.58,
+          "damage": 10,
+          "angle": 42,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Winds up like a discus thrower with an oversized crinkle-cut pickle. Step 2: Hurls the spinning pickle forward across the stage hitting enemies on the way out. Step 3: The pickle curves back around to hit again on the return catch."
+    },
+    {
+      "anim": "SpecialSide",
+      "name": "EXPRESS CHECKOUT",
+      "desc": "Summons a shopping cart and charges forward rapidly.",
+      "frames": 58,
+      "hits": [
+        {
+          "from": 16,
+          "to": 38,
+          "bone": "PropB",
+          "radius": 0.64,
+          "damage": 14,
+          "angle": 38,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Drops into a sprinter crouch spawning a chrome shopping cart in front. Step 2: Grips the red handle and charges furiously across the stage plowing through foes. Step 3: Brakes hard and returns to stance."
+    },
+    {
+      "anim": "SpecialUp",
+      "name": "THE BREADLINE",
+      "desc": "Shoots a melted cheese strand upward to grab the ledge and recover.",
+      "frames": 54,
+      "hits": [
+        {
+          "from": 14,
+          "to": 32,
+          "bone": "HandR",
+          "radius": 0.52,
+          "damage": 8,
+          "angle": 78,
+          "knockback": "medium"
+        }
+      ],
+      "effect": "Step 1: Squashes low to build spring force in the bread. Step 2: Leaps upward stretching his right melted provolone arm like a gooey cheese tether. Step 3: Snags the ledge or smacks aerial foes and pulls himself up."
+    },
+    {
+      "anim": "SpecialDown",
+      "name": "BOGO",
+      "desc": "Raises a sales flyer to drop in a second Pub Sub Prime for 8 seconds.",
+      "frames": 60,
+      "hits": [
+        {
+          "from": 22,
+          "to": 36,
+          "bone": "PropD",
+          "radius": 0.6,
+          "damage": 12,
+          "angle": 46,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Hoists a bright sales flyer sky-high shouting 'BUY ONE, GET ONE FREE!' Step 2: A second identical Prime drops onto the stage in a superhero pose for 8 seconds mirroring attacks with a slight delay. Step 3: If KO'd early, the clone explodes into lettuce, tenders, and cheese; when time expires, an intercom ends the promotion."
+    },
+    {
+      "anim": "CrashStart",
+      "name": "CLOSING THE LINE",
+      "desc": "Solemnly removes his name tag and queues Ticket #69.",
+      "frames": 45,
+      "hits": [],
+      "effect": "Step 1: Battlefield shifts into a supermarket at 12:01 PM. Step 2: Prime calmly takes off his PRIME name tag as Ticket #69 flashes. Step 3: whispers 'May God have mercy on your soul.'"
+    },
+    {
+      "anim": "CrashLoop",
+      "name": "WAVE IN THE CROWD",
+      "desc": "Waves an enormous stampede of hungry Floridians across the stage.",
+      "frames": 30,
+      "hits": [
+        {
+          "from": 0,
+          "to": 29,
+          "bone": "PropH",
+          "radius": 0.78,
+          "damage": 12,
+          "angle": 35,
+          "knockback": "strong"
+        }
+      ],
+      "effect": "Step 1: Prime waves both arms enthusiastically behind the counter. Step 2: Shoppers with baskets and shopping carts repeatedly charge and trample opponents. Step 3: Loops smoothly until the finisher."
+    },
+    {
+      "anim": "CrashFinish",
+      "name": "THE LUNCH RUSH",
+      "desc": "Jumps high and slams down as a colossal 6-foot party sub.",
+      "frames": 65,
+      "hits": [
+        {
+          "from": 26,
+          "to": 36,
+          "bone": "PropI",
+          "radius": 1.12,
+          "damage": 24,
+          "angle": 42,
+          "knockback": "heavy"
+        }
+      ],
+      "effect": "Step 1: Prime leaps high shouting 'WOULD YOU LIKE THAT TOASTED?!' Step 2: Transforms midair into a colossal 6-foot party sub and crashes directly onto everyone. Step 3: Explodes into tenders, lettuce, cheese, and peppers as a single ticket #69 floats down."
+    }
+  ]
+}

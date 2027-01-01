@@ -3,7 +3,7 @@
 Branch: `critters-art` (branched from `wilbur-fighter`).
 Scope: `for_vincent/critters/` only. No game code committed; `critters-of-calamity` repo untouched; no game binaries/builds uploaded to GitHub.
 
-## Roster Progress (17 / 17 Complete & Verified — All 17 Upgraded to HD)
+## Roster Progress (18 / 18 Complete & Verified — All 17 Previous Upgraded to HD + Pub Sub Prime)
 
 | # | Fighter | Status | Tris | Height | Bones | Actions | Sounds | Portrait | Preview | Props (`prop_*`) & Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@ Scope: `for_vincent/critters/` only. No game code committed; `critters-of-calami
 | 15 | **MoleAndShrew** | **Done & Verified (HD)** | 17,916 | 1.84 m | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Brass-latched leather `prop_briefcase`, pebbled `prop_dirt_mound`; smart decimation keeping monocle/buttons/whiskers/pen/clipboard crisp, 12.6k→17.9k tris |
 | 16 | **Surveyor** | **Done & Verified (HD)** | 19,062 | 2.02 m | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Guest from user's Risk of Rain 2 mod (`surveyor_model.bin.gz`, priority-weighted decimation 110.6k→17.0k body protecting barrels/visor/head/chest at high density + upgraded PBR); multi-ring `prop_lidar_ring` + haloed `prop_lance_beam` with move-matched prop timing |
 | 17 | **RubberDucky** | **Done & Verified (HD)** | 19,016 | 2.18 m | 13 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | Hazard Level 4 tribute to DeAndre's `G.H.O.S.T` (100% original procedural sculpt, zero `G.H.O.S.T` assets extracted): seamless lofted vinyl bath-duck hull/neck/tail, angry V-brows, recessed sockets + dual-catchlight doll eyes, contoured bill w/ nostrils, webbed feet w/ membranes; void-black/crimson `prop_static_rift` + sculpted multi-mat `prop_mini_ducky` |
+| 18 | **PubSubPrime** | **Done & Verified** | 18,244 | 2.10 m | 20 | 44 / 44 | 15 WAV | 512×512 RGBA | 2138×2042 | "The Classic" skin only (white roll, golden tenders, shredded lettuce mullet on `Tail`, melted provolone arms w/ drips, crinkle-cut pickle pauldrons, emerald apron, 3D `PRIME ★` badge, olive eyebrows, banana pepper wristbands, red deli ticket dispenser belt, fixed toothy smile; Base Color only, 0 textures, no store logos); 9 props (`prop_pickle`, `prop_cart`, `prop_ticket` w/ `69`, `prop_flyer`, `prop_bag`, `prop_tender`, `prop_lettuce`, `prop_shopper`, `prop_party_sub`); 15 announcer-voice + SFX WAVs via Windows SAPI + broadcast EQ/echo |
 
 ## Verification Summary (All 17 / 17 Fighters — HD Upgrade Complete)
 Every fighter passed `work/_lib/verify_fighter.py` inside a clean `--factory-startup` Blender 5.3 session (`--python-exit-code 1`, **0 failures**) covering:
@@ -42,3 +43,7 @@ Every fighter passed `work/_lib/verify_fighter.py` inside a clean `--factory-sta
 ## Guest Fighter Notes (v2026.12.28)
 - Both **Surveyor** (HD `19,062` tris, `2.02 m`) and **RubberDucky** (HD `19,016` tris, `2.18 m`) passed `work/_lib/verify_fighter.py` inside a clean `--factory-startup` Blender 5.3 session (`0` failures each: 44/44 exact actions, 27 moves, 15 valid WAVs, seamless loops, `0.000000` root XY drift, `512×512` transparent portraits, visually inspected `2138×2042` contact sheets).
 - Local `S.M.A.S.H.exe` test with `S.M.A.S.H.pck` copied into `local_test/smash_game/` booted and loaded `Pig_Smash.smashmod: 117 files` cleanly, though `glb_to_smashmod.py`'s `.fig` wrapper hit `SMASH.Host.Stagehand.Skin` `IndexOutOfRangeException` on character select; original `Pig_Smash.smashmod.bak` was restored cleanly. Full match/hitbox testing requires wiring the GLBs/WAVs/`moves.json` into S.M.A.S.H.'s C# fighter code.
+
+## Pub Sub Prime Notes (v2026.12.31)
+- **Done & verified** (`work/_lib/verify_fighter.py` inside a clean `--factory-startup` Blender 5.3 session, **0 failures**): `18,244` tris (`13,708` body + `4,536` across all 9 `prop_*` meshes), `2.100 m` tall, feet at `Y = +0.0000`, `20` bones (`Root`, `Hips`, `Chest`, `Head`, `Tail`, `UpperArmL/R`, `HandL/R`, `FootL/R`, `PropA`–`PropI`), `max_infl = 2`, Base Color only (`0` textures, `0` images), `44 / 44` exact 60 FPS animations (`worst loop seam = 0.0017` on `Walk:Chest`, `root XY drift = 0.000000`, `grounded_min_z = -0.0000`), `moves.json` (27 moves, `weight: 1.35`, `series: "Pub Sub"`, `crashName: "THE LUNCH RUSH"`, valid bones/hit windows), `15` mono `44100 Hz` 16-bit PCM WAVs, `512×512` transparent RGBA `portrait.png`, and visually inspected `2138×2042` `preview.png`.
+- **Not done / honest caveats:** Only **"The Classic"** skin is built (alternate skins from the design doc are not yet modeled). Voice/SFX WAVs passed all format/RMS/peak/fade checks (`peak = 0.88`, no boundary clicks) using local Windows SAPI (`Microsoft David Desktop`) pitch-shifted & broadcast-EQ'd as a booming announcer, but were **not auditioned by ear**. Live in-game match/hitbox/BOGO-clone/rating/falling-ingredient testing has **not** been run (game code belongs to Claude).
