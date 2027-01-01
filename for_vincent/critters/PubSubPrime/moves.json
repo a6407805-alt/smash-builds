@@ -489,5 +489,308 @@
       ],
       "effect": "Step 1: Prime leaps high shouting 'WOULD YOU LIKE THAT TOASTED?!' Step 2: Transforms midair into a colossal 6-foot party sub and crashes directly onto everyone. Step 3: Explodes into tenders, lettuce, cheese, and peppers as a single ticket #69 floats down."
     }
-  ]
+  ],
+  "skins": [
+    {
+      "id": "TheClassic",
+      "name": "THE CLASSIC",
+      "glb": "PubSubPrime.glb",
+      "portrait": "portrait.png",
+      "desc": "White bread, golden chicken tenders, provolone arms, emerald apron, and shredded lettuce mullet.",
+      "unlock": "Default",
+      "dark": "#0D401B",
+      "mid": "#1A8C38",
+      "lite": "#F5C228"
+    },
+    {
+      "id": "BuffaloSoldier",
+      "name": "BUFFALO SOLDIER",
+      "glb": "skins/BuffaloSoldier.glb",
+      "portrait": "skins/BuffaloSoldier_portrait.png",
+      "desc": "Buffalo-covered tenders, orange shoulder armor, and blue-cheese arm accessories.",
+      "unlock": "Available",
+      "dark": "#5A1A04",
+      "mid": "#E04208",
+      "lite": "#99C4F8"
+    },
+    {
+      "id": "ItalianStallion",
+      "name": "THE ITALIAN STALLION",
+      "glb": "skins/ItalianStallion.glb",
+      "portrait": "skins/ItalianStallion_portrait.png",
+      "desc": "Layers of salami, ham, pepperoni, basil mullet, and an extravagant olive handlebar mustache.",
+      "unlock": "Available",
+      "dark": "#4A0A0A",
+      "mid": "#C82822",
+      "lite": "#2E8A36"
+    },
+    {
+      "id": "TheUltimate",
+      "name": "THE ULTIMATE",
+      "glb": "skins/TheUltimate.glb",
+      "portrait": "skins/TheUltimate_portrait.png",
+      "desc": "Multiple deli meats stacked into an unnecessarily muscular cheddar-armed physique.",
+      "unlock": "Available",
+      "dark": "#4A2410",
+      "mid": "#964E2E",
+      "lite": "#FAC822"
+    },
+    {
+      "id": "CubanMissile",
+      "name": "THE CUBAN MISSILE",
+      "glb": "skins/CubanMissile.glb",
+      "portrait": "skins/CubanMissile_portrait.png",
+      "desc": "Pressed Cuban bread, roast pork, mustard, Swiss cheese arms, and a crisp white guayabera.",
+      "unlock": "Available",
+      "dark": "#6B4218",
+      "mid": "#DCAA56",
+      "lite": "#F5F2EA"
+    },
+    {
+      "id": "VeganMenace",
+      "name": "THE VEGAN MENACE",
+      "glb": "skins/VeganMenace.glb",
+      "portrait": "skins/VeganMenace_portrait.png",
+      "desc": "Avocado pauldrons with pits, overflowing garden veggies, purple onion wristbands, fierce brows.",
+      "unlock": "Available",
+      "dark": "#1F4B14",
+      "mid": "#52A828",
+      "lite": "#AE3CA8"
+    },
+    {
+      "id": "MeatballMobster",
+      "name": "THE MEATBALL MOBSTER",
+      "glb": "skins/MeatballMobster.glb",
+      "portrait": "skins/MeatballMobster_portrait.png",
+      "desc": "Marinara-covered meatballs, slicked-back cheese pompadour, crimson tie, and sharp black suit.",
+      "unlock": "Available",
+      "dark": "#111116",
+      "mid": "#262630",
+      "lite": "#C81812"
+    },
+    {
+      "id": "HurricanePreparedness",
+      "name": "HURRICANE PREPAREDNESS",
+      "glb": "skins/HurricanePreparedness.glb",
+      "portrait": "skins/HurricanePreparedness_portrait.png",
+      "desc": "Plastic-wrapped roll, bright yellow rain poncho, shoulder emergency flashlight, and water bands.",
+      "unlock": "Available",
+      "dark": "#8F7008",
+      "mid": "#F5CC14",
+      "lite": "#6CC6F8"
+    },
+    {
+      "id": "GasStationImpostor",
+      "name": "THE GAS STATION IMPOSTOR",
+      "glb": "skins/GasStationImpostor.glb",
+      "portrait": "skins/GasStationImpostor_portrait.png",
+      "desc": "Questionable stale bread, wilted lettuce, faded apron, and red EXPIRED sell-by badge.",
+      "unlock": "Available",
+      "dark": "#4A5240",
+      "mid": "#7B866E",
+      "lite": "#C82822"
+    },
+    {
+      "id": "DeconstructedSub",
+      "name": "THE DECONSTRUCTED SUB",
+      "glb": "skins/DeconstructedSub.glb",
+      "portrait": "skins/DeconstructedSub_portrait.png",
+      "desc": "Every ingredient floats independently in formation around his heroic stance.",
+      "unlock": "Available",
+      "dark": "#6E5A38",
+      "mid": "#E2C894",
+      "lite": "#F5F0D2"
+    },
+    {
+      "id": "GoldenTender",
+      "name": "THE GOLDEN TENDER",
+      "glb": "skins/GoldenTender.glb",
+      "portrait": "skins/GoldenTender_portrait.png",
+      "desc": "Entirely gleaming metallic golden breading and a diamond-encrusted emerald apron.",
+      "unlock": "Secret Costume: Win a match using Pub Sub Prime without losing a single ingredient.",
+      "dark": "#784C04",
+      "mid": "#F5C428",
+      "lite": "#CCF4FF"
+    }
+  ],
+  "homeStage": {
+    "id": "PubSubParkingLot",
+    "name": "SUPERMARKET PARKING LOT (SUNDAY BEFORE A HURRICANE)",
+    "theme": "Pre-hurricane Sunday afternoon Florida supermarket parking lot with brooding storm clouds, wind-bent palms, and frantic shoppers.",
+    "stageGlb": "stage/stage_parking_lot.glb",
+    "stageJson": "stage/stage.json",
+    "preview": "stage/stage_preview.png",
+    "hazards": [
+      {
+        "name": "Rogue Shopping Carts",
+        "desc": "Unattended chrome shopping carts accelerate horizontally across the asphalt deck."
+      },
+      {
+        "name": "The Snowbirds",
+        "desc": "Elderly drivers slowly reverse sedans across the stage without looking."
+      },
+      {
+        "name": "Afternoon Thunderstorm",
+        "desc": "Torrential rain starts without warning, turning the ground slick, then clears 30 seconds later."
+      },
+      {
+        "name": "Parking Space Dispute",
+        "desc": "Two rival sedans surge toward the same open parking spot colliding in the middle."
+      },
+      {
+        "name": "Water Bottle Stampede",
+        "desc": "A fresh pallet of bottled water triggers a trampling crowd stampede."
+      },
+      {
+        "name": "Aggressive Seagull",
+        "desc": "Dives down to steal healing items and occasionally drops them onto fighters."
+      },
+      {
+        "name": "The Cart Return",
+        "desc": "Temporary metal corral walls can briefly trap fighters inside."
+      },
+      {
+        "name": "The Florida Sun",
+        "desc": "Glowing sun-baked pavement patches overheat and deal fire damage on contact."
+      },
+      {
+        "name": "Enormous Receipt",
+        "desc": "A gigantic fluttering receipt blows across the foreground obscuring the action briefly."
+      }
+    ],
+    "backgroundDetails": [
+      "A man loading 48 cases of bottled water into a sedan.",
+      "Shoppers arguing fiercely over the last parking spot.",
+      "A woman calmly walking an emotional support alligator.",
+      "A deli employee desperately trying to wrangle loose shopping carts.",
+      "A child proudly holding a complimentary bakery cookie.",
+      "An iguana sitting completely motionless on top of a parked car.",
+      "A man wearing flip-flops and no shirt despite the approaching hurricane."
+    ]
+  },
+  "achievements": [
+    {
+      "name": "Where Fighting is a Pleasure",
+      "type": "Achievement",
+      "requirement": "Defeat three opponents using food items during a single match."
+    },
+    {
+      "name": "The Golden Tender",
+      "type": "Secret Costume",
+      "requirement": "Win a match using Pub Sub Prime without losing a single ingredient."
+    },
+    {
+      "name": "Employee Discount",
+      "type": "Secret Achievement",
+      "requirement": "Defeat Big Mozz, Boneless Tony, and the Emotional Support Nugget during the same match."
+    },
+    {
+      "name": "Hurricane Preparedness",
+      "type": "Secret Achievement",
+      "requirement": "Survive an entire match against Hurricane Karen without being knocked off the stage."
+    },
+    {
+      "name": "That's Not My Department",
+      "type": "Secret Achievement",
+      "requirement": "Spend 30 consecutive seconds avoiding every opponent."
+    }
+  ],
+  "extraSounds": {
+    "select": "sounds/select.wav",
+    "enrage": "sounds/enrage.wav",
+    "bogoEnd": "sounds/bogo_end.wav",
+    "employeeOfTheMonth": "sounds/eotm.wav",
+    "lowHealth": "sounds/low_health.wav",
+    "victoryClearance": "sounds/victory_clearance.wav",
+    "defeatClosed": "sounds/defeat_closed.wav"
+  },
+  "taunts": [
+    "Straightens his apron and adjusts his name tag.",
+    "Pulls out a tape measure to confirm that he's still a whole sub.",
+    "Flexes his chicken tenders while shredded lettuce rains down.",
+    "Offers an opponent a free sample before immediately eating it himself.",
+    "Pulls out a bottle of ranch and takes an enormous swig.",
+    "Checks his watch and loudly announces that his break starts in five minutes.",
+    "Produces a little customer satisfaction survey.",
+    "Slowly opens himself up to display his ingredients like a bodybuilder posing for a competition.",
+    "Takes a deli ticket, looks at the number, and immediately leaves the line."
+  ],
+  "voiceLines": {
+    "select": [
+      "Welcome to the deli!",
+      "You want that toasted?",
+      "Fresh, never frozen!",
+      "Another beautiful day in the Sunshine State!",
+      "I'm going to need everyone to form a single-file line."
+    ],
+    "combat": [
+      "Would you like some ranch with that ass-whooping?",
+      "Lettuce settle this like gentlemen.",
+      "You're about to get absolutely breaded.",
+      "That's going on your permanent shopping record.",
+      "You're holding up the line!",
+      "I hope you brought your reusable bags.",
+      "You couldn't handle me at half size.",
+      "I'm about to put you on clearance.",
+      "You've made a very poor purchasing decision.",
+      "My pleasure!",
+      "That's a whole lot of audacity for someone without a deli ticket.",
+      "Do you know how long my lunch line gets?!"
+    ],
+    "takingDamage": [
+      "MY PROVOLONE!",
+      "Careful! That's fresh bread!",
+      "Somebody get a manager!",
+      "I'm gonna need workers' compensation.",
+      "Oh, you've done it now. You've made me use my outside voice."
+    ],
+    "lowHealth": [
+      "I'm holding myself together with mayonnaise and determination.",
+      "Tell the bakery I loved them.",
+      "I'm still good! Five-second rule!",
+      "I haven't even taken my fifteen!"
+    ],
+    "defeat": [
+      "I'm... going... on break...",
+      "Should've ordered the half.",
+      "Tell them... I was made fresh.",
+      "Cleanup... on aisle... me..."
+    ],
+    "enrage": "THAT WAS PREMIUM WHITE MEAT!",
+    "bogoEnd": "Attention, shoppers. This promotion has ended.",
+    "employeeOfTheMonth": "Congratulations to our employee of the month, Prime! I'd like to thank the deli department.",
+    "lunchRushStart": "Good afternoon! What can I get started for you today?",
+    "lunchRushDrop": "May God have mercy on your soul.",
+    "lunchRushFinish": "WOULD YOU LIKE THAT TOASTED?!",
+    "defeatClosed": "We apologize for the inconvenience. The deli is now closed."
+  },
+  "victoryAnimations": [
+    {
+      "name": "Employee of the Month",
+      "desc": "Stands before an employee recognition board where every frame for twelve years is him; wipes away a single tear: 'It's been quite the journey.'"
+    },
+    {
+      "name": "The Customer is Always Right",
+      "desc": "Crouches beside defeated foes smiling pleasantly: 'Were you able to find everything you were looking for today?' -> 'Wonderful!'"
+    },
+    {
+      "name": "The Receipt",
+      "desc": "Scans defeated fighter on a register; it beeps: 'Damn. You're on clearance.'"
+    },
+    {
+      "name": "Break Time",
+      "desc": "Sits in the break room, pulls an ordinary sandwich out of his lunch bag; they stare at each other until cut to black."
+    }
+  ],
+  "defeatAnimation": "Lies disassembled on the battlefield while an employee approaches with a broom and dustpan. Overhead announcement: 'We apologize for the inconvenience. The deli is now closed.' A single pickle drops from above.",
+  "interactions": {
+    "Big Motz": [
+      "Big Motz: 'Look at this overstuffed lunch special.' / Prime: 'Aren't you supposed to come with two other appetizers?'",
+      "Big Motz: 'You think you're better than me?' / Prime: 'I have a retirement plan.'"
+    ],
+    "The Midnight Library": "Midnight Library: 'I do enjoy a generously filled six-inch.' / Prime: 'Ma'am, this is a family establishment.'",
+    "The Porcelain Menace": "Porcelain Menace: 'You and I are gonna get real familiar later.' / Prime: 'I have the right to refuse service.'",
+    "Detective Wattson": "Wattson: 'Where were you between eleven and two yesterday?' / Prime: 'Working the lunch rush.' / Wattson: 'Got any witnesses?' / Prime: 'About three hundred and seventy-four.'",
+    "Basshole": "Basshole: 'You ever considered a fish sandwich?' / Prime: 'I've got an opening in seafood.'"
+  }
 }

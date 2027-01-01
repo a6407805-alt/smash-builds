@@ -1,0 +1,85 @@
+{
+  "id": "PubSubParkingLot",
+  "name": "SUPERMARKET PARKING LOT (SUNDAY BEFORE A HURRICANE)",
+  "fighterId": "PubSubPrime",
+  "theme": "Pre-hurricane Sunday afternoon Florida supermarket parking lot with brooding storm clouds, wind-bent palms, and frantic shoppers.",
+  "glb": "stage_parking_lot.glb",
+  "preview": "stage_preview.png",
+  "platforms": [
+    {
+      "name": "Main Asphalt Deck",
+      "type": "solid",
+      "xMin": -10.0,
+      "xMax": 10.0,
+      "y": 0.0
+    },
+    {
+      "name": "Cart Return Corral",
+      "type": "passthrough",
+      "xMin": -7.7,
+      "xMax": -3.1,
+      "y": 2.6
+    },
+    {
+      "name": "Parked Sedan (Iguana Roof)",
+      "type": "passthrough",
+      "xMin": 4.3,
+      "xMax": 6.5,
+      "y": 1.75
+    },
+    {
+      "name": "Deli Awning",
+      "type": "passthrough",
+      "xMin": -2.9,
+      "xMax": 2.9,
+      "y": 4.8
+    }
+  ],
+  "hazards": [
+    {
+      "name": "Rogue Shopping Carts",
+      "desc": "Unattended chrome shopping carts accelerate horizontally across the asphalt deck."
+    },
+    {
+      "name": "The Snowbirds",
+      "desc": "Elderly drivers slowly reverse sedans across the stage without looking."
+    },
+    {
+      "name": "Afternoon Thunderstorm",
+      "desc": "Torrential rain starts without warning, turning the ground slick, then clears 30 seconds later."
+    },
+    {
+      "name": "Parking Space Dispute",
+      "desc": "Two rival sedans surge toward the same open parking spot colliding in the middle."
+    },
+    {
+      "name": "Water Bottle Stampede",
+      "desc": "A fresh pallet of bottled water triggers a trampling crowd stampede."
+    },
+    {
+      "name": "Aggressive Seagull",
+      "desc": "Dives down to steal healing items and occasionally drops them onto fighters."
+    },
+    {
+      "name": "The Cart Return",
+      "desc": "Temporary metal corral walls can briefly trap fighters inside."
+    },
+    {
+      "name": "The Florida Sun",
+      "desc": "Glowing sun-baked pavement patches overheat and deal fire damage on contact."
+    },
+    {
+      "name": "Enormous Receipt",
+      "desc": "A gigantic fluttering receipt blows across the foreground obscuring the action briefly."
+    }
+  ],
+  "backgroundDetails": [
+    "A man loading 48 cases of bottled water into a sedan.",
+    "Shoppers arguing fiercely over the last parking spot.",
+    "A woman calmly walking an emotional support alligator.",
+    "A deli employee desperately trying to wrangle loose shopping carts.",
+    "A child proudly holding a complimentary bakery cookie.",
+    "An iguana sitting completely motionless on top of a parked car.",
+    "A man wearing flip-flops and no shirt despite the approaching hurricane."
+  ]
+}
